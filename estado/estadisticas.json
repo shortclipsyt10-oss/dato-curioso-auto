@@ -1,17 +1,29 @@
 {
- "actualizado": "2026-11-28T16:25+00:00",
+ "actualizado": "2026-11-28T19:31+00:00",
  "videos": [
+  {
+   "id": "031-jack-el-babuino-ferroviario",
+   "youtube_id": "0-JvYXRLygE",
+   "titulo": "El babuino que trabajó 9 años en el tren 🐒🚂 #shorts",
+   "paleta": "animales",
+   "publicado": "2026-11-28T18:00:28Z",
+   "horas": 1.5,
+   "visitas": 148,
+   "likes": 1,
+   "comentarios": 0,
+   "visitas_por_hora": 97.05
+  },
   {
    "id": "030-mike-el-pollo-sin-cabeza",
    "youtube_id": "O7L66YL_aHo",
    "titulo": "Mike, el pollo que vivió 18 meses sin cabeza 🐔 #shorts",
    "paleta": "rareza",
    "publicado": "2026-11-27T18:00:16Z",
-   "horas": 22.4,
-   "visitas": 1224,
-   "likes": 8,
+   "horas": 25.5,
+   "visitas": 1255,
+   "likes": 9,
    "comentarios": 0,
-   "visitas_por_hora": 54.61
+   "visitas_por_hora": 49.16
   },
   {
    "id": "028-el-hombre-que-vendio-la-torre-eiffel",
@@ -19,11 +31,11 @@
    "titulo": "El estafador que vendió la Torre Eiffel… dos veces 🗼💰 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-26T14:00:28Z",
-   "horas": 50.4,
+   "horas": 53.5,
    "visitas": 1216,
    "likes": 28,
    "comentarios": 0,
-   "visitas_por_hora": 24.12
+   "visitas_por_hora": 22.72
   },
   {
    "id": "015-ketchup-medicina",
@@ -31,23 +43,11 @@
    "titulo": "El ketchup se vendía como medicina 🍅💊 #shorts",
    "paleta": null,
    "publicado": "2026-11-26T08:00:02Z",
-   "horas": 56.4,
+   "horas": 59.5,
    "visitas": 1251,
    "likes": 10,
    "comentarios": 0,
-   "visitas_por_hora": 22.17
-  },
-  {
-   "id": "029-el-maraton-mas-loco-de-la-historia",
-   "youtube_id": "gxhfZnrR-Y8",
-   "titulo": "El maratón olímpico más disparatado de la historia 🏃‍♂️🚗 #shorts",
-   "paleta": "historia",
-   "publicado": "2026-11-26T17:00:22Z",
-   "horas": 47.4,
-   "visitas": 1006,
-   "likes": 26,
-   "comentarios": 0,
-   "visitas_por_hora": 21.22
+   "visitas_por_hora": 21.01
   },
   {
    "id": "005-pulpo-tres-corazones",
@@ -55,11 +55,23 @@
    "titulo": "El pulpo tiene 3 corazones y sangre azul 🐙 #shorts",
    "paleta": "oceano",
    "publicado": "2026-11-25T20:00:32Z",
-   "horas": 68.4,
+   "horas": 71.5,
    "visitas": 1427,
    "likes": 43,
    "comentarios": 1,
-   "visitas_por_hora": 20.86
+   "visitas_por_hora": 19.95
+  },
+  {
+   "id": "029-el-maraton-mas-loco-de-la-historia",
+   "youtube_id": "gxhfZnrR-Y8",
+   "titulo": "El maratón olímpico más disparatado de la historia 🏃‍♂️🚗 #shorts",
+   "paleta": "historia",
+   "publicado": "2026-11-26T17:00:22Z",
+   "horas": 50.5,
+   "visitas": 1006,
+   "likes": 26,
+   "comentarios": 0,
+   "visitas_por_hora": 19.91
   },
   {
    "id": "004-epidemia-de-baile-1518",
@@ -67,11 +79,11 @@
    "titulo": "La epidemia de baile de 1518 💃 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T17:00:35Z",
-   "horas": 71.4,
+   "horas": 74.5,
    "visitas": 1339,
    "likes": 36,
    "comentarios": 0,
-   "visitas_por_hora": 18.75
+   "visitas_por_hora": 17.97
   },
   {
    "id": "026-isla-de-los-faisanes",
@@ -79,11 +91,11 @@
    "titulo": "La isla que cambia de país cada seis meses 🇪🇸🇫🇷 #shorts",
    "paleta": "rareza",
    "publicado": "2026-11-26T11:00:25Z",
-   "horas": 53.4,
-   "visitas": 992,
+   "horas": 56.5,
+   "visitas": 994,
    "likes": 33,
    "comentarios": 1,
-   "visitas_por_hora": 18.57
+   "visitas_por_hora": 17.58
   },
   {
    "id": "003-napoleon-conejos",
@@ -91,11 +103,11 @@
    "titulo": "Napoleón fue derrotado… por conejos 🐰 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T14:00:34Z",
-   "horas": 74.4,
+   "horas": 77.5,
    "visitas": 1214,
    "likes": 57,
    "comentarios": 1,
-   "visitas_por_hora": 16.32
+   "visitas_por_hora": 15.66
   },
   {
    "id": "002-wojtek-oso-soldado",
@@ -103,11 +115,11 @@
    "titulo": "El oso que fue soldado en la Segunda Guerra Mundial 🐻 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T23:00:02Z",
-   "horas": 89.4,
+   "horas": 92.5,
    "visitas": 1407,
    "likes": 51,
    "comentarios": 0,
-   "visitas_por_hora": 15.74
+   "visitas_por_hora": 15.21
   },
   {
    "id": "001-guerra-del-emu",
@@ -115,11 +127,11 @@
    "titulo": "Australia le declaró la guerra a los emús… y perdió 🐦 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T20:00:00Z",
-   "horas": 92.4,
-   "visitas": 1307,
+   "horas": 95.5,
+   "visitas": 1317,
    "likes": 25,
    "comentarios": 1,
-   "visitas_por_hora": 14.14
+   "visitas_por_hora": 13.79
   },
   {
    "id": "007-tardigrados",
@@ -127,11 +139,11 @@
    "titulo": "El animal que sobrevive al espacio 🐻🚀 #shorts",
    "paleta": null,
    "publicado": "2026-11-24T12:57:55Z",
-   "horas": 99.5,
-   "visitas": 1382,
+   "horas": 102.6,
+   "visitas": 1381,
    "likes": 32,
    "comentarios": 0,
-   "visitas_por_hora": 13.9
+   "visitas_por_hora": 13.46
   },
   {
    "id": "012-guerra-de-los-pasteles",
@@ -139,11 +151,11 @@
    "titulo": "La guerra que empezó por unos pasteles 🥐⚔️ #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T08:00:20Z",
-   "horas": 80.4,
+   "horas": 83.5,
    "visitas": 949,
    "likes": 27,
    "comentarios": 0,
-   "visitas_por_hora": 11.8
+   "visitas_por_hora": 11.36
   },
   {
    "id": "013-tsutomu-yamaguchi",
@@ -151,11 +163,11 @@
    "titulo": "El hombre que sobrevivió a dos bombas atómicas #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T11:00:19Z",
-   "horas": 77.4,
+   "horas": 80.5,
    "visitas": 651,
    "likes": 20,
    "comentarios": 1,
-   "visitas_por_hora": 8.41
+   "visitas_por_hora": 8.08
   },
   {
    "id": "008-cleopatra-iphone",
@@ -163,11 +175,11 @@
    "titulo": "Cleopatra vivió más cerca del iPhone que de las pirámides 🤯 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T14:00:28Z",
-   "horas": 98.4,
+   "horas": 101.5,
    "visitas": 377,
    "likes": 7,
    "comentarios": 0,
-   "visitas_por_hora": 3.83
+   "visitas_por_hora": 3.71
   },
   {
    "id": "006-miel-que-nunca-caduca",
@@ -175,19 +187,19 @@
    "titulo": "La miel que nunca caduca 🍯 #shorts",
    "paleta": "comida",
    "publicado": "2026-11-25T23:00:10Z",
-   "horas": 65.4,
+   "horas": 68.5,
    "visitas": 0,
    "likes": 0,
    "comentarios": 0,
    "visitas_por_hora": 0.0
   },
   {
-   "id": "031-jack-el-babuino-ferroviario",
-   "youtube_id": "0-JvYXRLygE",
-   "titulo": "El babuino que trabajó 9 años en el tren 🐒🚂 #shorts",
-   "paleta": "animales",
-   "publicado": "2026-11-27T19:35:51Z",
-   "horas": 20.8,
+   "id": "032-el-hombre-que-vivio-en-un-aeropuerto",
+   "youtube_id": "jVCGaonpHfs",
+   "titulo": "Vivió 18 años dentro de un aeropuerto ✈️🛋️ #shorts",
+   "paleta": "rareza",
+   "publicado": "2026-11-28T19:31:55Z",
+   "horas": 1.0,
    "visitas": 0,
    "likes": 0,
    "comentarios": 0,
