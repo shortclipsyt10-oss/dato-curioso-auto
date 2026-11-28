@@ -1,0 +1,181 @@
+{
+ "id": "062-el-hombre-que-se-envio-por-correo",
+ "titulo": "El atleta que se envió a sí mismo por correo… en una caja 📦✈️",
+ "descripcion": "En 1964 un atleta australiano sin dinero en Londres quería volver a casa. Así que se metió en una caja y se mandó por avión.",
+ "hashtags": [
+  "#historia",
+  "#datoscuriosos",
+  "#australia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "reg spiers",
+  "caja",
+  "correo",
+  "australia",
+  "1964"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SE ENVIÓ POR CORREO",
+  "emojis": [
+   "📦",
+   "✈️"
+  ]
+ },
+ "nota_veracidad": "Documentado y contado por el propio Reg Spiers a la BBC (2014) y a la prensa australiana. En 1964 estaba en Londres, lesionado y sin dinero, y quería volver a Perth para el cumpleaños de su hija. Su amigo John McSorley le ayudó a fabricar la caja; el flete se pagaba a la llegada. Hizo escala en Bombay, donde la caja estuvo horas al sol. En Perth salió de la caja en el almacén del aeropuerto y se marchó; la historia se supo después por la prensa. Los detalles de duración varían según la fuente (unas 60 horas).",
+ "fuentes": [
+  "BBC News (2014): 'The man who posted himself home'",
+  "ABC News Australia: entrevistas a Reg Spiers"
+ ],
+ "claves": [
+  "caja",
+  "correo",
+  "avión",
+  "atleta",
+  "perth",
+  "londres"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos sesenta y cuatro, un atleta se envió a sí mismo por correo… dentro de una caja.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "🏃"
+   ],
+   "rotulo": "Se envió por correo",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ]
+  },
+  {
+   "texto": "Se llamaba Reg Spiers, era lanzador de jabalina australiano y estaba atrapado en Londres.",
+   "tipo": "fecha",
+   "anio": "1964",
+   "emojis": [
+    "🇦🇺"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Estaba lesionado, sin dinero, y quería volver a casa para el cumpleaños de su hija.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "💸"
+   ],
+   "rotulo": "Sin billete",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Un amigo le dio una idea loca: mandarse como carga.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "📦"
+   ],
+   "rotulo": "La idea",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Construyeron una caja de madera. Dentro llevó agua, latas de comida y una linterna.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💧",
+     "Agua"
+    ],
+    [
+     "🥫",
+     "Comida"
+    ],
+    [
+     "🔦",
+     "Linterna"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ]
+  },
+  {
+   "texto": "La caja subió a un avión rumbo a Australia, a más de catorce mil kilómetros.",
+   "tipo": "numero",
+   "valor": "14.000",
+   "unidad": "km",
+   "emojis": [
+    "✈️"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En una escala en la India, la dejaron horas al sol en la pista. Dentro hacía un calor terrible.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥵",
+    "☀️"
+   ],
+   "rotulo": "Escala al sol",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Después de unos tres días de viaje, llegó por fin a Perth.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛬",
+    "📦"
+   ],
+   "rotulo": "Perth",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "De noche, abrió la caja desde dentro y salió del almacén del aeropuerto como si nada.",
+   "tipo": "sello",
+   "emojis": [
+    "📦",
+    "🏃"
+   ],
+   "sello": "¡ESCAPÓ!",
+   "fondo": "noche",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Llegó a casa a tiempo. Y nadie lo supo hasta que salió en los periódicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "📰"
+   ],
+   "rotulo": "Llegó a tiempo",
+   "fondo": "pueblo",
+   "personajes": [
+    "atleta",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

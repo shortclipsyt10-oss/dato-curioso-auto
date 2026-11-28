@@ -1,0 +1,183 @@
+{
+ "id": "063-el-pais-que-nunca-existio",
+ "titulo": "El estafador que vendió un país… que no existía 🗺️🤥",
+ "descripcion": "En 1822 un escocés convenció a medio Londres de que era el príncipe de un país rico en América. Vendió tierras, bonos y hasta su propia moneda. El país no existía.",
+ "hashtags": [
+  "#historia",
+  "#estafas",
+  "#datoscuriosos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gregor macgregor",
+  "poyais",
+  "estafa",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "UN PAÍS FALSO",
+  "emojis": [
+   "🗺️",
+   "🤥"
+  ]
+ },
+ "nota_veracidad": "Documentado: Gregor MacGregor, militar escocés que había luchado en las guerras de independencia sudamericanas, se presentó en Londres en 1822 como 'cacique de Poyais', supuesto país en la costa de Mosquitos (actual Honduras). Vendió tierras y bonos, imprimió billetes y difundió una guía falsa. Unos 250 colonos viajaron en 1822-1823 y encontraron selva; la mayoría murió de enfermedades. Fue juzgado en Francia y absuelto; murió en Caracas en 1845. Se trata la parte trágica con respeto.",
+ "fuentes": [
+  "David Sinclair (2003), 'The Land That Never Was'",
+  "The Economist (2012): 'The King of Con-Men'"
+ ],
+ "claves": [
+  "poyais",
+  "país",
+  "estafa",
+  "macgregor",
+  "londres",
+  "bonos"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre vendió un país entero… que nunca existió.",
+   "tipo": "sello",
+   "emojis": [
+    "🗺️"
+   ],
+   "sello": "NO EXISTE",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Londres, mil ochocientos veintidós. Llega Gregor MacGregor, un militar escocés con fama de héroe.",
+   "tipo": "fecha",
+   "anio": "1822",
+   "emojis": [
+    "🎖️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Contaba que un jefe de América le había regalado un país rico y fértil: Poyais.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌴",
+    "💰"
+   ],
+   "rotulo": "El reino de Poyais",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Decía que había ríos con oro, tierras fértiles y hasta una capital con teatro.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🪙",
+     "Ríos con oro"
+    ],
+    [
+     "🌽",
+     "Tierra fértil"
+    ],
+    [
+     "🎭",
+     "Una capital"
+    ]
+   ],
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Imprimió billetes, mapas y un libro de viaje. Y vendió tierras y bonos a miles de personas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💵",
+    "📜"
+   ],
+   "rotulo": "Todo falso",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Unos doscientos cincuenta colonos se subieron a barcos para empezar una nueva vida allí.",
+   "tipo": "numero",
+   "valor": "250",
+   "unidad": "colonos",
+   "emojis": [
+    "⛵"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pero al llegar no había ciudad, ni oro. Solo selva.",
+   "tipo": "versus",
+   "emojis": [
+    "🏰",
+    "🌿"
+   ],
+   "rotulos": [
+    "Lo prometido",
+    "Lo que había"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Por desgracia, muchos enfermaron y no sobrevivieron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🕯️"
+   ],
+   "rotulo": "Una tragedia",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y lo más increíble: MacGregor intentó la misma estafa otra vez en Francia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇫🇷",
+    "🤥"
+   ],
+   "rotulo": "Otra vez",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo juzgaron, pero salió libre. Murió en Caracas, sin devolver nunca el dinero.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "💸"
+   ],
+   "rotulo": "Salió libre",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

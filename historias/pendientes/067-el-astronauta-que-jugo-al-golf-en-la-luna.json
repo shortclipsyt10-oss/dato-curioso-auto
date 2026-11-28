@@ -1,0 +1,169 @@
+{
+ "id": "067-el-astronauta-que-jugo-al-golf-en-la-luna",
+ "titulo": "¿Quién jugó al golf en la Luna? 🏌️🌕",
+ "descripcion": "En 1971 un astronauta escondió un palo de golf en su traje y dio dos golpes en la Luna. Dijo que la pelota voló kilómetros. No fue así.",
+ "hashtags": [
+  "#espacio",
+  "#luna",
+  "#datoscuriosos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "alan shepard",
+  "apolo 14",
+  "golf",
+  "luna"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "GOLF EN LA LUNA",
+  "emojis": [
+   "🏌️",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "Documentado por la NASA y el museo de la USGA: el 6 de febrero de 1971, al final de la misión Apolo 14, Alan Shepard unió una cabeza de hierro 6 al mango de una herramienta de muestras y golpeó dos pelotas con una mano, por la rigidez del traje. Dijo en directo que la segunda voló 'millas y millas'. En 2021 el especialista en imágenes Andy Saunders, junto a la USGA, calculó a partir del vídeo que la primera recorrió unos 22 metros y la segunda unos 37.",
+ "fuentes": [
+  "NASA: Apollo 14 Lunar Surface Journal",
+  "USGA Museum (2021): análisis de Andy Saunders"
+ ],
+ "claves": [
+  "golf",
+  "luna",
+  "shepard",
+  "pelota",
+  "apolo",
+  "astronauta"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos setenta y uno, un astronauta jugó al golf en la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏌️",
+    "🌕"
+   ],
+   "rotulo": "Golf en la Luna",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Se llamaba Alan Shepard y era el comandante de la misión Apolo catorce.",
+   "tipo": "fecha",
+   "anio": "1971",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Antes de despegar, escondió en su traje la cabeza de un palo de golf y dos pelotas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤫",
+    "⛳"
+   ],
+   "rotulo": "Contrabando espacial",
+   "fondo": "laboratorio",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Al terminar su trabajo en la Luna, enganchó la cabeza a una herramienta de recoger rocas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔧",
+    "🪨"
+   ],
+   "rotulo": "Palo casero",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El traje era tan rígido que solo pudo golpear con una mano.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍🚀",
+    "✋"
+   ],
+   "rotulo": "Con una mano",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "El primer golpe salió fatal. La pelota apenas se movió.",
+   "tipo": "sello",
+   "emojis": [
+    "⛳"
+   ],
+   "sello": "¡FALLO!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Con el segundo, gritó por la radio que la pelota había volado kilómetros y kilómetros.",
+   "tipo": "emoji",
+   "emojis": [
+    "📻",
+    "🚀"
+   ],
+   "rotulo": "¡Kilómetros!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero cincuenta años después, unos expertos analizaron el video.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "📼"
+   ],
+   "rotulo": "La revisión",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "La pelota recorrió unos treinta y siete metros. Ni la mitad de un campo de fútbol.",
+   "tipo": "numero",
+   "valor": "37",
+   "unidad": "metros",
+   "emojis": [
+    "⛳"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Aun así, esas dos pelotas siguen allí arriba. Las primeras de golf en otro mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "⛳"
+   ],
+   "rotulo": "Siguen allí",
+   "fondo": "noche"
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

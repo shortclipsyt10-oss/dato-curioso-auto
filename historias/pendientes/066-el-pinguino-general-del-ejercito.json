@@ -1,0 +1,184 @@
+{
+ "id": "066-el-pinguino-general-del-ejercito",
+ "titulo": "El pingüino que es general del ejército de Noruega 🐧🎖️",
+ "descripcion": "En un zoo de Escocia vive un pingüino con título de caballero y rango de general. La guardia del rey de Noruega le hace desfiles.",
+ "hashtags": [
+  "#animales",
+  "#pinguinos",
+  "#datoscuriosos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "nils olav",
+  "pingüino",
+  "noruega",
+  "zoo de edimburgo"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PINGÜINO GENERAL",
+  "emojis": [
+   "🐧",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Documentado: en 1972 el oficial noruego Nils Egelien, de la Guardia Real de Noruega, propuso adoptar un pingüino rey del Zoo de Edimburgo como mascota. Se llamó Nils Olav y ha ido ascendiendo en cada visita del Tattoo militar de Edimburgo: caballero en 2008, brigadier en 2016 y general de división en 2023. El actual es Nils Olav III; el título pasa de un pingüino a otro. Hay una estatua suya en el zoo y en Noruega.",
+ "fuentes": [
+  "Royal Zoological Society of Scotland, Edinburgh Zoo",
+  "BBC News (2023): 'Penguin Sir Nils Olav promoted to major general'"
+ ],
+ "claves": [
+  "pingüino",
+  "general",
+  "noruega",
+  "nils",
+  "olav",
+  "caballero"
+ ],
+ "escenas": [
+  {
+   "texto": "Este pingüino es general del ejército de Noruega. Y es caballero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🎖️"
+   ],
+   "rotulo": "General pingüino",
+   "fondo": "palacio",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Todo empezó en mil novecientos setenta y dos, en el zoo de Edimburgo, en Escocia.",
+   "tipo": "fecha",
+   "anio": "1972",
+   "emojis": [
+    "🐧"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un oficial de la guardia del rey de Noruega se encariñó con los pingüinos del zoo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇳🇴",
+    "🐧"
+   ],
+   "rotulo": "Amor a primera vista",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y propuso algo inesperado: adoptar uno como mascota oficial del regimiento.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🐧"
+   ],
+   "rotulo": "La idea",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo llamaron Nils Olav. Y cada vez que los soldados volvían a Escocia, lo ascendían.",
+   "tipo": "emoji",
+   "emojis": [
+    "⬆️",
+    "🐧"
+   ],
+   "rotulo": "¡Ascendido!",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Cabo, sargento, coronel… y en dos mil ocho, lo nombraron caballero.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🎗️",
+     "Cabo"
+    ],
+    [
+     "🎖️",
+     "Coronel"
+    ],
+    [
+     "⚔️",
+     "Caballero"
+    ]
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Hubo una ceremonia oficial, con la guardia entera en formación para él.",
+   "tipo": "emoji",
+   "emojis": [
+    "💂",
+    "🐧"
+   ],
+   "rotulo": "Desfile real",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "En dos mil veintitrés llegó lo más alto: general.",
+   "tipo": "fecha",
+   "anio": "2023",
+   "emojis": [
+    "🎖️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Eso sí, el rango pasa de un pingüino a otro. El de hoy es Nils Olav tercero.",
+   "tipo": "sello",
+   "emojis": [
+    "🐧",
+    "👑"
+   ],
+   "sello": "NILS OLAV III",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y tiene hasta su propia estatua en el zoo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "🐧"
+   ],
+   "rotulo": "Con estatua",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

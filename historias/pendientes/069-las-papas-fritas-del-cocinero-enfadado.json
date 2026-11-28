@@ -1,0 +1,181 @@
+{
+ "id": "069-las-papas-fritas-del-cocinero-enfadado",
+ "titulo": "La leyenda del cocinero enfadado que inventó las papas fritas de bolsa 🥔😤",
+ "descripcion": "Cuenta la leyenda que en 1853 un cliente devolvió sus papas fritas por gruesas, y el cocinero se vengó cortándolas finísimas. Pero la historia real es otra.",
+ "hashtags": [
+  "#comida",
+  "#historia",
+  "#datoscuriosos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "papas fritas",
+  "george crum",
+  "saratoga",
+  "leyenda"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿POR UN ENFADO?",
+  "emojis": [
+   "🥔",
+   "😤"
+  ]
+ },
+ "nota_veracidad": "La leyenda (George Crum, cocinero del Moon's Lake House en Saratoga Springs, Nueva York, 1853, que cortó las papas finísimas para fastidiar a un cliente, a veces identificado con Cornelius Vanderbilt) es muy popular pero no está comprobada: los relatos aparecen décadas después y el detalle de Vanderbilt casi seguro es falso. Lo que sí consta es que las 'Saratoga chips' se hicieron famosas en esa zona en el siglo XIX, y que el libro de cocina inglés 'The Cook's Oracle' de William Kitchiner (1817) ya trae una receta de papas en rodajas finas fritas. Por eso se narra como leyenda con escena 'duda'.",
+ "fuentes": [
+  "William Kitchiner (1817), 'The Cook's Oracle'",
+  "Smithsonian Magazine: 'The Legend of the Potato Chip'"
+ ],
+ "claves": [
+  "papas",
+  "fritas",
+  "crum",
+  "leyenda",
+  "cocinero",
+  "saratoga"
+ ],
+ "escenas": [
+  {
+   "texto": "Dicen que las papas fritas de bolsa nacieron… por un enfado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "😤"
+   ],
+   "rotulo": "¿Por un enfado?",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Estados Unidos, mil ochocientos cincuenta y tres. Un restaurante junto a un lago en Saratoga.",
+   "tipo": "fecha",
+   "anio": "1853",
+   "emojis": [
+    "🍽️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Según la leyenda, un cliente devolvió su plato de papas fritas a la cocina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍟",
+    "👎"
+   ],
+   "rotulo": "¡Muy gruesas!",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se quejaba de que eran demasiado gruesas y estaban blandas.",
+   "tipo": "emoji",
+   "emojis": [
+    "😒",
+    "🍟"
+   ],
+   "rotulo": "Cliente difícil",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El cocinero, George Crum, se enfadó tanto que decidió vengarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍🍳",
+    "😠"
+   ],
+   "rotulo": "La venganza",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cortó las papas tan finas como el papel, las frió hasta dejarlas crujientes y les echó mucha sal.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔪",
+     "Finísimas"
+    ],
+    [
+     "🔥",
+     "Crujientes"
+    ],
+    [
+     "🧂",
+     "Mucha sal"
+    ]
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Pero el cliente no se enfadó. Le encantaron y pidió más.",
+   "tipo": "sello",
+   "emojis": [
+    "😋"
+   ],
+   "sello": "¡ÉXITO!",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así nacieron, dicen, las famosas papas de Saratoga.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "⭐"
+   ],
+   "rotulo": "Papas de Saratoga",
+   "fondo": "pueblo",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "El problema es que esta historia se contó muchos años después, y nadie puede comprobarla.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "De hecho, un libro de cocina inglés de mil ochocientos diecisiete ya explicaba cómo freír papas en rodajas finas.",
+   "tipo": "fecha",
+   "anio": "1817",
+   "emojis": [
+    "📖"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

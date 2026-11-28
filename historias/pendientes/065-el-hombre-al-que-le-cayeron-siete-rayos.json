@@ -1,0 +1,182 @@
+{
+ "id": "065-el-hombre-al-que-le-cayeron-siete-rayos",
+ "titulo": "Le cayeron 7 rayos… y sobrevivió a todos ⚡😳",
+ "descripcion": "Un guardabosques de Estados Unidos fue alcanzado por un rayo siete veces en su vida. Y siempre salió vivo.",
+ "hashtags": [
+  "#rarezas",
+  "#datoscuriosos",
+  "#record",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "roy sullivan",
+  "rayos",
+  "guardabosques",
+  "récord guinness"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "7 RAYOS",
+  "emojis": [
+   "⚡",
+   "😳"
+  ]
+ },
+ "nota_veracidad": "Documentado por Guinness World Records: Roy Sullivan, guardabosques del Parque Nacional Shenandoah (Virginia, EE. UU.), fue alcanzado por rayos siete veces entre 1942 y 1977 y sobrevivió a todas. Los daños (uña del pie, cejas y pelo quemados) constan en los registros del parque y la prensa de la época. Dos de sus sombreros se exhibieron en museos Guinness. Las probabilidades citadas son estimaciones aproximadas, por eso no se da una cifra exacta.",
+ "fuentes": [
+  "Guinness World Records: 'Most lightning strikes survived'",
+  "National Park Service, Shenandoah National Park"
+ ],
+ "claves": [
+  "rayo",
+  "rayos",
+  "siete",
+  "sullivan",
+  "sobrevivió",
+  "guardabosques"
+ ],
+ "escenas": [
+  {
+   "texto": "A este hombre le cayeron siete rayos… y sobrevivió a todos.",
+   "tipo": "numero",
+   "valor": "7",
+   "unidad": "rayos",
+   "emojis": [
+    "⚡"
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Se llamaba Roy Sullivan y era guardabosques en un parque natural de Virginia, en Estados Unidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌲",
+    "🧢"
+   ],
+   "rotulo": "Roy Sullivan",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "El primer rayo le cayó en mil novecientos cuarenta y dos, en una torre de vigilancia. Perdió una uña del pie.",
+   "tipo": "fecha",
+   "anio": "1942",
+   "emojis": [
+    "⚡"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Después, otro le quemó las cejas mientras conducía su camioneta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛻",
+    "⚡"
+   ],
+   "rotulo": "Rayo número dos",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Luego vinieron más: uno le chamuscó el pelo, otro el hombro.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💇",
+     "El pelo"
+    ],
+    [
+     "💪",
+     "El hombro"
+    ],
+    [
+     "🦶",
+     "Las piernas"
+    ]
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Roy empezó a tener miedo de las tormentas. Cuando veía nubes, se alejaba de todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛈️",
+    "😰"
+   ],
+   "rotulo": "Miedo a las nubes",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Llegó a decir que sentía que una nube lo perseguía.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "🏃"
+   ],
+   "rotulo": "¡Me persigue!",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El último rayo le cayó en mil novecientos setenta y siete, mientras pescaba.",
+   "tipo": "fecha",
+   "anio": "1977",
+   "emojis": [
+    "🎣"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Siete rayos en treinta y cinco años. Y siempre salió vivo.",
+   "tipo": "sello",
+   "emojis": [
+    "⚡",
+    "😳"
+   ],
+   "sello": "SOBREVIVIÓ",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy tiene el récord Guinness, y dos de sus sombreros quemados se mostraron en sus museos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏆",
+    "🎩"
+   ],
+   "rotulo": "Récord Guinness",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

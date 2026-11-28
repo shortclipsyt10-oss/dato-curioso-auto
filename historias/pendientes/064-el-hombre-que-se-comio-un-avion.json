@@ -1,0 +1,185 @@
+{
+ "id": "064-el-hombre-que-se-comio-un-avion",
+ "titulo": "El hombre que se comió un avión entero ✈️🍴",
+ "descripcion": "Un francés se comió bicicletas, televisores y, pieza a pieza, una avioneta completa. Tardó dos años.",
+ "hashtags": [
+  "#rarezas",
+  "#datoscuriosos",
+  "#record",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "michel lotito",
+  "monsieur mangetout",
+  "avión",
+  "récord"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "SE COMIÓ UN AVIÓN",
+  "emojis": [
+   "✈️",
+   "🍴"
+  ]
+ },
+ "nota_veracidad": "Documentado por Guinness World Records y las necrológicas de 2007: Michel Lotito (1950-2007), 'Monsieur Mangetout', tenía pica y un estómago y unos intestinos inusualmente resistentes. Entre 1978 y 1980 se comió una avioneta Cessna 150 cortada en trozos pequeños, con agua y aceite mineral. También bicicletas, carritos de supermercado y televisores. Que se comiera la placa de Guinness es lo que cuenta la propia Guinness y la prensa; se narra con 'dicen'. No es imitable: es peligroso.",
+ "fuentes": [
+  "Guinness World Records: 'Strangest diet'",
+  "The Guardian (2007): obituario de Michel Lotito"
+ ],
+ "claves": [
+  "avión",
+  "metal",
+  "lotito",
+  "comió",
+  "guinness",
+  "estómago"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre se comió un avión entero. Pieza a pieza.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🍴"
+   ],
+   "rotulo": "Se comió un avión",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Se llamaba Michel Lotito, era francés y desde niño comía cosas que nadie debería comer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇫🇷",
+    "🔩"
+   ],
+   "rotulo": "Michel Lotito",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Vidrio, metal, bicicletas enteras… y hasta televisores.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🚲",
+     "Bicicletas"
+    ],
+    [
+     "📺",
+     "Televisores"
+    ],
+    [
+     "🛒",
+     "Carritos"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Los médicos descubrieron que su estómago era muchísimo más resistente de lo normal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "💪"
+   ],
+   "rotulo": "Estómago de acero",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil novecientos setenta y ocho empezó su mayor reto: una avioneta Cessna.",
+   "tipo": "fecha",
+   "anio": "1978",
+   "emojis": [
+    "🛩️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La cortaba en trocitos y se los tragaba con agua y aceite, como si fueran pastillas.",
+   "tipo": "emoji",
+   "emojis": [
+    "✂️",
+    "💧"
+   ],
+   "rotulo": "En trocitos",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Tardó unos dos años en terminarla.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "años",
+   "emojis": [
+    "🛩️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En total, se calcula que comió unas nueve toneladas de metal en su vida.",
+   "tipo": "numero",
+   "valor": "9",
+   "unidad": "toneladas",
+   "emojis": [
+    "🔩"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "El libro Guinness le dio una placa por la dieta más rara… y dicen que también se la comió.",
+   "tipo": "sello",
+   "emojis": [
+    "🏆",
+    "😋"
+   ],
+   "sello": "¡TAMBIÉN!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí: los médicos avisan de que es muy peligroso. Nadie debe intentarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚠️",
+    "🚫"
+   ],
+   "rotulo": "No lo intentes",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

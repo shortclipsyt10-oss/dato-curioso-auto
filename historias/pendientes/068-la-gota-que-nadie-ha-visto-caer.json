@@ -1,0 +1,170 @@
+{
+ "id": "068-la-gota-que-nadie-ha-visto-caer",
+ "titulo": "El experimento de 1927 que sigue en marcha… y casi nadie ha visto caer su gota 💧⏳",
+ "descripcion": "En una universidad de Australia hay un embudo que suelta una gota cada diez años. El científico que lo cuidó medio siglo nunca la vio caer.",
+ "hashtags": [
+  "#ciencia",
+  "#experimento",
+  "#datoscuriosos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "experimento de la gota de brea",
+  "universidad de queensland",
+  "brea",
+  "ciencia"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "1 GOTA CADA 10 AÑOS",
+  "emojis": [
+   "💧",
+   "⏳"
+  ]
+ },
+ "nota_veracidad": "Documentado por la Universidad de Queensland: Thomas Parnell montó el experimento en 1927 y cortó el cuello del embudo en 1930 para mostrar que la brea, que parece sólida y se rompe con un martillo, es un líquido muy viscoso. Han caído nueve gotas (la última en 2014). John Mainstone lo custodió desde 1961 hasta su muerte en 2013 y nunca vio caer una; en 2000 la cámara falló justo cuando cayó. Guinness lo considera el experimento de laboratorio más largo. En 2013 el Trinity College de Dublín grabó la caída de una gota en otro experimento similar; por eso el título dice 'casi nadie'.",
+ "fuentes": [
+  "University of Queensland: 'The Pitch Drop Experiment'",
+  "Premio Ig Nobel de Física 2005 (Parnell y Mainstone)"
+ ],
+ "claves": [
+  "gota",
+  "brea",
+  "experimento",
+  "embudo",
+  "mainstone",
+  "años"
+ ],
+ "escenas": [
+  {
+   "texto": "Hay un experimento que empezó en mil novecientos veintisiete… y todavía no ha terminado.",
+   "tipo": "fecha",
+   "anio": "1927",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En una universidad de Australia, el profesor Thomas Parnell metió brea en un embudo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇦🇺",
+    "⚗️"
+   ],
+   "rotulo": "Thomas Parnell",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La brea parece sólida. Si la golpeas con un martillo, se rompe en pedazos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔨",
+    "🪨"
+   ],
+   "rotulo": "Parece sólida",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pero él quería demostrar que en realidad es un líquido. Muy, muy lento.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🐌"
+   ],
+   "rotulo": "Un líquido lento",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y tenía razón: cae una gota cada diez años, más o menos.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "años por gota",
+   "emojis": [
+    "💧"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Desde entonces solo han caído nueve gotas. Y casi nadie ha visto caer ninguna.",
+   "tipo": "numero",
+   "valor": "9",
+   "unidad": "gotas",
+   "emojis": [
+    "💧"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "El profesor John Mainstone cuidó el experimento durante más de cincuenta años.",
+   "tipo": "emoji",
+   "emojis": [
+    "👴",
+    "🔬"
+   ],
+   "rotulo": "John Mainstone",
+   "fondo": "laboratorio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "En el año dos mil pusieron una cámara para grabar la gota. Y justo cuando cayó… la cámara falló.",
+   "tipo": "sello",
+   "emojis": [
+    "📹"
+   ],
+   "sello": "¡FALLÓ!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Mainstone murió sin verla nunca. La siguiente cayó unos meses después.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕰️",
+    "💧"
+   ],
+   "rotulo": "Por unos meses",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Hoy lo puedes ver en directo por internet. Quizá tú seas el primero en ver la próxima.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "👀"
+   ],
+   "rotulo": "En directo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Lo conocías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

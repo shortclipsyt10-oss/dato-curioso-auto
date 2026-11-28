@@ -1,39 +1,43 @@
-# Aprendizajes (actualizado 2026-11-27)
+# Aprendizajes (actualizado 2026-11-28)
 
 ## Datos disponibles
-- Medición del 27/11 10:32 UTC. 15 videos subidos; 13 con más de 17 h.
-- **La anomalía de ayer se resolvió sola:** Wojtek, Baile 1518, Pulpo, Isla de los Faisanes, Torre Eiffel y Maratón, que estaban a 0-2 visitas, ahora tienen entre 750 y 1.430. YouTube simplemente tardó en empezar a distribuirlos. Siguen a 0: 006 Miel (35 h) y 030 Mike el pollo (15 h); hay que mirarlos mañana antes de sacar conclusiones.
-- Ojo con visitas/hora: los videos recientes salen inflados (el empujón inicial pesa más). Comparo también el total y el ratio de likes.
+- Medición del 28/11 10:27 UTC. 16 videos subidos; 14 con más de 24 h (Mike, 16 h, y Jack, 15 h, se miran con cautela).
+- Visitas/hora favorece a los recientes; comparo también el total y el ratio de likes.
 
-## Ranking
+## Ranking (más de 24 h)
 | Video | Horas | Visitas | /h | Likes % |
 |---|---|---|---|---|
-| 028 Estafador que vendió la Torre Eiffel… dos veces | 20 | 1.219 | 59 | 2,3 |
-| 029 Maratón olímpico más disparatado | 17 | 1.007 | 57 | 2,6 |
-| 005 Pulpo 3 corazones | 38 | 1.429 | 37 | 3,0 |
-| 004 Epidemia de baile 1518 | 41 | 1.336 | 32 | 2,7 |
-| 026 Isla que cambia de país | 23 | 756 | 32 | 3,8 |
-| 015 Ketchup como medicina | 26 | 799 | 30 | **0,8** |
-| 003 Napoleón… por conejos | 44 | 1.203 | 27 | **4,7** |
-| 002 Wojtek | 59 | 1.403 | 24 | 3,6 |
-| 001 Emú | 62 | 1.243 | 20 | 1,9 |
-| 007 Tardígrados | 70 | 1.352 | 19 | 2,4 |
-| 012 Guerra de los pasteles | 50 | 945 | 19 | 2,9 |
-| 013 Yamaguchi | 47 | 651 | 14 | 3,1 |
-| 008 Cleopatra / iPhone | 68 | 376 | 5 | 1,9 |
+| 028 Torre Eiffel… dos veces | 44 | 1.216 | 27 | 2,3 |
+| 015 Ketchup como medicina | 50 | 1.252 | 25 | **0,8** |
+| 029 Maratón más disparatado | 41 | 1.007 | 24 | 2,6 |
+| 005 Pulpo 3 corazones | 62 | 1.427 | 23 | 3,0 |
+| 026 Isla que cambia de país | 47 | 989 | 21 | 3,3 |
+| 004 Baile 1518 | 65 | 1.339 | 20 | 2,7 |
+| 003 Napoleón… por conejos | 68 | 1.212 | 18 | **4,7** |
+| 002 Wojtek | 84 | 1.407 | 17 | 3,6 |
+| 001 Emú | 87 | 1.289 | 15 | 1,9 |
+| 007 Tardígrados | 94 | 1.379 | 15 | 2,3 |
+| 012 Guerra de los pasteles | 74 | 949 | 13 | 2,8 |
+| 013 Yamaguchi | 71 | 651 | 9 | 3,1 |
+| 008 Cleopatra / iPhone | 92 | 377 | 4 | 1,9 |
+| 006 Miel | 60 | **0** | 0 | — |
+
+Fuera de concurso: **030 Mike, el pollo sin cabeza: 1.220 visitas en 16 h (74/h), el arranque más rápido del canal**, pero solo 0,7 % de likes. 031 Jack el babuino: 0 a las 15 h (normal, tardan en arrancar).
 
 ## Qué funciona
-- **Engaños y personajes absurdos con giro final** ("… dos veces"): Torre Eiffel es el arranque más rápido del canal.
-- **Superlativos de historia rara** ("el más disparatado"), con escenas de acción (maratón).
-- **Animal vence o ridiculiza a humanos** (Napoleón/conejos): el que más gusta (mejor ratio de likes); Wojtek también tiene muy buen ratio.
-- Todo lo que llega a distribuirse ronda 1.000-1.400 visitas: el techo actual es parecido entre temas.
+- **Rareza imposible con cifra en el título** ("vivió 18 meses sin cabeza"): Mike bate el récord de velocidad. La gente entra por la incredulidad.
+- **Estafas con giro "…"** (Torre Eiffel… dos veces) y **superlativos absurdos** (maratón) siguen en cabeza.
+- **Animal que ridiculiza a humanos** (Napoleón/conejos, Wojtek): el mejor ratio de likes.
+- Casi todo se estanca en 1.000-1.400 visitas: el techo es de distribución, no de tema.
 
 ## Qué no
-- Comparación de datos sin historia (Cleopatra): el peor, con diferencia.
-- Comida "dato" (ketchup): vistas normales pero casi nadie da like (0,8 %).
+- Comparación de datos sin historia (Cleopatra): el peor.
+- **Curiosidades "de rareza/comida" atraen clics pero no likes** (ketchup 0,8 %, Mike 0,7 %): clic por shock, poca emoción.
+- **006 Miel sigue a 0 visitas tras 60 h**: ya no parece retraso; probablemente YouTube no lo distribuye (revisar si está bloqueado o con restricción).
 - Supervivencia trágica (Yamaguchi): pocas visitas.
 
-## Qué hago distinto hoy (054-061)
-- 5 en la línea ganadora (engaño o personaje absurdo + giro con "…"): Emperador Norton, la broma de los espaguetis de la BBC, Mary Toft y los "partos" de conejos, el Gigante de Cardiff (con su copia falsa), las palomas que guiaban misiles.
-- 3 pruebas: **espacio con cifra** (sonda de 125 millones perdida por un error de unidades), **animal tierno que salva a humanos** (Tama, la gata jefa de estación) y **título en pregunta** de rareza (Suecia cambia de carril en un día).
-- Próxima vez: ver si Miel y Mike siguen a 0, y comparar engaños (028, 054-057) contra animales (046-049, 058, 060).
+## Qué hago distinto hoy (062-069)
+- 5 en la línea ganadora: estafa/absurdo con "…" (el atleta que se envió por correo, el país que no existía), rareza imposible con cifra (el hombre que se comió un avión, 7 rayos), animal que se burla del ejército (pingüino general de Noruega).
+- Para subir likes en las rarezas: más protagonista humano y final emotivo o con remate, no solo el dato.
+- 3 pruebas: **título en pregunta** de espacio (golf en la Luna, con giro de "mintió"), **ciencia con fecha y cifra larga** (la gota de brea de 1927) y **comida contada como leyenda** con escena duda (papas fritas del cocinero enfadado).
+- Próxima vez: comprobar si Miel sigue a 0, si Mike mantiene ritmo y comparar las estafas (054-057, 062-063) con las rarezas (064-065).
