@@ -1,0 +1,190 @@
+{
+ "id": "076-el-hombre-con-una-ventana-en-el-estomago",
+ "titulo": "El hombre con un agujero en el estómago que enseñó cómo digerimos 🕳️🍖",
+ "descripcion": "En 1822 un disparo dejó a Alexis St. Martin con un agujero en el estómago que nunca cerró. Un médico lo aprovechó para hacer experimentos durante años.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cuerpohumano",
+  "#ciencia",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "alexis st martin",
+  "william beaumont",
+  "digestión",
+  "historia de la medicina"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¡UNA VENTANA AL ESTÓMAGO!",
+  "emojis": [
+   "🕳️",
+   "🍖"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 6 de junio de 1822, en la isla Mackinac (Míchigan), Alexis St. Martin recibió un disparo accidental. El médico militar William Beaumont lo salvó; la herida dejó una fístula permanente al estómago. Beaumont hizo unos 238 experimentos (metía comida atada a un hilo y la sacaba) y publicó en 1833 'Experiments and Observations on the Gastric Juice'. St. Martin vivió hasta 1880 y tuvo varios hijos. Su relación fue desigual: St. Martin trabajaba para Beaumont y llegó a escapar.",
+ "fuentes": [
+  "William Beaumont (1833), 'Experiments and Observations on the Gastric Juice and the Physiology of Digestion'",
+  "Smithsonian Magazine: 'The Man With a Hole in His Stomach'"
+ ],
+ "claves": [
+  "estómago",
+  "agujero",
+  "beaumont",
+  "digestión",
+  "hilo",
+  "disparo"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre vivió con un agujero en el estómago. Y gracias a él sabemos cómo digerimos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕳️",
+    "🍖"
+   ],
+   "rotulo": "¡Un agujero!",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Mil ochocientos veintidós. Al joven Alexis St. Martin se le dispara una escopeta por accidente.",
+   "tipo": "fecha",
+   "emojis": [
+    "💥"
+   ],
+   "anio": "1822",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Nadie cree que sobreviva. Pero el médico William Beaumont lo cura.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺"
+   ],
+   "rotulo": "Lo salva",
+   "fondo": "pueblo",
+   "personajes": [
+    "medico",
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero la herida no cierra: queda un agujero directo a su estómago.",
+   "tipo": "sello",
+   "emojis": [
+    "🕳️"
+   ],
+   "sello": "¡ABIERTO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Al médico se le ocurre algo nunca visto: mirar dentro de un estómago vivo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "💡"
+   ],
+   "rotulo": "Una idea",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ata trozos de comida a un hilo, los mete por el agujero y los saca cada cierto tiempo.",
+   "tipo": "lista",
+   "rotulo": "El experimento",
+   "items": [
+    [
+     "🍖",
+     "Comida"
+    ],
+    [
+     "🧵",
+     "Atada a un hilo"
+    ],
+    [
+     "⏱️",
+     "Sacar y mirar"
+    ]
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Así descubre que el estómago digiere con un jugo ácido, no solo machacando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪"
+   ],
+   "rotulo": "Jugo gástrico",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Hizo más de doscientas pruebas durante años. Alexis llegó a escaparse más de una vez.",
+   "tipo": "numero",
+   "emojis": [
+    "🏃"
+   ],
+   "rotulo": "Experimentos",
+   "valor": "238",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En mil ochocientos treinta y tres publicó su libro, la base de lo que sabemos sobre la digestión.",
+   "tipo": "fecha",
+   "emojis": [
+    "📖"
+   ],
+   "anio": "1833",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "¿Y Alexis? Vivió hasta los setenta y tantos años, con su agujero, y tuvo varios hijos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍👧‍👦",
+    "😊"
+   ],
+   "rotulo": "Vivió mucho",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

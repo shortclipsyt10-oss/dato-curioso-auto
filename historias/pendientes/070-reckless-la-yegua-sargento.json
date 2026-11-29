@@ -1,0 +1,180 @@
+{
+ "id": "070-reckless-la-yegua-sargento",
+ "titulo": "La yegua que llegó a sargento en una guerra 🐴🎖️",
+ "descripcion": "Costó doscientos cincuenta dólares y acabó con rango de sargento. Esta es la historia de Reckless, la yegua de los marines.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sargento reckless",
+  "yegua",
+  "guerra de corea",
+  "marines"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¡SARGENTO YEGUA!",
+  "emojis": [
+   "🐴",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Reckless existió y está muy documentada: comprada en Seúl en 1952 por el teniente Eric Pedersen, cargó munición en la batalla de Outpost Vegas (marzo de 1953), fue herida dos veces y ascendida a sargento (1954) y sargento de estado mayor (1959). La cifra de 51 viajes en un día procede de los informes y relatos de los marines. Sus gustos (huevos revueltos, refrescos) los recogen sus biógrafos.",
+ "fuentes": [
+  "Robin Hutton (2014), 'Sgt. Reckless: America's War Horse'",
+  "Andrew Geer (1955), 'Reckless: Pride of the Marines'",
+  "Smithsonian Magazine: 'Sgt. Reckless, the Horse Who Became a Marine'"
+ ],
+ "claves": [
+  "reckless",
+  "yegua",
+  "sargento",
+  "marines",
+  "munición",
+  "cincuenta",
+  "viajes"
+ ],
+ "escenas": [
+  {
+   "texto": "Una yegua pequeña llegó a sargento en plena guerra. Y se lo ganó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "🎖️"
+   ],
+   "rotulo": "¡Sargento!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Corea, mil novecientos cincuenta y dos. Unos marines estadounidenses necesitaban ayuda para cargar munición.",
+   "tipo": "fecha",
+   "emojis": [
+    "📦"
+   ],
+   "anio": "1952",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Su teniente compró una yegua a un chico coreano por doscientos cincuenta dólares.",
+   "tipo": "numero",
+   "emojis": [
+    "🐴"
+   ],
+   "rotulo": "Dólares",
+   "valor": "250",
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial",
+    "nino"
+   ]
+  },
+  {
+   "texto": "La llamaron Reckless, que significa temeraria.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "⚡"
+   ],
+   "rotulo": "Temeraria",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Aprendió a tumbarse cuando había peligro y a ir sola por los caminos de montaña.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "⛰️"
+   ],
+   "rotulo": "Aprende sola",
+   "fondo": "campo",
+   "accion": "andar"
+  },
+  {
+   "texto": "En una sola batalla, en mil novecientos cincuenta y tres, hizo cincuenta y un viajes cargando munición.",
+   "tipo": "numero",
+   "emojis": [
+    "🐴"
+   ],
+   "rotulo": "Viajes en un día",
+   "valor": "51",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "La hirieron dos veces, y aun así siguió caminando.",
+   "tipo": "sello",
+   "emojis": [
+    "🩹"
+   ],
+   "rotulo": "Herida",
+   "sello": "¡NO PARÓ!",
+   "fondo": "campo",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Los marines la adoraban. Comía huevos revueltos, tortitas y hasta bebía refresco con ellos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍳",
+    "🥞",
+    "🥤"
+   ],
+   "rotulo": "Una más",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Al terminar la guerra la nombraron sargento oficialmente, con desfile incluido.",
+   "tipo": "sello",
+   "emojis": [
+    "🎖️",
+    "🐴"
+   ],
+   "sello": "SARGENTO",
+   "fondo": "ciudad",
+   "personajes": [
+    "general",
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Hoy tiene estatuas en Estados Unidos y está considerada una heroína de guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗽",
+    "🏅"
+   ],
+   "rotulo": "Heroína",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

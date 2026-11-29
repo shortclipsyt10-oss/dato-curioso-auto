@@ -1,0 +1,186 @@
+{
+ "id": "075-el-aterrizaje-de-gagarin",
+ "titulo": "¿Quién recibió al primer hombre que volvió del espacio? 👵🚀",
+ "descripcion": "Yuri Gagarin dio la vuelta a la Tierra en 1961. Pero no aterrizó ante cámaras ni generales: lo recibieron una abuela, su nieta y una vaca.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#historia",
+  "#gagarin",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "yuri gagarin",
+  "vostok 1",
+  "1961",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¡LO VIO UNA ABUELA!",
+  "emojis": [
+   "👵",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 12 de abril de 1961 Gagarin voló en la Vostok 1 (108 minutos). Se eyectó a unos siete kilómetros de altura y bajó en paracaídas por separado, algo que la URSS ocultó durante años. Aterrizó cerca de Saratov y lo encontraron la campesina Anna Tajtárova y su nieta Rita; los relatos citan su frase de que era soviético y buscaba un teléfono para llamar a Moscú. La vaca aparece en varios testimonios, pero es un detalle menor.",
+ "fuentes": [
+  "Agencia Espacial Europea (ESA): 'Yuri Gagarin, first human in space'",
+  "Jamie Doran y Piers Bizony (1998), 'Starman: The Truth Behind the Legend of Yuri Gagarin'",
+  "NASA History: 'Vostok 1'"
+ ],
+ "claves": [
+  "gagarin",
+  "abuela",
+  "espacio",
+  "paracaídas",
+  "nieta",
+  "moscú",
+  "teléfono"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer hombre que volvió del espacio no lo recibió un general. Lo recibió una abuela.",
+   "tipo": "emoji",
+   "emojis": [
+    "👵",
+    "🚀"
+   ],
+   "rotulo": "¿Una abuela?",
+   "fondo": "campo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Doce de abril de mil novecientos sesenta y uno. Yuri Gagarin despega en una nave soviética.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚀"
+   ],
+   "anio": "1961",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Da una vuelta completa a la Tierra en ciento ocho minutos.",
+   "tipo": "numero",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Minutos",
+   "valor": "108",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Pero al volver, no se queda en la nave. A siete kilómetros de altura, salta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂"
+   ],
+   "rotulo": "¡Salta!",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "La Unión Soviética lo ocultó durante años, porque las reglas pedían aterrizar dentro.",
+   "tipo": "sello",
+   "emojis": [
+    "🤫"
+   ],
+   "sello": "SECRETO",
+   "fondo": "campo",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Baja en paracaídas sobre un campo cerca de Saratov, en Rusia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "🌾"
+   ],
+   "rotulo": "Saratov",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Allí estaban una campesina, su nieta y una vaca.",
+   "tipo": "lista",
+   "rotulo": "Comité de bienvenida",
+   "items": [
+    [
+     "👵",
+     "Una abuela"
+    ],
+    [
+     "👧",
+     "Su nieta"
+    ],
+    [
+     "🐄",
+     "Una vaca"
+    ]
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "anciano",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Al ver a un hombre con traje naranja y casco caído del cielo, se asustaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "😨",
+    "🧑‍🚀"
+   ],
+   "rotulo": "¡Del cielo!",
+   "fondo": "campo",
+   "personajes": [
+    "anciano",
+    "nino",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Gagarin les gritó que era soviético como ellas, y que necesitaba un teléfono para llamar a Moscú.",
+   "tipo": "emoji",
+   "emojis": [
+    "☎️"
+   ],
+   "rotulo": "Llamar a Moscú",
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Horas después, era el hombre más famoso del planeta.",
+   "tipo": "sello",
+   "emojis": [
+    "🌟"
+   ],
+   "sello": "HÉROE",
+   "fondo": "ciudad",
+   "personajes": [
+    "explorador",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

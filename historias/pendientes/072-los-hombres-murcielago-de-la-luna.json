@@ -1,0 +1,181 @@
+{
+ "id": "072-los-hombres-murcielago-de-la-luna",
+ "titulo": "El periódico que dijo que había hombres murciélago en la Luna… y le creyeron 🌙🦇",
+ "descripcion": "En 1835 un periódico de Nueva York publicó que un astrónomo había visto vida en la Luna. Unicornios, castores y hombres con alas. Y se vendió como nunca.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#luna",
+  "#bulos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gran engaño de la luna",
+  "new york sun",
+  "1835",
+  "bulo"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿VIDA EN LA LUNA?",
+  "emojis": [
+   "🌙",
+   "🦇"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en agosto de 1835 The Sun de Nueva York publicó seis artículos atribuidos falsamente al astrónomo John Herschel describiendo unicornios, castores bípedos y 'hombres murciélago' (Vespertilio-homo). Las ventas se dispararon. El autor más probable es el periodista Richard Adams Locke. Cuánta gente lo creyó es discutido; muchos lectores sí lo tomaron en serio al principio. El periódico nunca se retractó formalmente.",
+ "fuentes": [
+  "The Sun (Nueva York), 25-31 de agosto de 1835",
+  "Matthew Goodman (2008), 'The Sun and the Moon'",
+  "Museum of Hoaxes: 'The Great Moon Hoax'"
+ ],
+ "claves": [
+  "luna",
+  "murciélago",
+  "periódico",
+  "herschel",
+  "unicornios",
+  "seis"
+ ],
+ "escenas": [
+  {
+   "texto": "Un periódico anunció que había hombres murciélago en la Luna. Y mucha gente se lo creyó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🦇"
+   ],
+   "rotulo": "¿En la Luna?",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Nueva York, mil ochocientos treinta y cinco. El periódico The Sun publica una noticia increíble.",
+   "tipo": "fecha",
+   "emojis": [
+    "📰"
+   ],
+   "anio": "1835",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Dice que el famoso astrónomo John Herschel ha construido un telescopio gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔭"
+   ],
+   "rotulo": "Telescopio gigante",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y que con él ha visto la Luna como nunca: con bosques, mares y animales.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌲",
+    "🌊",
+    "🌙"
+   ],
+   "rotulo": "Vida en la Luna",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Unicornios azules, castores que andan a dos patas…",
+   "tipo": "emoji",
+   "emojis": [
+    "🦄",
+    "🦫"
+   ],
+   "rotulo": "Fauna lunar",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y lo más loco: hombres con alas de murciélago que volaban y hablaban.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦇",
+    "🧑"
+   ],
+   "rotulo": "Hombres murciélago",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Publicó seis artículos seguidos. La gente hacía cola para comprar el periódico.",
+   "tipo": "lista",
+   "rotulo": "Seis artículos",
+   "items": [
+    [
+     "📰",
+     "Seis artículos"
+    ],
+    [
+     "🏃",
+     "Colas en la calle"
+    ],
+    [
+     "💰",
+     "Ventas récord"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Pero el astrónomo no sabía nada. Todo era inventado.",
+   "tipo": "sello",
+   "emojis": [
+    "🤥"
+   ],
+   "sello": "FALSO",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Herschel estaba en Sudáfrica, observando estrellas, y se enteró después.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🤦"
+   ],
+   "rotulo": "Ni se enteró",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Y el periódico? Nunca pidió perdón. Se había vuelto uno de los más vendidos del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏆",
+    "📰"
+   ],
+   "rotulo": "Ganó igual",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

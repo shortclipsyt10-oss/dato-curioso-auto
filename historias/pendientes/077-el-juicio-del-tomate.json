@@ -1,0 +1,181 @@
+{
+ "id": "077-el-juicio-del-tomate",
+ "titulo": "¿El tomate es fruta? El Tribunal Supremo de EE. UU. dijo que no 🍅⚖️",
+ "descripcion": "En 1893 una familia llevó al Tribunal Supremo una pregunta de cocina: si el tomate es fruta o verdura. Había mucho dinero en juego.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#historia",
+  "#tomate",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "nix contra hedden",
+  "tomate",
+  "fruta o verdura",
+  "1893"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿FRUTA O VERDURA?",
+  "emojis": [
+   "🍅",
+   "⚖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: caso Nix v. Hedden, 149 U.S. 304, decidido el 10 de mayo de 1893 por unanimidad (ponente, el juez Horace Gray). La ley arancelaria de 1883 gravaba las verduras importadas y no las frutas; la familia Nix, importadora, alegó que el tomate es botánicamente un fruto. Se leyeron definiciones de diccionarios en el juicio. El tribunal decidió que, en el lenguaje común, es una verdura porque se come en la comida principal y no de postre. Botánicamente sigue siendo un fruto.",
+ "fuentes": [
+  "Tribunal Supremo de EE. UU., Nix v. Hedden, 149 U.S. 304 (1893)",
+  "Smithsonian Magazine: 'Why the Supreme Court Ruled Tomatoes Are Vegetables'"
+ ],
+ "claves": [
+  "tomate",
+  "fruta",
+  "verdura",
+  "tribunal",
+  "supremo",
+  "impuesto",
+  "postre"
+ ],
+ "escenas": [
+  {
+   "texto": "El Tribunal Supremo de Estados Unidos tuvo que decidir si el tomate es fruta o verdura.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍅",
+    "⚖️"
+   ],
+   "rotulo": "¿En serio?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Todo por dinero. En mil ochocientos ochenta y tres, una ley puso impuestos a las verduras que venían de fuera. A las frutas, no.",
+   "tipo": "fecha",
+   "emojis": [
+    "💰"
+   ],
+   "anio": "1883",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "La familia Nix importaba tomates y no quería pagar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍅",
+    "📦"
+   ],
+   "rotulo": "No pagamos",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Su argumento: el tomate tiene semillas y nace de una flor. Para la ciencia, es una fruta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌼",
+    "🍅"
+   ],
+   "rotulo": "Es fruta",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El caso llegó hasta el Tribunal Supremo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️"
+   ],
+   "rotulo": "Al Supremo",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En el juicio se leyeron diccionarios en voz alta para definir fruta y verdura.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🗣️"
+   ],
+   "rotulo": "Diccionarios",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En mil ochocientos noventa y tres llegó la sentencia, y fue unánime.",
+   "tipo": "fecha",
+   "emojis": [
+    "🔨"
+   ],
+   "anio": "1893",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Los jueces dijeron que, aunque sea fruta para los botánicos, la gente lo come en la cena y no de postre.",
+   "tipo": "versus",
+   "emojis": [
+    "🍅",
+    "🍰"
+   ],
+   "rotulos": [
+    "Cena",
+    "Postre"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Así que, a efectos legales, el tomate es una verdura.",
+   "tipo": "sello",
+   "emojis": [
+    "🍅"
+   ],
+   "sello": "VERDURA",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "La familia Nix perdió el juicio, y tuvo que pagar sus impuestos.",
+   "tipo": "emoji",
+   "emojis": [
+    "😩",
+    "💸"
+   ],
+   "rotulo": "Perdieron",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

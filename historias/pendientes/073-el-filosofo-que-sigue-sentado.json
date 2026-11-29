@@ -1,0 +1,182 @@
+{
+ "id": "073-el-filosofo-que-sigue-sentado",
+ "titulo": "El filósofo que lleva casi 200 años sentado en una universidad 🪑🎩",
+ "descripcion": "Jeremy Bentham pidió en su testamento que conservaran su cuerpo, vestido y sentado. Lleva ahí desde 1832. Y su cabeza tiene su propia historia.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rarezas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "jeremy bentham",
+  "auto-icono",
+  "ucl",
+  "londres"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¡SIGUE AHÍ!",
+  "emojis": [
+   "🪑",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "Comprobado por el University College London: Bentham murió en 1832 y pidió en su testamento ser conservado como 'auto-icono'. La cabeza momificada quedó mal y se sustituyó por una de cera; la real se guardó aparte y en 1975 unos estudiantes del King's College la secuestraron y pidieron un rescate para caridad. Lo de que asiste a las reuniones del consejo 'presente pero sin voto' es en gran parte leyenda: solo ocurrió en ocasiones especiales (por ejemplo, en 2013), por eso va en escena 'duda'.",
+ "fuentes": [
+  "University College London: 'Auto-Icon' (ucl.ac.uk/bentham-project)",
+  "Testamento de Jeremy Bentham (1832)"
+ ],
+ "claves": [
+  "bentham",
+  "filósofo",
+  "sentado",
+  "cabeza",
+  "cera",
+  "estudiantes",
+  "testamento"
+ ],
+ "escenas": [
+  {
+   "texto": "En una universidad de Londres hay un filósofo sentado desde hace casi doscientos años. Y está muerto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🎩"
+   ],
+   "rotulo": "¿Sigue ahí?",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Se llamaba Jeremy Bentham, y murió en mil ochocientos treinta y dos.",
+   "tipo": "fecha",
+   "emojis": [
+    "🕯️"
+   ],
+   "anio": "1832",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "En su testamento dejó una petición muy rara.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜"
+   ],
+   "rotulo": "Su última voluntad",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Quería que conservaran su cuerpo, lo vistieran con su ropa y lo sentaran en su silla.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦴",
+     "Conservar el cuerpo"
+    ],
+    [
+     "🎩",
+     "Con su ropa"
+    ],
+    [
+     "🪑",
+     "En su silla"
+    ]
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Sus amigos cumplieron. Pero la cabeza salió fatal y tuvieron que ponerle una de cera.",
+   "tipo": "sello",
+   "emojis": [
+    "🗿"
+   ],
+   "sello": "DE CERA",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "La cabeza de verdad se guardó aparte.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦"
+   ],
+   "rotulo": "Guardada aparte",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "En mil novecientos setenta y cinco, unos estudiantes de otra universidad la robaron y pidieron un rescate.",
+   "tipo": "fecha",
+   "emojis": [
+    "🧑‍🎓",
+    "💰"
+   ],
+   "anio": "1975",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Tuvieron que devolverla, y hoy está guardada bajo llave.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔒"
+   ],
+   "rotulo": "Bajo llave",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Dicen que a veces lo llevan a las reuniones y lo anotan como presente, pero sin voto.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Lo que sí es verdad: cualquiera puede ir a verlo. Sigue ahí sentado, con su bastón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "👀"
+   ],
+   "rotulo": "Visitable",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente",
+    "anciano"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

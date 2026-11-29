@@ -1,0 +1,186 @@
+{
+ "id": "071-el-oso-real-de-winnie-the-pooh",
+ "titulo": "El oso de verdad que inspiró a Winnie the Pooh 🐻🍯",
+ "descripcion": "En 1914 un soldado compró una osita por veinte dólares en una estación de tren. Sin saberlo, acababa de crear a Winnie the Pooh.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#winniethepooh",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "winnie the pooh",
+  "winnipeg",
+  "harry colebourn",
+  "zoo de londres"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¡ERA REAL!",
+  "emojis": [
+   "🐻",
+   "🍯"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el teniente veterinario canadiense Harry Colebourn compró una osa negra en White River (Ontario) en agosto de 1914 por 20 dólares, la llamó Winnipeg, la llevó a Inglaterra como mascota y la dejó en el Zoo de Londres. Christopher Robin Milne la visitaba y llamó Winnie a su peluche; A. A. Milne publicó 'Winnie-the-Pooh' en 1926. El zoo confirma que los niños podían entrar con ella.",
+ "fuentes": [
+  "Lindsay Mattick (2015), 'Finding Winnie' (bisnieta de Colebourn)",
+  "Zoological Society of London (ZSL): 'Winnie the bear'",
+  "Diarios de Harry Colebourn, Museo de Manitoba"
+ ],
+ "claves": [
+  "winnipeg",
+  "winnie",
+  "osa",
+  "veinte",
+  "dólares",
+  "zoo",
+  "christopher"
+ ],
+ "escenas": [
+  {
+   "texto": "Winnie the Pooh existió de verdad. Y era una osa de un ejército.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🍯"
+   ],
+   "rotulo": "¡Era real!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "oso"
+   ]
+  },
+  {
+   "texto": "Canadá, mil novecientos catorce. Un tren lleno de soldados va camino de la guerra.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚂"
+   ],
+   "anio": "1914",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "En una parada, el veterinario Harry Colebourn ve a un cazador con una osita huérfana.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻"
+   ],
+   "rotulo": "Una osita",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "oso"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se la compra por veinte dólares.",
+   "tipo": "numero",
+   "emojis": [
+    "💵"
+   ],
+   "rotulo": "Dólares",
+   "valor": "20",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "oso"
+   ]
+  },
+  {
+   "texto": "La llama Winnipeg, como su ciudad, y la osa se convierte en la mascota del regimiento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "⭐"
+   ],
+   "rotulo": "Winnipeg",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "oso"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero cuando los envían al frente en Francia, no puede llevarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "😢"
+   ],
+   "rotulo": "No puede ir",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "oso"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que la deja en el zoo de Londres. Allí, Winnie era tan mansa que los niños podían jugar con ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧒",
+    "🐻"
+   ],
+   "rotulo": "Zoo de Londres",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "oso"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Uno de esos niños se llamaba Christopher Robin.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧒"
+   ],
+   "rotulo": "Christopher Robin",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "oso"
+   ]
+  },
+  {
+   "texto": "Le gustaba tanto que bautizó a su osito de peluche como Winnie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧸"
+   ],
+   "rotulo": "Winnie",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Su padre, el escritor Alan Milne, escribió cuentos sobre ese peluche. Y en mil novecientos veintiséis nació Winnie the Pooh.",
+   "tipo": "fecha",
+   "emojis": [
+    "📖",
+    "🍯"
+   ],
+   "anio": "1926",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "nino"
+   ]
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

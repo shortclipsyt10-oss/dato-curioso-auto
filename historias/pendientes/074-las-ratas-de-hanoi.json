@@ -1,0 +1,175 @@
+{
+ "id": "074-las-ratas-de-hanoi",
+ "titulo": "Pagaban por cada rata muerta… y la gente empezó a criarlas 🐀💰",
+ "descripcion": "En 1902 el gobierno de Hanói pagó un céntimo por cada cola de rata. Lo que pasó después es un ejemplo perfecto de cómo un plan puede salir al revés.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#ratas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ratas de hanói",
+  "1902",
+  "efecto cobra",
+  "historia curiosa"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¡SALIÓ AL REVÉS!",
+  "emojis": [
+   "🐀",
+   "💰"
+  ]
+ },
+ "nota_veracidad": "Documentado por el historiador Michael G. Vann a partir de archivos coloniales franceses: en 1902 la administración de Hanói, plagada de ratas en sus nuevas alcantarillas, pagó una recompensa por cada cola entregada. Aparecieron ratas vivas sin cola y se sospechó de granjas de ratas en las afueras; la recompensa se canceló. Lo de las granjas lo cuentan los informes de la época, aunque su tamaño no se conoce bien.",
+ "fuentes": [
+  "Michael G. Vann (2003), 'Of Rats, Rice, and Race: The Great Hanoi Rat Massacre', French Colonial History 4",
+  "Freakonomics Radio (2012), 'The Cobra Effect'"
+ ],
+ "claves": [
+  "ratas",
+  "colas",
+  "céntimo",
+  "hanói",
+  "granjas",
+  "recompensa"
+ ],
+ "escenas": [
+  {
+   "texto": "Una ciudad pagó por matar ratas. Y acabó con más ratas que nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "💰"
+   ],
+   "rotulo": "¿Más ratas?",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Hanói, mil novecientos dos. La ciudad acababa de estrenar alcantarillas modernas.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏙️"
+   ],
+   "anio": "1902",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "El problema: las alcantarillas eran el paraíso de las ratas. Había miles.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "🐀",
+    "🐀"
+   ],
+   "rotulo": "Miles de ratas",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "El gobierno contrató cazadores, pero no daban abasto.",
+   "tipo": "emoji",
+   "emojis": [
+    "😩"
+   ],
+   "rotulo": "No dan abasto",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que ofreció un premio a cualquiera: un céntimo por cada cola de rata.",
+   "tipo": "numero",
+   "emojis": [
+    "🪙"
+   ],
+   "rotulo": "Céntimo por cola",
+   "valor": "1",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Para no tocar ratas muertas, solo había que entregar la cola. Llegaron miles de colas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "📦"
+   ],
+   "rotulo": "Montañas de colas",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero pronto vieron algo raro: ratas vivas corriendo por la calle… sin cola.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "❓"
+   ],
+   "rotulo": "¿Sin cola?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La gente les cortaba la cola y las soltaba, para que tuvieran más crías.",
+   "tipo": "sello",
+   "emojis": [
+    "✂️",
+    "🐀"
+   ],
+   "sello": "¡TRAMPA!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Según los informes, en las afueras aparecieron hasta granjas de ratas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏚️",
+    "🐀"
+   ],
+   "rotulo": "Granjas de ratas",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "El gobierno canceló el premio. Hoy se usa como ejemplo de un plan que sale justo al revés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔄"
+   ],
+   "rotulo": "Al revés",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
