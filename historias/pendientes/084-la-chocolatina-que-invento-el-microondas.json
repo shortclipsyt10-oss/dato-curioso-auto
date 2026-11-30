@@ -1,0 +1,180 @@
+{
+ "id": "084-la-chocolatina-que-invento-el-microondas",
+ "titulo": "Se le derritió una chocolatina en el bolsillo… e inventó el microondas 🍫📡",
+ "descripcion": "En 1945 un ingeniero que trabajaba con radares notó algo pegajoso en el bolsillo. De ahí salió el aparato que hoy tienes en la cocina.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#inventos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "percy spencer",
+  "microondas",
+  "inventos",
+  "radarange",
+  "raytheon"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "UN INVENTO POR ACCIDENTE",
+  "emojis": [
+   "🍫",
+   "📡"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Percy Spencer, ingeniero de Raytheon que trabajaba con magnetrones para radar, notó hacia 1945 que una chocolatina se le había derretido en el bolsillo junto a un magnetrón encendido. Luego probó con maíz (palomitas) y con un huevo. La patente se pidió en 1945 y se concedió en 1950 (US 2.495.429). El primer microondas comercial, el Radarange (1947), medía cerca de 1,8 m y pesaba unos 340 kg. Spencer dejó la escuela muy joven y fue autodidacta. Que el huevo explotara en la cara de un compañero es una anécdota repetida pero poco documentada: escena de duda. Raytheon pagaba una prima simbólica por patente (se cita a menudo 2 dólares); no se menciona.",
+ "fuentes": [
+  "Smithsonian Magazine: 'The History of the Microwave Oven'",
+  "Patente US 2.495.429 (1950), Percy L. Spencer",
+  "Raytheon Technologies, historia de la compañía"
+ ],
+ "claves": [
+  "chocolatina",
+  "microondas",
+  "bolsillo",
+  "palomitas",
+  "huevo",
+  "radar",
+  "Spencer"
+ ],
+ "escenas": [
+  {
+   "texto": "El microondas existe porque a un hombre se le derritió una chocolatina en el bolsillo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍫",
+    "📡"
+   ],
+   "rotulo": "¿En serio?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Mil novecientos cuarenta y cinco. Percy Spencer trabaja en Estados Unidos con aparatos de radar.",
+   "tipo": "fecha",
+   "emojis": [
+    "📡"
+   ],
+   "anio": "1945",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Un detalle: Percy dejó la escuela de niño. Todo lo había aprendido solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🧠"
+   ],
+   "rotulo": "Autodidacta",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Un día, junto a un aparato encendido, nota algo pegajoso en el bolsillo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😳"
+   ],
+   "rotulo": "¿Qué es esto?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Era su chocolatina. Completamente derretida, sin fuego y sin calor.",
+   "tipo": "sello",
+   "emojis": [
+    "🍫"
+   ],
+   "sello": "¡DERRETIDA!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Curioso, pone delante unos granos de maíz… y empiezan a saltar por todo el laboratorio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍿",
+    "💥"
+   ],
+   "rotulo": "¡Palomitas!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Según cuentan, después probó con un huevo, y le explotó en la cara a un compañero.",
+   "tipo": "duda",
+   "emojis": [
+    "🥚",
+    "💥"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Su empresa patentó la idea, y en mil novecientos cuarenta y siete vendió el primer microondas.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏭"
+   ],
+   "anio": "1947",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Medía casi dos metros y pesaba como un piano de cola: unos trescientos cuarenta kilos.",
+   "tipo": "numero",
+   "emojis": [
+    "🏋️"
+   ],
+   "rotulo": "Gigante",
+   "valor": "340",
+   "unidad": "kilos",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Hoy cabe en cualquier cocina. Y todo empezó con un bolsillo manchado de chocolate.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍫",
+    "🏠"
+   ],
+   "rotulo": "Gracias, Percy",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Lo sabías? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

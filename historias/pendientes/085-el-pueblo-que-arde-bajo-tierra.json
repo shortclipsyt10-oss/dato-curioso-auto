@@ -1,0 +1,186 @@
+{
+ "id": "085-el-pueblo-que-arde-bajo-tierra",
+ "titulo": "El pueblo que lleva más de 60 años ardiendo bajo tierra 🔥🏚️",
+ "descripcion": "En 1962 alguien quemó basura en Centralia, Pensilvania. El fuego llegó a una mina de carbón y nunca se apagó.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#rarezas",
+  "#historia",
+  "#centralia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "centralia",
+  "pensilvania",
+  "incendio de mina",
+  "pueblo fantasma",
+  "carbón"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "ARDE DESDE 1962",
+  "emojis": [
+   "🔥",
+   "🏚️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el incendio de la mina de Centralia (Pensilvania) empezó en mayo de 1962; la explicación más aceptada es la quema de basura en un antiguo pozo minero usado como vertedero, aunque se han propuesto otras causas, por eso se dice 'la explicación más aceptada' en la nota y la narración evita culpables. El fuego pasó a las vetas de carbón y a las galerías abandonadas. En 1979 el dueño de una gasolinera midió unos 78 °C en su depósito. En 1981 un niño de 12 años cayó en un socavón humeante y lo rescató su primo. En 1984 el Congreso destinó unos 42 millones de dólares a realojar a los vecinos; en 1992 el estado expropió el pueblo y en 2002 se retiró su código postal. En el censo de 2020 quedaban cinco habitantes. Se estima que el fuego puede durar más de un siglo. No hubo muertos.",
+ "fuentes": [
+  "Departamento de Protección Ambiental de Pensilvania: Centralia Mine Fire",
+  "David DeKok (2009), Fire Underground: The Ongoing Tragedy of the Centralia Mine Fire",
+  "Censo de EE. UU. 2020: Centralia borough"
+ ],
+ "claves": [
+  "pueblo",
+  "ardiendo",
+  "fuego",
+  "carbón",
+  "Centralia",
+  "humo",
+  "sesenta"
+ ],
+ "escenas": [
+  {
+   "texto": "Hay un pueblo en Estados Unidos que lleva más de sesenta años ardiendo… bajo tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🏚️"
+   ],
+   "rotulo": "Arde abajo",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Es Centralia, en Pensilvania: un pueblo minero construido sobre carbón.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛏️",
+    "🏘️"
+   ],
+   "rotulo": "Centralia",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mayo de mil novecientos sesenta y dos se quemó basura en un viejo pozo de la mina.",
+   "tipo": "fecha",
+   "emojis": [
+    "🗑️",
+    "🔥"
+   ],
+   "anio": "1962",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Creyeron apagarlo. Pero el fuego llegó al carbón y se coló por los viejos túneles.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕳️",
+    "🔥"
+   ],
+   "rotulo": "Bajo tierra",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Intentaron apagarlo una y otra vez. Nada funcionó.",
+   "tipo": "sello",
+   "emojis": [
+    "🚒",
+    "❌"
+   ],
+   "sello": "NO SE APAGA",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Salía humo de las grietas, y un gasolinero midió su depósito: ¡setenta y ocho grados!",
+   "tipo": "numero",
+   "emojis": [
+    "🌡️",
+    "⛽"
+   ],
+   "rotulo": "78 grados",
+   "valor": "78",
+   "unidad": "°C",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil novecientos ochenta y uno, el suelo se abrió en un jardín, y un niño cayó dentro. Su primo lo sacó a tiempo.",
+   "tipo": "fecha",
+   "emojis": [
+    "🕳️",
+    "💨"
+   ],
+   "anio": "1981",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "nino"
+   ]
+  },
+  {
+   "texto": "El gobierno decidió pagar a los vecinos para que se fueran. Casi todos se marcharon.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏚️",
+    "🚚"
+   ],
+   "rotulo": "Todos fuera",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Derribaron las casas, y hasta le quitaron al pueblo su código postal.",
+   "tipo": "emoji",
+   "emojis": [
+    "📮",
+    "❌"
+   ],
+   "rotulo": "Borrado del mapa",
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "En dos mil veinte quedaban cinco vecinos. Y el fuego podría durar más de un siglo.",
+   "tipo": "numero",
+   "emojis": [
+    "🔥",
+    "⏳"
+   ],
+   "rotulo": "Cinco vecinos",
+   "valor": "5",
+   "unidad": "vecinos",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "¿Vivirías encima de un incendio? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

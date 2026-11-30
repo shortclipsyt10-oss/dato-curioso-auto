@@ -1,0 +1,183 @@
+{
+ "id": "080-hoover-la-foca-que-hablaba",
+ "titulo": "La foca que aprendió a hablar… y gritaba ¡sal de ahí! 🦭🗣️",
+ "descripcion": "Un hombre de Maine crió una foca huérfana en su bañera. Años después, en un acuario de Boston, la foca empezó a gritar frases humanas con su mismo acento.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#ciencia",
+  "#foca",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hoover",
+  "foca que habla",
+  "acuario de nueva inglaterra",
+  "boston",
+  "maine"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¡LA FOCA HABLA!",
+  "emojis": [
+   "🦭",
+   "🗣️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1971 George y Alice Swallow encontraron una cría huérfana de foca común en Cundy's Harbor (Maine), la tuvieron en su bañera y la llamaron Hoover porque tragaba como una aspiradora. Al crecer pasó al New England Aquarium de Boston, donde años después empezó a imitar frases como 'Hey! Hey! Get outta here!' y 'Hello there' con acento de Maine. Lo estudiaron Ralls, Fiorelli y Gish (Canadian Journal of Zoology, 1985). Que lo aprendiera de George es la explicación aceptada, pero no se puede demostrar del todo. Murió en 1985 y el Boston Globe publicó su necrológica.",
+ "fuentes": [
+  "Ralls, Fiorelli y Gish (1985), Canadian Journal of Zoology 63",
+  "New England Aquarium: 'Hoover the talking seal'",
+  "The Boston Globe, necrológica de Hoover (1985)"
+ ],
+ "claves": [
+  "foca",
+  "hablaba",
+  "acento",
+  "bañera",
+  "Hoover",
+  "acuario",
+  "Maine"
+ ],
+ "escenas": [
+  {
+   "texto": "En un acuario de Boston vivía una foca que hablaba como una persona.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦭",
+    "🗣️"
+   ],
+   "rotulo": "¡Habla!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos setenta y uno, en Maine, un hombre llamado George encontró una cría de foca huérfana.",
+   "tipo": "fecha",
+   "emojis": [
+    "🦭"
+   ],
+   "anio": "1971",
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Se la llevó a casa y la metió en la bañera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "🦭"
+   ],
+   "rotulo": "En la bañera",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Comía tanto pescado, y tan rápido, que la llamaron Hoover, como una marca de aspiradoras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🌀"
+   ],
+   "rotulo": "Hoover",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cuando ya no cabía, la llevaron a un acuario de Boston.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦭",
+    "🏙️"
+   ],
+   "rotulo": "Nueva casa",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Y unos años después, empezó a hablar.",
+   "tipo": "sello",
+   "emojis": [
+    "🦭",
+    "❗"
+   ],
+   "sello": "¡HABLA!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Gritaba frases en inglés como: ¡Eh, tú, sal de ahí! Y con el acento cerrado de la gente de Maine.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗣️",
+    "🦭"
+   ],
+   "rotulo": "¡Eh, tú!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los cuidadores creen que había aprendido a imitar a George.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "🦭"
+   ],
+   "rotulo": "Como George",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los científicos lo estudiaron. Fue uno de los primeros mamíferos, aparte del ser humano, en imitar palabras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🦭"
+   ],
+   "rotulo": "Caso científico",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Murió en mil novecientos ochenta y cinco, y un periódico de Boston le dedicó una necrológica, como a una persona.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "💐"
+   ],
+   "rotulo": "Adiós, Hoover",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Imagina que tu foca te dice hola. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

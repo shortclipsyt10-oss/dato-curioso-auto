@@ -1,0 +1,183 @@
+{
+ "id": "079-owney-el-perro-de-correos",
+ "titulo": "El perro que dio la vuelta al mundo… trabajando en Correos 🐕✉️",
+ "descripcion": "Un perro callejero se subió a un tren del correo en 1888 y ya no se bajó. Acabó con más de mil medallas y su propio sello.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "owney",
+  "perro",
+  "correo",
+  "smithsonian",
+  "tren"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PERRO CARTERO",
+  "emojis": [
+   "🐕",
+   "✉️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Owney, un terrier mestizo, empezó a dormir sobre las sacas en la oficina de correos de Albany (Nueva York) hacia 1888 y los empleados del Railway Mail Service lo adoptaron como mascota. Viajó unos 225.000 km por EE. UU. y en 1895 dio la vuelta al mundo en barco y tren (algo más de cuatro meses). Recibió más de mil chapas y medallas; el director general de Correos John Wanamaker le regaló un arnés para llevarlas. Que trajera suerte (ningún tren suyo descarriló) es una creencia de los empleados de la época, por eso va con 'decían'. Murió en 1897; está disecado en el Museo Postal Nacional del Smithsonian. USPS le dedicó un sello en 2011.",
+ "fuentes": [
+  "Smithsonian National Postal Museum: 'Owney, the Mail-Riding Dog'",
+  "USPS (2011): sello conmemorativo de Owney"
+ ],
+ "claves": [
+  "perro",
+  "correo",
+  "tren",
+  "medallas",
+  "mundo",
+  "Owney",
+  "sello"
+ ],
+ "escenas": [
+  {
+   "texto": "Un perro callejero trabajó nueve años en Correos… y dio la vuelta al mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🌍"
+   ],
+   "rotulo": "Perro cartero",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil ochocientos ochenta y ocho, en Albany, un perrito empezó a dormir sobre las sacas del correo.",
+   "tipo": "fecha",
+   "emojis": [
+    "🐕",
+    "📮"
+   ],
+   "anio": "1888",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Lo llamaron Owney. Un día, cuando subieron las sacas al tren, él se subió detrás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚂"
+   ],
+   "rotulo": "¡Al tren!",
+   "fondo": "campo",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Desde entonces viajaba con las cartas por todo el país.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🚂"
+   ],
+   "rotulo": "De viaje",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Los empleados decían que daba suerte: ningún tren en el que iba tenía accidentes.",
+   "tipo": "duda",
+   "emojis": [
+    "🍀"
+   ],
+   "sello": "¿SUERTE?",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En cada ciudad le colgaban una chapa en el collar. Llegó a tener más de mil.",
+   "tipo": "numero",
+   "emojis": [
+    "🏷️"
+   ],
+   "rotulo": "Más de mil",
+   "valor": "1.000",
+   "unidad": "chapas",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pesaban tanto que el jefe de Correos le regaló un arnés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦺",
+    "🐕"
+   ],
+   "rotulo": "Arnés oficial",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En mil ochocientos noventa y cinco se subió a un barco y dio la vuelta al mundo en unos cuatro meses.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚢",
+    "🌍"
+   ],
+   "anio": "1895",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Pasó por Japón y China, y volvió como un héroe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗾",
+    "🎉"
+   ],
+   "rotulo": "¡Volvió!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy está en un museo de Washington. Y en dos mil once, le dedicaron un sello.",
+   "tipo": "sello",
+   "emojis": [
+    "📮",
+    "🏅"
+   ],
+   "rotulo": "Su propio sello",
+   "sello": "SELLO PROPIO",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "El cartero más viajero de la historia. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

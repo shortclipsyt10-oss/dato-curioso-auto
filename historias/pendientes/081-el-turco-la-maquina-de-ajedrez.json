@@ -1,0 +1,195 @@
+{
+ "id": "081-el-turco-la-maquina-de-ajedrez",
+ "titulo": "La máquina que ganó al ajedrez a Napoleón… tenía truco ♟️🤖",
+ "descripcion": "Durante 84 años, un autómata vestido de turco derrotó a reyes y genios de toda Europa. Su secreto era tan simple como increíble.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#ajedrez",
+  "#napoleon",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "el turco",
+  "autómata",
+  "ajedrez",
+  "napoleón",
+  "kempelen"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN ROBOT EN 1770?",
+  "emojis": [
+   "♟️",
+   "🤖"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Wolfgang von Kempelen construyó el Turco en 1770 para la emperatriz María Teresa. Tras su muerte lo compró Johann Mälzel, que lo llevó por Europa y EE. UU. Napoleón jugó contra él en Schönbrunn en 1809 y perdió; los detalles (que hizo jugadas ilegales y el Turco barrió las piezas) vienen de relatos posteriores, por eso la escena de duda. Su partida con Benjamin Franklin en París se cita a menudo pero está peor documentada; no se menciona. Dentro se escondía un jugador humano. Ardió en 1854 en el Museo Chino de Filadelfia y el secreto se publicó en detalle en 1857 (Silas Weir Mitchell, The Chess Monthly).",
+ "fuentes": [
+  "Tom Standage (2002), The Turk",
+  "Silas Weir Mitchell (1857), 'The Last of a Veteran Chess Player', The Chess Monthly",
+  "Smithsonian Magazine: 'The Mechanical Turk'"
+ ],
+ "claves": [
+  "máquina",
+  "ajedrez",
+  "Napoleón",
+  "Turco",
+  "truco",
+  "escondido",
+  "perdió"
+ ],
+ "escenas": [
+  {
+   "texto": "Una máquina le ganó al ajedrez a Napoleón… pero tenía truco.",
+   "tipo": "emoji",
+   "emojis": [
+    "♟️",
+    "🤖"
+   ],
+   "rotulo": "¿Una máquina?",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "En mil setecientos setenta, un inventor presentó su obra en la corte de Viena.",
+   "tipo": "fecha",
+   "emojis": [
+    "⚙️"
+   ],
+   "anio": "1770",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "reina"
+   ]
+  },
+  {
+   "texto": "Era un muñeco vestido de turco, sentado detrás de un armario con un tablero de ajedrez.",
+   "tipo": "emoji",
+   "emojis": [
+    "👳",
+    "♟️"
+   ],
+   "rotulo": "El Turco",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Antes de jugar, abrían las puertas del armario. Dentro solo se veían engranajes.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚙️",
+    "🔍"
+   ],
+   "rotulo": "Solo engranajes",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y el Turco movía las piezas solo… y casi siempre ganaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤖",
+    "🏆"
+   ],
+   "rotulo": "¡Jaque mate!",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Recorrió Europa durante décadas, ganando a nobles y a sabios.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "♟️"
+   ],
+   "rotulo": "De gira",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "En mil ochocientos nueve jugó contra Napoleón. Y Napoleón perdió.",
+   "tipo": "fecha",
+   "emojis": [
+    "♟️"
+   ],
+   "anio": "1809",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Según algunos relatos, Napoleón hizo trampas, y el Turco tiró las piezas al suelo.",
+   "tipo": "duda",
+   "emojis": [
+    "😤",
+    "♟️"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "El secreto: dentro del armario se escondía un gran jugador de ajedrez de carne y hueso.",
+   "tipo": "sello",
+   "emojis": [
+    "🙈",
+    "🧑"
+   ],
+   "sello": "¡HABÍA UN HOMBRE!",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Se escondía cuando abrían las puertas, y movía el brazo del muñeco con palancas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕯️",
+    "⚙️"
+   ],
+   "rotulo": "Escondido",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ardió en mil ochocientos cincuenta y cuatro, y solo entonces se contó el truco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥"
+   ],
+   "rotulo": "Fin del Turco",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Napoleón perdió… contra un señor metido en un armario. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

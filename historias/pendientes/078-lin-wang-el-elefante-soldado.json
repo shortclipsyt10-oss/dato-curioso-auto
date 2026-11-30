@@ -1,0 +1,185 @@
+{
+ "id": "078-lin-wang-el-elefante-soldado",
+ "titulo": "El elefante que fue a la guerra… y vivió 86 años 🐘🎖️",
+ "descripcion": "Lo capturaron en la selva de Birmania en plena Segunda Guerra Mundial. Acabó siendo el abuelo más querido de Taiwán.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#elefante",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "lin wang",
+  "elefante",
+  "segunda guerra mundial",
+  "taipéi",
+  "birmania"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "ELEFANTE SOLDADO",
+  "emojis": [
+   "🐘",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Lin Wang (c. 1917-2003) fue uno de los elefantes que la Fuerza Expedicionaria china tomó al ejército japonés en Birmania (1943) y usó para transporte. Tras la guerra pasó a China y en 1947 a Taiwán con las tropas del general Sun Li-jen; en 1954 llegó al zoo de Taipéi. En 1986 el zoo se trasladó a Muzha con un gran convoy que la gente salió a ver. Murió el 26 de febrero de 2003 con 86 años; Guinness lo registró como el elefante más longevo en cautividad. El zoo le celebraba el cumpleaños cada año.",
+ "fuentes": [
+  "Zoo de Taipéi, ficha histórica de Lin Wang",
+  "BBC News (2003): 'Taiwan mourns oldest elephant'",
+  "Guinness World Records: oldest elephant in captivity"
+ ],
+ "claves": [
+  "elefante",
+  "guerra",
+  "Lin",
+  "Wang",
+  "abuelo",
+  "ochenta",
+  "seis"
+ ],
+ "escenas": [
+  {
+   "texto": "Este elefante sirvió en la Segunda Guerra Mundial… y vivió ochenta y seis años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🎖️"
+   ],
+   "rotulo": "Elefante soldado",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y tres, en Birmania, el ejército chino capturó elefantes del ejército japonés.",
+   "tipo": "fecha",
+   "emojis": [
+    "🐘"
+   ],
+   "anio": "1943",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Uno de ellos era un macho joven al que llamaron Lin Wang.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘"
+   ],
+   "rotulo": "Lin Wang",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cargaba provisiones y arrastraba cañones por caminos donde no podía pasar ningún camión.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "📦"
+   ],
+   "rotulo": "A trabajar",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Al acabar la guerra, los soldados se lo llevaron con ellos hasta Taiwán.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🚢"
+   ],
+   "rotulo": "Rumbo a Taiwán",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Allí terminó en el zoo de Taipéi, y se convirtió en la gran estrella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "⭐"
+   ],
+   "rotulo": "La estrella",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los niños lo llamaban el abuelo Lin Wang, y cada año le celebraban el cumpleaños.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "🐘"
+   ],
+   "rotulo": "¡Feliz cumple!",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "nino",
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En mil novecientos ochenta y seis, el zoo se mudó, y miles de personas salieron a verlo pasar.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚚"
+   ],
+   "anio": "1986",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Murió en dos mil tres, con ochenta y seis años. Un récord para un elefante en cautividad.",
+   "tipo": "numero",
+   "emojis": [
+    "🐘"
+   ],
+   "rotulo": "Récord",
+   "valor": "86",
+   "unidad": "años",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "La gente le llevó flores y cartas, como a un viejo amigo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💐",
+    "✉️"
+   ],
+   "rotulo": "Adiós, abuelo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Un veterano de guerra con trompa. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

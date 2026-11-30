@@ -1,0 +1,179 @@
+{
+ "id": "083-el-libro-que-nadie-puede-leer",
+ "titulo": "El libro que nadie ha conseguido leer en 600 años 📜🔍",
+ "descripcion": "En 1912 un librero compró un manuscrito lleno de plantas que no existen y letras que nadie reconoce. Los mejores descifradores del mundo siguen sin entenderlo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#misterio",
+  "#historia",
+  "#voynich",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "manuscrito voynich",
+  "misterio",
+  "código",
+  "yale",
+  "friedman"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "NADIE PUEDE LEERLO",
+  "emojis": [
+   "📜",
+   "🔍"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Wilfrid Voynich compró el manuscrito en 1912 a los jesuitas de Villa Mondragone, cerca de Roma. Tiene unas 240 páginas en una escritura desconocida, con plantas no identificadas, diagramas astronómicos y figuras femeninas en estanques. La datación por radiocarbono de la Universidad de Arizona (2009) situó el pergamino entre 1404 y 1438. Una carta incluida dice que el emperador Rodolfo II pagó 600 ducados por él; eso no está confirmado, por eso va como 'según una carta' con escena de duda. William Friedman, que dirigió el equipo que rompió el cifrado diplomático japonés PURPLE, lo estudió durante décadas sin éxito. Está en la Biblioteca Beinecke de Yale (MS 408). Sigue sin descifrarse; ninguna propuesta tiene consenso.",
+ "fuentes": [
+  "Biblioteca Beinecke, Universidad de Yale: MS 408",
+  "Universidad de Arizona (2009): datación por radiocarbono del manuscrito Voynich",
+  "NSA, documentos de William F. Friedman sobre el manuscrito Voynich"
+ ],
+ "claves": [
+  "libro",
+  "nadie",
+  "leer",
+  "Voynich",
+  "código",
+  "plantas",
+  "misterio"
+ ],
+ "escenas": [
+  {
+   "texto": "Existe un libro de hace seiscientos años que nadie en el mundo ha conseguido leer.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "🔍"
+   ],
+   "rotulo": "Indescifrable",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "En mil novecientos doce, un librero llamado Wilfrid Voynich lo compró en una vieja villa cerca de Roma.",
+   "tipo": "fecha",
+   "emojis": [
+    "📚"
+   ],
+   "anio": "1912",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Tenía doscientas cuarenta páginas, escritas con unas letras que no se parecen a ningún idioma.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "😳"
+   ],
+   "rotulo": "Letras extrañas",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y dibujos rarísimos: plantas que no existen, estrellas, y mujeres bañándose en estanques verdes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "⭐"
+   ],
+   "rotulo": "Plantas imposibles",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Según una carta guardada dentro, un emperador pagó una fortuna por él.",
+   "tipo": "duda",
+   "emojis": [
+    "👑",
+    "💰"
+   ],
+   "sello": "¿VERDAD?",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Lo intentaron los mejores descifradores, como William Friedman, que rompió códigos secretos de Japón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔐",
+    "🧠"
+   ],
+   "rotulo": "Ni él",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pasó décadas con el libro… y no sacó ni una sola palabra.",
+   "tipo": "sello",
+   "emojis": [
+    "❌"
+   ],
+   "sello": "FRACASO",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En dos mil nueve, el carbono catorce lo confirmó: el pergamino tiene unos seiscientos años.",
+   "tipo": "fecha",
+   "emojis": [
+    "🧪"
+   ],
+   "anio": "2009",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "¿Es un código? ¿Un idioma perdido? ¿O una broma de seiscientos años? Nadie lo sabe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "📜"
+   ],
+   "rotulo": "Nadie lo sabe",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Hoy está en la Universidad de Yale, y puedes verlo entero en internet.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "📜"
+   ],
+   "rotulo": "¿Te atreves?",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Qué crees que dice? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

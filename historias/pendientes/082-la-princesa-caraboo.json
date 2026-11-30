@@ -1,0 +1,186 @@
+{
+ "id": "082-la-princesa-caraboo",
+ "titulo": "Dijo ser una princesa de una isla lejana… y era de un pueblo inglés 👸🏝️",
+ "descripcion": "En 1817 apareció en Inglaterra una joven que hablaba un idioma desconocido. Durante semanas, la alta sociedad creyó que era una princesa raptada por piratas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#impostores",
+  "#engaños",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "princesa caraboo",
+  "mary baker",
+  "bristol",
+  "1817",
+  "impostora"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "PRINCESA FALSA",
+  "emojis": [
+   "👸",
+   "🏝️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en abril de 1817 una joven apareció en Almondsbury, cerca de Bristol, hablando una lengua inventada. La acogió el magistrado Samuel Worrall y su esposa en Knole Park. Un marinero dijo entenderla: era la princesa Caraboo de la isla de Javasu, raptada por piratas. Durante unas diez semanas fascinó a la sociedad local (esgrima, oraciones a 'Allah Tallah', nadar). La reconoció una casera de Bristol, la señora Neale, por un retrato publicado: era Mary Willcocks (luego Mary Baker), hija de un zapatero de Witheridge (Devon). La señora Worrall le pagó el viaje a Filadelfia. Años después volvió a Bristol y vendía sanguijuelas.",
+ "fuentes": [
+  "John Matthew Gutch (1817), Caraboo: A Narrative of a Singular Imposition",
+  "Bristol Archives / Bristol Museums: 'Princess Caraboo'",
+  "BBC History: 'The curious tale of Princess Caraboo'"
+ ],
+ "claves": [
+  "princesa",
+  "isla",
+  "piratas",
+  "Caraboo",
+  "zapatero",
+  "engaño",
+  "idioma"
+ ],
+ "escenas": [
+  {
+   "texto": "Una joven se hizo pasar por princesa… de una isla que no existía.",
+   "tipo": "emoji",
+   "emojis": [
+    "👸",
+    "🏝️"
+   ],
+   "rotulo": "¿Princesa?",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "En mil ochocientos diecisiete, cerca de Bristol, aparece una chica que habla un idioma que nadie entiende.",
+   "tipo": "fecha",
+   "emojis": [
+    "🗣️",
+    "❓"
+   ],
+   "anio": "1817",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "La llevan a casa de un magistrado rico, que la acoge con su esposa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏰"
+   ],
+   "rotulo": "La acogen",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "noble",
+    "reina"
+   ]
+  },
+  {
+   "texto": "Entonces llega un marinero que dice entenderla.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛵",
+    "🗣️"
+   ],
+   "rotulo": "El traductor",
+   "fondo": "palacio",
+   "personajes": [
+    "marinero",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Según él, era la princesa Caraboo, de la isla de Javasu. La habían raptado piratas, y había escapado saltando al mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏴‍☠️",
+    "🌊"
+   ],
+   "rotulo": "Raptada",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Durante semanas, la alta sociedad la adora. Hace esgrima, reza a su propio dios, y le pintan un retrato.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤺",
+    "🖼️"
+   ],
+   "rotulo": "La adoran",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero ese retrato sale en el periódico… y una mujer de Bristol la reconoce.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😳"
+   ],
+   "rotulo": "¡La conozco!",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La princesa era Mary Baker, hija de un zapatero de un pueblo inglés.",
+   "tipo": "sello",
+   "emojis": [
+    "👞"
+   ],
+   "sello": "¡IMPOSTORA!",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "El idioma y la isla, todo era inventado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤥",
+    "🏝️"
+   ],
+   "rotulo": "Todo inventado",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y lo más curioso: la esposa del magistrado no la denunció. Le pagó un viaje a América.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🇺🇸"
+   ],
+   "rotulo": "Rumbo a América",
+   "fondo": "mar",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "La mejor actriz de mil ochocientos diecisiete. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
