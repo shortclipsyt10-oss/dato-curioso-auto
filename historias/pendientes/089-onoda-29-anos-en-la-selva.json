@@ -1,0 +1,191 @@
+{
+ "id": "089-onoda-29-anos-en-la-selva",
+ "titulo": "Siguió en guerra 29 años… porque nadie le convenció de que había terminado 🌴⏳",
+ "descripcion": "Hiroo Onoda recibió la orden de no rendirse nunca. La guerra acabó en 1945, pero él siguió en la selva hasta 1974.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#segundaguerramundial",
+  "#japon",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hiroo onoda",
+  "lubang",
+  "filipinas",
+  "soldado japonés",
+  "historia curiosa"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "29 AÑOS EN GUERRA",
+  "emojis": [
+   "🌴",
+   "⏳"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el teniente Hiroo Onoda llegó a la isla de Lubang (Filipinas) en diciembre de 1944 con la orden de no rendirse. Tras el fin de la guerra en 1945 siguió escondido; consideró propaganda los folletos que anunciaban la paz. Uno de sus compañeros se entregó en 1950 y los otros dos murieron en enfrentamientos (1954 y 1972). Durante esos años, Onoda y su grupo mataron a unas treinta personas de la isla, en su mayoría campesinos; el video lo menciona con respeto y sin tono de aventura. En febrero de 1974 el joven viajero Norio Suzuki lo encontró; Onoda solo aceptó rendirse ante una orden de su antiguo superior, el mayor Yoshimi Taniguchi, que entonces trabajaba en una librería y viajó a Lubang en marzo de 1974. El presidente Marcos lo indultó. Onoda murió en 2014.",
+ "fuentes": [
+  "Hiroo Onoda (1974), No Surrender: My Thirty-Year War",
+  "The New York Times (2014): obituario de Hiroo Onoda",
+  "BBC News (2014): 'Hiroo Onoda, Japanese soldier who long refused to surrender, dies'"
+ ],
+ "claves": [
+  "soldado",
+  "Onoda",
+  "selva",
+  "veintinueve",
+  "años",
+  "rendirse",
+  "orden"
+ ],
+ "escenas": [
+  {
+   "texto": "Un soldado siguió en guerra veintinueve años… porque nadie logró convencerlo de que había terminado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌴",
+    "⏳"
+   ],
+   "rotulo": "29 años",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y cuatro, Japón envió al teniente Hiroo Onoda a una isla de Filipinas.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏝️"
+   ],
+   "anio": "1944",
+   "fondo": "mar",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Su orden era clara: no rendirse jamás.",
+   "tipo": "sello",
+   "emojis": [
+    "🎖️"
+   ],
+   "sello": "NO RENDIRSE",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En mil novecientos cuarenta y cinco la guerra terminó. Pero Onoda siguió escondido en la selva.",
+   "tipo": "fecha",
+   "emojis": [
+    "🕊️",
+    "🌴"
+   ],
+   "anio": "1945",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Le lanzaron folletos diciendo que todo había acabado. Él pensó que eran trampas del enemigo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "🤨"
+   ],
+   "rotulo": "¿Trampa?",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Sus compañeros se rindieron o murieron, y su guerra también costó vidas de vecinos de la isla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕯️"
+   ],
+   "rotulo": "Una guerra sin sentido",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En mil novecientos setenta y cuatro, un joven viajero japonés fue a buscarlo… y lo encontró.",
+   "tipo": "fecha",
+   "emojis": [
+    "🎒"
+   ],
+   "anio": "1974",
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Onoda le dijo que solo se rendiría si se lo ordenaba su antiguo comandante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫡"
+   ],
+   "rotulo": "Solo con una orden",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Buscaron a aquel comandante: ya retirado, trabajaba en una librería.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "✈️"
+   ],
+   "rotulo": "El comandante",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Viajó a la isla y le leyó la orden en persona.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜"
+   ],
+   "rotulo": "La orden",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y solo entonces, veintinueve años después, Onoda entregó su fusil.",
+   "tipo": "sello",
+   "emojis": [
+    "🏳️"
+   ],
+   "sello": "FIN",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "¿Tú habrías creído los folletos? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

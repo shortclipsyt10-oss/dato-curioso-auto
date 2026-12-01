@@ -1,0 +1,196 @@
+{
+ "id": "090-el-hombre-del-brazo-de-oro",
+ "titulo": "Donó sangre durante 60 años… y ayudó a salvar a más de 2 millones de bebés 🩸👶",
+ "descripcion": "De niño, James Harrison sobrevivió gracias a la sangre de desconocidos. Prometió devolver el favor, y su sangre resultó ser única.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cuerpohumano",
+  "#salud",
+  "#historiasreales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "james harrison",
+  "brazo de oro",
+  "donación de sangre",
+  "anti-d",
+  "australia"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "SALVÓ 2 MILLONES",
+  "emojis": [
+   "🩸",
+   "👶"
+  ]
+ },
+ "nota_veracidad": "Comprobado: James Harrison (Australia, 1936-2025) se operó del pecho a los 14 años y recibió unos 13 litros de sangre; prometió donar cuando pudiera. Su plasma contenía gran cantidad del anticuerpo anti-D, usado para fabricar las inyecciones anti-D que protegen a los bebés de la enfermedad hemolítica del recién nacido (por incompatibilidad Rh). Donó plasma 1.173 veces entre 1954 y 2018. La Cruz Roja australiana (Lifeblood) estima que ayudó a salvar más de 2,4 millones de bebés; es una estimación oficial, por eso se dice 'según la Cruz Roja australiana'. Él mismo contaba que no le gustaban las agujas y nunca las miraba. Lo llamaban 'el hombre del brazo de oro'.",
+ "fuentes": [
+  "Australian Red Cross Lifeblood: James Harrison",
+  "BBC News (2025): 'James Harrison: Blood donor who saved millions of babies dies'",
+  "Guinness World Records: most blood plasma donated"
+ ],
+ "claves": [
+  "sangre",
+  "bebés",
+  "James",
+  "donó",
+  "anticuerpo",
+  "brazo",
+  "oro"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre ayudó a salvar a más de dos millones de bebés… con su brazo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🩸"
+   ],
+   "rotulo": "Un brazo único",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cincuenta, en Australia, un niño de catorce años, James Harrison, fue operado del pecho.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏥"
+   ],
+   "anio": "1950",
+   "fondo": "laboratorio",
+   "personajes": [
+    "nino",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Para sobrevivir necesitó trece litros de sangre de donantes desconocidos.",
+   "tipo": "numero",
+   "emojis": [
+    "🩸"
+   ],
+   "rotulo": "Trece litros",
+   "valor": "13",
+   "unidad": "litros",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Entonces prometió que, al cumplir dieciocho años, donaría sangre él también.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤞"
+   ],
+   "rotulo": "Una promesa",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y cumplió. Pero los médicos encontraron algo raro en su sangre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Algo raro",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Tenía muchísimo de un anticuerpo poco común, capaz de proteger a bebés de una enfermedad grave.",
+   "tipo": "sello",
+   "emojis": [
+    "🧬",
+    "👶"
+   ],
+   "sello": "SANGRE ÚNICA",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Con su plasma se fabricó una inyección para embarazadas que salva a sus bebés.",
+   "tipo": "emoji",
+   "emojis": [
+    "💉",
+    "🤰"
+   ],
+   "rotulo": "Anti-D",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Donó cada pocas semanas durante más de sesenta años: mil ciento setenta y tres veces.",
+   "tipo": "numero",
+   "emojis": [
+    "💉"
+   ],
+   "rotulo": "Donaciones",
+   "valor": "1.173",
+   "unidad": "veces",
+   "fondo": "laboratorio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Lo curioso: no le gustaban las agujas. Contaba que nunca las miraba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙈",
+    "💉"
+   ],
+   "rotulo": "Ni las miraba",
+   "fondo": "laboratorio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Según la Cruz Roja australiana, ayudó a salvar a más de dos millones cuatrocientos mil bebés.",
+   "tipo": "numero",
+   "emojis": [
+    "👶"
+   ],
+   "rotulo": "Bebés",
+   "valor": "2.400.000",
+   "unidad": "bebés",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Lo llamaban el hombre del brazo de oro.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🏅"
+   ],
+   "rotulo": "Brazo de oro",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Tú has donado sangre alguna vez? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

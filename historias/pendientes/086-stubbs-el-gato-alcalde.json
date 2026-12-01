@@ -1,0 +1,195 @@
+{
+ "id": "086-stubbs-el-gato-alcalde",
+ "titulo": "El gato que fue alcalde de un pueblo durante 20 años 🐱🎩",
+ "descripcion": "En Talkeetna, Alaska, un gato naranja llamado Stubbs fue alcalde honorario durante veinte años. Y nunca subió un impuesto.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#gatos",
+  "#alaska",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "stubbs",
+  "gato alcalde",
+  "talkeetna",
+  "alaska",
+  "animales curiosos"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "EL GATO ALCALDE",
+  "emojis": [
+   "🐱",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Stubbs (1997-2017) vivió en la tienda Nagley's de Talkeetna (Alaska) y fue considerado alcalde honorario del pueblo durante unos veinte años; recibía decenas de turistas al día y en 2013 lo atacó un perro y se recuperó tras recibir ayuda y mensajes de todo el mundo. Talkeetna no es un municipio y no tiene alcalde real: el cargo era simbólico. La historia de que los vecinos lo votaron porque no les gustaban los candidatos es un relato local sin pruebas de una votación real, por eso va con 'según cuentan' y escena duda. Lo de la copa con agua y hierba gatera lo contaban los dueños de la tienda.",
+ "fuentes": [
+  "NPR (2017): 'Stubbs, The Cat Who Was Mayor Of An Alaska Town, Dies At 20'",
+  "Anchorage Daily News (2013, 2017)",
+  "The Guardian (2017)"
+ ],
+ "claves": [
+  "gato",
+  "alcalde",
+  "Stubbs",
+  "Alaska",
+  "veinte",
+  "años",
+  "turistas"
+ ],
+ "escenas": [
+  {
+   "texto": "Durante veinte años, un pueblo de Alaska tuvo un alcalde muy especial: un gato.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "🎩"
+   ],
+   "rotulo": "Alcalde gato",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Todo empezó en mil novecientos noventa y siete, en Talkeetna, un pueblito de unos novecientos vecinos.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏔️"
+   ],
+   "anio": "1997",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En una tienda del pueblo vivía un gatito naranja sin cola llamado Stubbs.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🏪"
+   ],
+   "rotulo": "Stubbs",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Según cuentan allí, a los vecinos no les gustaba ningún candidato… y eligieron al gato.",
+   "tipo": "duda",
+   "emojis": [
+    "🗳️",
+    "🐈"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En realidad Talkeetna no tiene alcalde. Pero el título se quedó para siempre.",
+   "tipo": "sello",
+   "emojis": [
+    "🐈",
+    "🎖️"
+   ],
+   "sello": "ALCALDE HONORARIO",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Sus dueños contaban que bebía agua con hierba gatera en una copa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍸",
+    "🌿"
+   ],
+   "rotulo": "Su copa",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Llegaban hasta cuarenta turistas al día solo para conocerlo.",
+   "tipo": "numero",
+   "emojis": [
+    "📸"
+   ],
+   "rotulo": "Turistas",
+   "valor": "40",
+   "unidad": "al día",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En dos mil trece lo atacó un perro. Llegaron mensajes y ayuda de todo el mundo para curarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🩹"
+   ],
+   "rotulo": "Herido",
+   "fondo": "pueblo",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Se recuperó y siguió en el cargo cuatro años más.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🐈"
+   ],
+   "rotulo": "Vuelve al cargo",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Murió en dos mil diecisiete, con veinte años: casi toda su vida como alcalde.",
+   "tipo": "numero",
+   "emojis": [
+    "🐈"
+   ],
+   "rotulo": "Veinte años",
+   "valor": "20",
+   "unidad": "años",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Sin escándalos y sin un solo impuesto nuevo. Quizá el mejor alcalde del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😸",
+    "🏆"
+   ],
+   "rotulo": "El mejor alcalde",
+   "fondo": "pueblo",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Votarías a un gato? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

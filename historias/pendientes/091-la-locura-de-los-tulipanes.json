@@ -1,0 +1,193 @@
+{
+ "id": "091-la-locura-de-los-tulipanes",
+ "titulo": "Un bulbo de tulipán llegó a costar lo mismo que una casa 🌷🏠",
+ "descripcion": "En la Holanda de 1636 la gente pagaba fortunas por bulbos de tulipán. Hasta que un día, en una subasta, nadie quiso comprar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#dinero",
+  "#holanda",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "tulipomanía",
+  "tulipanes",
+  "holanda",
+  "burbuja económica",
+  "historia curiosa"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "UNA FLOR = UNA CASA",
+  "emojis": [
+   "🌷",
+   "🏠"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la 'tulipomanía' ocurrió en las Provincias Unidas (Holanda) entre 1636 y febrero de 1637, cuando los precios de bulbos raros (con 'rayas' causadas por un virus) se dispararon y luego se hundieron tras una subasta fallida en Haarlem. Hay registros de bulbos de Semper Augustus pedidos por más de 5.000 florines, cuando un artesano ganaba unos 300 al año; la equivalencia con una casa de Ámsterdam aparece en relatos de la época, por eso se dice 'según algunas cuentas'. La anécdota del marinero que se comió un bulbo creyendo que era una cebolla viene de Charles Mackay (1841) y se considera leyenda: escena duda. Historiadores como Anne Goldgar (2007) sostienen que la ruina general fue muy exagerada.",
+ "fuentes": [
+  "Anne Goldgar (2007), Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age",
+  "Charles Mackay (1841), Extraordinary Popular Delusions and the Madness of Crowds",
+  "Peter Garber (1989), Journal of Political Economy"
+ ],
+ "claves": [
+  "tulipán",
+  "casa",
+  "bulbo",
+  "Holanda",
+  "florines",
+  "burbuja",
+  "subasta"
+ ],
+ "escenas": [
+  {
+   "texto": "Hubo un tiempo en que una sola flor podía costar lo mismo que una casa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌷",
+    "🏠"
+   ],
+   "rotulo": "¿Una flor?",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pasó en Holanda, en mil seiscientos treinta y seis.",
+   "tipo": "fecha",
+   "emojis": [
+    "🌷"
+   ],
+   "anio": "1636",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Los tulipanes más raros, con rayas de colores, eran un lujo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌷",
+    "✨"
+   ],
+   "rotulo": "Un lujo",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "La gente empezó a comprar bulbos… no para plantarlos, sino para revenderlos más caros.",
+   "tipo": "emoji",
+   "emojis": [
+    "💰",
+    "🔁"
+   ],
+   "rotulo": "Comprar y revender",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Por un solo bulbo de los mejores llegaron a pedir más de cinco mil florines.",
+   "tipo": "numero",
+   "emojis": [
+    "🌷"
+   ],
+   "rotulo": "Un bulbo",
+   "valor": "5.000",
+   "unidad": "florines",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Según algunas cuentas, con eso se podía comprar una buena casa en Ámsterdam.",
+   "tipo": "versus",
+   "emojis": [
+    "🌷",
+    "🏠"
+   ],
+   "rotulo": "Mismo precio",
+   "rotulos": [
+    "Un bulbo",
+    "Una casa"
+   ]
+  },
+  {
+   "texto": "Hasta que, en febrero de mil seiscientos treinta y siete, en una subasta, nadie quiso comprar.",
+   "tipo": "sello",
+   "emojis": [
+    "🔨",
+    "❌"
+   ],
+   "sello": "NADIE COMPRA",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En pocos días, los precios se hundieron.",
+   "tipo": "emoji",
+   "emojis": [
+    "📉"
+   ],
+   "rotulo": "Se hunde",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Dicen que un marinero se comió un bulbo carísimo creyendo que era una cebolla.",
+   "tipo": "duda",
+   "emojis": [
+    "🧅",
+    "🌷"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Y hoy muchos historiadores creen que la ruina se exageró: casi nadie lo perdió todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🤔"
+   ],
+   "rotulo": "¿Exagerado?",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Fue la primera gran burbuja: pagar una fortuna por algo solo porque otros también lo hacen.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫧",
+    "💸"
+   ],
+   "rotulo": "Burbuja",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "¿Pagarías una casa por una flor? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

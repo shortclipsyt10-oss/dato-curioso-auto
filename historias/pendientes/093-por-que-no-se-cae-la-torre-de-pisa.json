@@ -1,0 +1,194 @@
+{
+ "id": "093-por-que-no-se-cae-la-torre-de-pisa",
+ "titulo": "¿Por qué no se ha caído la Torre de Pisa? 🇮🇹🏗️",
+ "descripcion": "Se torció antes de terminarla y en 1990 estaba a punto de caerse. La salvaron de una forma muy curiosa: quitándole tierra.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#italia",
+  "#pisa",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "torre de pisa",
+  "italia",
+  "ingeniería",
+  "galileo",
+  "historia curiosa"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿POR QUÉ NO SE CAE?",
+  "emojis": [
+   "🇮🇹",
+   "🏗️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la construcción empezó en 1173; hacia 1178, al llegar al tercer piso, empezó a inclinarse por el suelo blando de arcilla y arena. Las guerras pararon la obra casi un siglo, lo que dejó asentarse el terreno y, según los ingenieros, evitó el derrumbe. Se terminó hacia 1372, casi 200 años después. En enero de 1990 se cerró al público; un comité internacional (con John Burland y Michele Jamiolkowski) extrajo tierra bajo el lado norte entre 1999 y 2001 y redujo la inclinación unos 45 centímetros, dejándola torcida a propósito. Reabrió en diciembre de 2001 y se estima estable al menos 200 años. Que Galileo dejara caer bolas desde la torre solo lo cuenta su discípulo Viviani y no está comprobado: escena duda.",
+ "fuentes": [
+  "John Burland (2004), 'The Leaning Tower of Pisa revisited', Imperial College",
+  "Encyclopaedia Britannica: Leaning Tower of Pisa",
+  "Opera della Primaziale Pisana"
+ ],
+ "claves": [
+  "torre",
+  "Pisa",
+  "inclinada",
+  "tierra",
+  "caerse",
+  "ingenieros",
+  "Galileo"
+ ],
+ "escenas": [
+  {
+   "texto": "La Torre de Pisa estuvo a punto de caerse… y la salvaron quitándole tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇮🇹",
+    "🏗️"
+   ],
+   "rotulo": "¿Se cae?",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Empezaron a construirla en mil ciento setenta y tres.",
+   "tipo": "fecha",
+   "emojis": [
+    "🧱"
+   ],
+   "anio": "1173",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Al llegar al tercer piso, ya se inclinaba: el suelo era blando, de barro y arena.",
+   "tipo": "emoji",
+   "emojis": [
+    "↘️",
+    "🧱"
+   ],
+   "rotulo": "Suelo blando",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Entonces llegaron las guerras, y la obra se paró casi cien años.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚔️",
+    "⏸️"
+   ],
+   "rotulo": "Obra parada",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Esa pausa la salvó: el suelo tuvo tiempo de asentarse.",
+   "tipo": "sello",
+   "emojis": [
+    "🏗️"
+   ],
+   "sello": "SALVADA",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Tardaron casi doscientos años en terminarla. Y siguió torciéndose siglo tras siglo.",
+   "tipo": "numero",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Casi 200 años",
+   "valor": "200",
+   "unidad": "años",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Dicen que Galileo lanzaba bolas desde arriba para estudiar la gravedad, aunque no hay pruebas.",
+   "tipo": "duda",
+   "emojis": [
+    "⚪",
+    "⚫"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En mil novecientos noventa se inclinaba tanto que la cerraron al público.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚫"
+   ],
+   "anio": "1990",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los ingenieros probaron algo curioso: sacar poquito a poco tierra por debajo del lado contrario.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛏️",
+    "🕳️"
+   ],
+   "rotulo": "Quitar tierra",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Así la enderezaron unos cuarenta y cinco centímetros.",
+   "tipo": "numero",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Enderezada",
+   "valor": "45",
+   "unidad": "cm",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Reabrió en dos mil uno, todavía torcida a propósito. Recta, ya no sería la Torre de Pisa.",
+   "tipo": "emoji",
+   "emojis": [
+    "😄",
+    "📸"
+   ],
+   "rotulo": "Torcida a propósito",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te atreverías a subir? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

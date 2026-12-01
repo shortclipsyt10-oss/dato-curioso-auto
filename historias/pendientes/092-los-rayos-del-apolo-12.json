@@ -1,0 +1,182 @@
+{
+ "id": "092-los-rayos-del-apolo-12",
+ "titulo": "Al Apolo 12 le cayeron dos rayos al despegar… y aun así llegó a la Luna ⚡🚀",
+ "descripcion": "En 1969, segundos después de despegar, dos rayos golpearon el cohete del Apolo 12. Lo salvó un ingeniero de 24 años con una frase rarísima.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#nasa",
+  "#apolo12",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "apolo 12",
+  "rayos",
+  "nasa",
+  "john aaron",
+  "sce to aux"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "2 RAYOS AL DESPEGAR",
+  "emojis": [
+   "⚡",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el Apolo 12 despegó el 14 de noviembre de 1969 bajo lluvia y fue alcanzado por rayos a los 36,5 y 52 segundos. Se encendieron las alarmas y la telemetría se volvió ilegible. El controlador John Aaron, de 24 años, recordó un patrón parecido de una prueba y recomendó poner el interruptor 'SCE' (equipo de acondicionamiento de señales) en 'AUX'; Alan Bean lo localizó y lo activó, y los datos volvieron. La tripulación (Conrad, Gordon y Bean) alunizó el 19 de noviembre, cinco días después. A Aaron lo apodaron 'steely-eyed missile man', que aquí se traduce como 'el hombre de la mirada de acero'.",
+ "fuentes": [
+  "NASA History Office: Apollo 12 Mission Report (1970)",
+  "NASA: 'Apollo 12: Lightning Strikes Twice'",
+  "Gene Kranz (2000), Failure Is Not an Option"
+ ],
+ "claves": [
+  "rayos",
+  "Apolo",
+  "Luna",
+  "John",
+  "Aaron",
+  "interruptor",
+  "despegar"
+ ],
+ "escenas": [
+  {
+   "texto": "Un cohete rumbo a la Luna recibió dos rayos nada más despegar.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🚀"
+   ],
+   "rotulo": "¡Dos rayos!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Era el catorce de noviembre de mil novecientos sesenta y nueve. El Apolo doce despegó bajo la lluvia.",
+   "tipo": "fecha",
+   "emojis": [
+    "🌧️",
+    "🚀"
+   ],
+   "anio": "1969",
+   "fondo": "noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "A los treinta y seis segundos, un rayo. Poco después, otro.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "⚡"
+   ],
+   "rotulo": "Rayo tras rayo",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En la cápsula se encendieron todas las alarmas, y las pantallas mostraban datos sin sentido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚨",
+    "👨‍🚀"
+   ],
+   "rotulo": "Alarmas",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En Houston nadie entendía nada. Se pensó en abortar la misión.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖥️",
+    "😰"
+   ],
+   "rotulo": "¿Abortar?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero un ingeniero de veinticuatro años, John Aaron, había visto ese caos una vez, en una prueba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠"
+   ],
+   "rotulo": "John Aaron",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y dijo una frase rarísima: prueben S C E a auxiliar.",
+   "tipo": "sello",
+   "emojis": [
+    "🔘"
+   ],
+   "sello": "SCE A AUX",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Casi nadie sabía qué era ese interruptor. El astronauta Alan Bean sí, y lo pulsó.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍🚀",
+    "🔘"
+   ],
+   "rotulo": "¡Clic!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Los datos volvieron al instante. La nave estaba bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "✅",
+    "📈"
+   ],
+   "rotulo": "Todo en orden",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Cinco días después, el Apolo doce aterrizó en la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "👣"
+   ],
+   "rotulo": "En la Luna",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y a John Aaron lo apodaron el hombre de la mirada de acero.",
+   "tipo": "emoji",
+   "emojis": [
+    "😎",
+    "🏅"
+   ],
+   "rotulo": "Mirada de acero",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Tú habrías pulsado el botón? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

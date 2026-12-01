@@ -1,0 +1,199 @@
+{
+ "id": "087-paul-el-pulpo-adivino",
+ "titulo": "El pulpo que adivinó todos los partidos de un Mundial 🐙⚽",
+ "descripcion": "En 2010 un pulpo de un acuario alemán acertó los ocho partidos que le preguntaron. Incluida la final que ganó España.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#mundial",
+  "#futbol",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pulpo paul",
+  "mundial 2010",
+  "españa campeona",
+  "oberhausen",
+  "animales curiosos"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "8 DE 8",
+  "emojis": [
+   "🐙",
+   "⚽"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Paul (2008-2010) vivía en el Sea Life de Oberhausen (Alemania). Le ponían dos cajas con mejillones y la bandera de cada equipo; la que abría primero era su 'predicción'. En el Mundial de 2010 acertó los 8 partidos que le preguntaron: los 7 de Alemania (incluida la derrota ante España en semifinales) y la final España-Países Bajos. En la Eurocopa de 2008 había acertado 4 de 6. Algunos aficionados alemanes bromearon con comérselo. Acertar 8 de 8 al azar tiene una probabilidad de 1 entre 256 (si cada partido es 50/50): fue suerte, no poderes. Murió en octubre de 2010.",
+ "fuentes": [
+  "BBC News (2010): 'Paul the psychic octopus'",
+  "The Guardian (2010): 'Paul the octopus dies'",
+  "Sea Life Oberhausen, comunicados de 2010"
+ ],
+ "claves": [
+  "pulpo",
+  "Paul",
+  "Mundial",
+  "España",
+  "ocho",
+  "acertó",
+  "suerte"
+ ],
+ "escenas": [
+  {
+   "texto": "Un pulpo acertó, uno por uno, todos los partidos que le preguntaron de un Mundial.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙",
+    "⚽"
+   ],
+   "rotulo": "El pulpo adivino",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Se llamaba Paul y vivía en un acuario de Oberhausen, en Alemania.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇩🇪"
+   ],
+   "rotulo": "Paul",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Su método: dos cajas con comida, cada una con una bandera. La que abría primero era el ganador.",
+   "tipo": "lista",
+   "items": [
+    [
+     "📦",
+     "Dos cajas"
+    ],
+    [
+     "🚩",
+     "Dos banderas"
+    ],
+    [
+     "🦪",
+     "Comida dentro"
+    ]
+   ],
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "En el Mundial de dos mil diez, todo el planeta empezó a mirar sus cajas.",
+   "tipo": "fecha",
+   "emojis": [
+    "🌍"
+   ],
+   "anio": "2010",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Para la semifinal eligió a España contra su propio país, Alemania. Y España ganó.",
+   "tipo": "versus",
+   "emojis": [
+    "🇩🇪",
+    "🇪🇸"
+   ],
+   "rotulo": "Semifinal",
+   "rotulos": [
+    "Alemania",
+    "España"
+   ]
+  },
+  {
+   "texto": "Algunos aficionados alemanes se enfadaron tanto que bromeaban con cocinarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😠",
+    "🍳"
+   ],
+   "rotulo": "¡A la cazuela!",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Para la final volvió a elegir a España. Y España fue campeona del mundo.",
+   "tipo": "sello",
+   "emojis": [
+    "🏆",
+    "🇪🇸"
+   ],
+   "sello": "ACERTÓ",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ocho de ocho. Ni un solo fallo en todo el Mundial.",
+   "tipo": "numero",
+   "emojis": [
+    "🎯"
+   ],
+   "rotulo": "Pleno",
+   "valor": "8",
+   "unidad": "de 8",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "¿Tenía poderes? No. Acertar ocho seguidos por azar es una posibilidad entre doscientas cincuenta y seis.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎲"
+   ],
+   "rotulo": "1 entre 256",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero pasa. Y le pasó a él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍀",
+    "🐙"
+   ],
+   "rotulo": "Pura suerte",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Paul se retiró ese mismo año como el pulpo más famoso de la historia.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "🐙"
+   ],
+   "rotulo": "Leyenda",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿A quién le preguntarías tú? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

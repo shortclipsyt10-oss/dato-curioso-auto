@@ -1,0 +1,192 @@
+{
+ "id": "088-hans-el-caballo-listo",
+ "titulo": "El caballo que sabía matemáticas… o eso creía todo Berlín 🐴➕",
+ "descripcion": "Hans respondía sumas golpeando el suelo con la pezuña y engañó a los expertos. Hasta que un joven psicólogo descubrió su secreto.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#ciencia",
+  "#psicologia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hans el listo",
+  "clever hans",
+  "caballo",
+  "oskar pfungst",
+  "efecto hans"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "EL CABALLO QUE SUMABA",
+  "emojis": [
+   "🐴",
+   "➕"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Hans era el caballo de Wilhelm von Osten, maestro jubilado de Berlín, y a principios del siglo XX respondía preguntas de aritmética, fechas y horas golpeando con la pezuña. En 1904 una comisión de expertos (con el psicólogo Carl Stumpf) no encontró trampa. En 1907 Oskar Pfungst demostró que Hans fallaba si quien preguntaba no sabía la respuesta o no estaba a la vista: el caballo captaba gestos involuntarios de tensión y relajación. Von Osten no hacía trampa a propósito. Hoy se llama 'efecto Hans el Listo' a esa influencia involuntaria en los experimentos.",
+ "fuentes": [
+  "Oskar Pfungst (1907), Das Pferd des Herrn von Osten (Der Kluge Hans)",
+  "Encyclopaedia Britannica: Clever Hans",
+  "Samhita y Gross (2013), Science Teacher"
+ ],
+ "claves": [
+  "caballo",
+  "Hans",
+  "matemáticas",
+  "Berlín",
+  "truco",
+  "cara",
+  "golpes"
+ ],
+ "escenas": [
+  {
+   "texto": "A principios del siglo veinte, en Berlín, un caballo resolvía problemas de matemáticas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "➕"
+   ],
+   "rotulo": "El caballo genio",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Se llamaba Hans, y su dueño, el maestro Wilhelm von Osten, le daba clases.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "📚"
+   ],
+   "rotulo": "Hans",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le preguntaban cuánto es dos más tres… y Hans daba cinco golpes con la pezuña.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "🖐️"
+   ],
+   "rotulo": "Cinco golpes",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Sumaba, restaba y hasta decía la fecha. Lo llamaron Hans el Listo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "🐴"
+   ],
+   "rotulo": "Hans el Listo",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En mil novecientos cuatro, un grupo de expertos lo examinó… y no encontró ningún truco.",
+   "tipo": "fecha",
+   "emojis": [
+    "🔍"
+   ],
+   "anio": "1904",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Hasta que un joven psicólogo, Oskar Pfungst, hizo una prueba muy sencilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪"
+   ],
+   "rotulo": "La prueba",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Preguntó sin saber él mismo la respuesta. Y Hans empezó a fallar.",
+   "tipo": "sello",
+   "emojis": [
+    "🐴",
+    "❓"
+   ],
+   "sello": "FALLA",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "El secreto: Hans no miraba los números. Miraba la cara de la gente.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀"
+   ],
+   "rotulo": "Leía caras",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Al llegar al número correcto, todos se relajaban sin darse cuenta… y él dejaba de golpear.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "🛑"
+   ],
+   "rotulo": "La señal",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Nadie hacía trampa. Ni su dueño lo sabía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "Sin trampa",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Hans no sabía sumar, pero leía a las personas como nadie. Hoy se llama efecto Hans el Listo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "🧠"
+   ],
+   "rotulo": "Efecto Hans",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "¿Tu mascota te lee la mente? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
