@@ -1,0 +1,165 @@
+{
+ "id": "099-el-ano-sin-verano-y-frankenstein",
+ "titulo": "Un volcán dejó al mundo sin verano… y así nació Frankenstein 🌋🧟",
+ "descripcion": "La erupción del Tambora en 1815 enfrió el planeta. Un verano de lluvia sin fin encerró a unos escritores en Suiza… y Mary Shelley imaginó a Frankenstein.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#frankenstein",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "tambora",
+  "año sin verano",
+  "1816",
+  "mary shelley",
+  "frankenstein"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "UN VOLCÁN CREÓ A FRANKENSTEIN",
+  "emojis": [
+   "🌋",
+   "🧟"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el volcán Tambora (isla de Sumbawa, Indonesia) entró en la mayor erupción de los últimos siglos en abril de 1815; sus aerosoles enfriaron el clima y 1816 fue 'el año sin verano', con nevadas en junio en Nueva Inglaterra, malas cosechas y hambre en partes de Europa. En junio de 1816 Lord Byron, Percy y Mary Shelley (18 años) y John Polidori estaban en la Villa Diodati junto al lago de Ginebra; el mal tiempo los encerró y Byron propuso escribir historias de fantasmas. Mary Shelley lo cuenta en su introducción de 1831. Frankenstein se publicó en 1818 (de ese juego también salió 'El vampiro' de Polidori). La relación Tambora-verano frío es consenso científico.",
+ "fuentes": [
+  "Gillen D'Arcy Wood (2014), Tambora: The Eruption That Changed the World",
+  "Mary Shelley (1831), introducción a Frankenstein",
+  "Smithsonian Magazine: 'Blast from the Past' (2007)"
+ ],
+ "claves": [
+  "volcán",
+  "verano",
+  "Frankenstein",
+  "Mary",
+  "Shelley",
+  "Tambora",
+  "terror"
+ ],
+ "escenas": [
+  {
+   "texto": "Un volcán dejó al mundo sin verano… y por culpa de eso nació Frankenstein.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "🧟"
+   ],
+   "rotulo": "Volcán + monstruo",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En abril de mil ochocientos quince, el volcán Tambora, en Indonesia, tuvo la erupción más grande en siglos.",
+   "tipo": "fecha",
+   "emojis": [
+    "🌋"
+   ],
+   "fondo": "mar",
+   "anio": "1815"
+  },
+  {
+   "texto": "Lanzó tanta ceniza y gas al cielo que el planeta entero se enfrió.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "🌍"
+   ],
+   "rotulo": "Menos sol",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Al año siguiente nevó en junio en Estados Unidos. Las cosechas fallaron y hubo hambre.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "🌾"
+   ],
+   "rotulo": "Nieve en junio",
+   "fondo": "nieve",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo llamaron el año sin verano.",
+   "tipo": "sello",
+   "emojis": [
+    "🌨️",
+    "☀️"
+   ],
+   "fondo": "nieve",
+   "sello": "SIN VERANO"
+  },
+  {
+   "texto": "En Suiza, junto al lago de Ginebra, varios escritores pasaban el verano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏰",
+    "🌧️"
+   ],
+   "rotulo": "Lago de Ginebra",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Llovía tanto que no podían salir. Así que Lord Byron propuso un juego: cada uno escribiría una historia de terror.",
+   "tipo": "emoji",
+   "emojis": [
+    "👻",
+    "📝"
+   ],
+   "rotulo": "Un reto",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Una joven de dieciocho años, Mary Shelley, pasó días sin que se le ocurriera nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "✍️"
+   ],
+   "rotulo": "Mary Shelley",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Hasta que una noche imaginó a un científico que daba vida a un cuerpo hecho de piezas.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🧪"
+   ],
+   "rotulo": "¡Está vivo!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En mil ochocientos dieciocho publicó Frankenstein. Hoy es un clásico del terror.",
+   "tipo": "fecha",
+   "emojis": [
+    "📖"
+   ],
+   "fondo": "ciudad",
+   "anio": "1818"
+  },
+  {
+   "texto": "¿Qué historia habrías escrito tú? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

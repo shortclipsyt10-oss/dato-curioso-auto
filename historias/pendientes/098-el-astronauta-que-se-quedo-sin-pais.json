@@ -1,0 +1,157 @@
+{
+ "id": "098-el-astronauta-que-se-quedo-sin-pais",
+ "titulo": "Despegó de un país… y cuando volvió, ese país ya no existía 🚀🌍",
+ "descripcion": "En 1991 Serguéi Krikaliov subió a la estación Mir desde la Unión Soviética. Mientras estaba arriba, su país desapareció.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#astronautas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "serguéi krikaliov",
+  "estación mir",
+  "unión soviética",
+  "espacio",
+  "astronauta"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "SU PAÍS DESAPARECIÓ",
+  "emojis": [
+   "🚀",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Serguéi Krikaliov despegó el 18 de mayo de 1991 desde Baikonur (Soyuz TM-12) hacia la Mir, en una misión prevista de unos cinco meses. La Unión Soviética se disolvió en diciembre de 1991. Por falta de dinero y la reorganización de los vuelos, su relevo se retrasó y volvió el 25 de marzo de 1992, tras unos 311 días en el espacio. Baikonur quedó en el nuevo Kazajistán. La prensa lo llamó 'el último ciudadano soviético'. Es una persona viva y la historia no le presenta de forma negativa.",
+ "fuentes": [
+  "NASA: biografía de Sergei K. Krikalev",
+  "Smithsonian Air & Space Magazine: 'The Last Soviet Citizen'",
+  "Andrei Ujică (1995), documental 'Out of the Present'"
+ ],
+ "claves": [
+  "país",
+  "Krikaliov",
+  "Mir",
+  "Unión",
+  "Soviética",
+  "trescientos once"
+ ],
+ "escenas": [
+  {
+   "texto": "Un astronauta despegó desde un país… y cuando volvió, ese país ya no existía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "❓"
+   ],
+   "rotulo": "¿Qué país?",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En mayo de mil novecientos noventa y uno, Serguéi Krikaliov viajó a la estación espacial Mir.",
+   "tipo": "fecha",
+   "emojis": [
+    "🛰️"
+   ],
+   "fondo": "noche",
+   "anio": "1991"
+  },
+  {
+   "texto": "Despegó de la Unión Soviética. Su misión iba a durar unos cinco meses.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍🚀",
+    "🚩"
+   ],
+   "rotulo": "Unión Soviética",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Pero mientras él daba vueltas a la Tierra, abajo todo estaba cambiando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "rotulo": "Abajo, cambios",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En diciembre, la Unión Soviética se disolvió. Su país había dejado de existir.",
+   "tipo": "sello",
+   "emojis": [
+    "🗺️",
+    "💥"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "sello": "DISUELTA"
+  },
+  {
+   "texto": "No había dinero para cambiar la tripulación a tiempo, y su regreso se fue retrasando.",
+   "tipo": "emoji",
+   "emojis": [
+    "💸",
+    "⏳"
+   ],
+   "rotulo": "Sin relevo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que se quedó allí arriba. Mes tras mes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️",
+    "😐"
+   ],
+   "rotulo": "Mes tras mes",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En total pasó trescientos once días en el espacio.",
+   "tipo": "numero",
+   "emojis": [
+    "🛰️"
+   ],
+   "fondo": "noche",
+   "valor": "311",
+   "unidad": "días"
+  },
+  {
+   "texto": "Hasta la base de la que había despegado, Baikonur, ahora pertenecía a otro país: Kazajistán.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🇰🇿"
+   ],
+   "rotulo": "Otro país",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Cuando por fin aterrizó, en marzo de mil novecientos noventa y dos, lo llamaron el último ciudadano soviético.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "👨‍🚀"
+   ],
+   "rotulo": "El último soviético",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

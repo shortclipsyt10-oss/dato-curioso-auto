@@ -1,0 +1,179 @@
+{
+ "id": "100-el-falso-cirujano-de-la-marina",
+ "titulo": "Nunca estudió medicina… y operó a soldados en plena guerra 🩺🎭",
+ "descripcion": "Ferdinand Demara se hizo pasar por monje, profesor y psicólogo. En 1951 robó la identidad de un médico y acabó de cirujano en un barco de guerra.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#impostor",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ferdinand demara",
+  "el gran impostor",
+  "joseph cyr",
+  "hmcs cayuga",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "CIRUJANO FALSO",
+  "emojis": [
+   "🩺",
+   "🎭"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Ferdinand Waldo Demara (1921-1982) se hizo pasar, con documentos falsos, por monje, profesor y psicólogo, entre otros. En 1951 usó la identidad del médico canadiense Joseph Cyr para alistarse en la Marina Real de Canadá y sirvió como cirujano en el destructor HMCS Cayuga durante la guerra de Corea, donde atendió a heridos. Fue descubierto cuando la prensa publicó sus intervenciones y se supo que el verdadero Cyr seguía ejerciendo en Canadá; lo expulsaron a Estados Unidos sin juicio. Los detalles de las operaciones (estudiar un manual a toda prisa, extraer una bala cerca del corazón, que nadie muriera) proceden sobre todo de Demara y de su biógrafo Robert Crichton: por eso van con 'según contó' y escena duda. La película 'The Great Impostor' (1961) cuenta su vida.",
+ "fuentes": [
+  "Robert Crichton (1959), The Great Impostor",
+  "Canadian War Museum / CBC Archives: 'The Great Impostor aboard HMCS Cayuga'",
+  "LIFE Magazine (28 de enero de 1952)"
+ ],
+ "claves": [
+  "medicina",
+  "impostor",
+  "Demara",
+  "cirujano",
+  "Cyr",
+  "bala"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre que nunca estudió medicina operó a soldados heridos en plena guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "🎭"
+   ],
+   "rotulo": "Médico falso",
+   "fondo": "mar",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Se llamaba Ferdinand Demara, y era un impostor profesional.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎭",
+    "🪪"
+   ],
+   "rotulo": "El gran impostor",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Con títulos falsos ya había sido monje, profesor y psicólogo.",
+   "tipo": "lista",
+   "fondo": "ciudad",
+   "items": [
+    [
+     "⛪",
+     "Monje"
+    ],
+    [
+     "🏫",
+     "Profesor"
+    ],
+    [
+     "🧠",
+     "Psicólogo"
+    ]
+   ]
+  },
+  {
+   "texto": "En mil novecientos cincuenta y uno usó la identidad de un médico real, Joseph Cyr, y entró en la Marina de Canadá.",
+   "tipo": "fecha",
+   "emojis": [
+    "⚓"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "anio": "1951"
+  },
+  {
+   "texto": "Lo mandaron a la guerra de Corea, como cirujano de un barco de guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🩺"
+   ],
+   "rotulo": "Rumbo a Corea",
+   "fondo": "mar",
+   "personajes": [
+    "medico",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Un día subieron a bordo varios soldados heridos. Y él era el único médico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚑",
+    "😰"
+   ],
+   "rotulo": "¡Heridos!",
+   "fondo": "mar",
+   "personajes": [
+    "medico",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Según contó después, leyó un libro de cirugía a toda prisa… y se puso a operar.",
+   "tipo": "emoji",
+   "emojis": [
+    "📕",
+    "💉"
+   ],
+   "rotulo": "A operar",
+   "fondo": "mar",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Dicen que incluso sacó una bala muy cerca del corazón de un soldado. Y que todos sobrevivieron.",
+   "tipo": "duda",
+   "emojis": [
+    "❤️",
+    "🩹"
+   ],
+   "fondo": "mar",
+   "sello": "¿TODO VERDAD?"
+  },
+  {
+   "texto": "La prensa contó la hazaña del doctor Cyr… pero el verdadero doctor Cyr seguía en su consulta.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😳"
+   ],
+   "rotulo": "¿Dos doctores?",
+   "fondo": "pueblo",
+   "personajes": [
+    "medico",
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo descubrieron. Pero Canadá no lo juzgó: simplemente lo devolvió a Estados Unidos.",
+   "tipo": "sello",
+   "emojis": [
+    "🎭"
+   ],
+   "fondo": "ciudad",
+   "sello": "DESCUBIERTO"
+  },
+  {
+   "texto": "Hasta hicieron una película de su vida. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

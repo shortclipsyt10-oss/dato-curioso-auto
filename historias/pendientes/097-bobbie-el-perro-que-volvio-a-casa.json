@@ -1,0 +1,168 @@
+{
+ "id": "097-bobbie-el-perro-que-volvio-a-casa",
+ "titulo": "Su perro se perdió a 4.000 km de casa… y volvió solo 🐕🏠",
+ "descripcion": "En 1923 una familia perdió a su perro Bobbie en Indiana. Seis meses después, apareció en su puerta de Oregón, al otro lado del país.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "bobbie the wonder dog",
+  "perro",
+  "silverton",
+  "oregón",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "4.000 KM PARA VOLVER",
+  "emojis": [
+   "🐕",
+   "🏠"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en agosto de 1923 la familia Brazier, de Silverton (Oregón), perdió a su collie Bobbie en Wolcott (Indiana) durante un viaje en coche, tras una pelea con perros callejeros. Lo buscaron y pusieron anuncios sin éxito. El 15 de febrero de 1924 Bobbie volvió a casa, delgado y con las patas desgastadas. La Oregon Humane Society reunió testimonios de personas que lo habían alimentado y reconstruyó parte de la ruta, de unas 2.500 millas (unos 4.000 km). Recibió medallas, una casita de regalo y protagonizó la película muda 'The Call of the West' (1924). La ruta exacta es una reconstrucción a partir de testimonios.",
+ "fuentes": [
+  "Oregon Encyclopedia (Oregon Historical Society): 'Bobbie the Wonder Dog'",
+  "Charles Alexander (1926), Bobbie, a Great Collie of Oregon"
+ ],
+ "claves": [
+  "Bobbie",
+  "perro",
+  "cuatro mil",
+  "kilómetros",
+  "casa",
+  "solo"
+ ],
+ "escenas": [
+  {
+   "texto": "Un perro se perdió a cuatro mil kilómetros de casa… y volvió caminando él solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏠"
+   ],
+   "rotulo": "¡Volvió solo!",
+   "fondo": "campo"
+  },
+  {
+   "texto": "En mil novecientos veintitrés, la familia Brazier viajó en coche desde Oregón hasta Indiana con su perro, Bobbie.",
+   "tipo": "fecha",
+   "emojis": [
+    "🚗"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "anio": "1923"
+  },
+  {
+   "texto": "En una parada, unos perros callejeros lo atacaron, y Bobbie salió corriendo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛽",
+    "🐕"
+   ],
+   "rotulo": "¡Bobbie!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Lo buscaron durante días. Pusieron anuncios en el periódico. Nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😢"
+   ],
+   "rotulo": "Perdido",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Volvieron a Oregón con el corazón roto, convencidos de que no lo verían nunca más.",
+   "tipo": "emoji",
+   "emojis": [
+    "💔",
+    "🚗"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero seis meses después, en pleno invierno…",
+   "tipo": "numero",
+   "emojis": [
+    "📅"
+   ],
+   "fondo": "nieve",
+   "valor": "6",
+   "unidad": "meses"
+  },
+  {
+   "texto": "Bobbie apareció en la puerta de casa. Flaco, sucio y con las patas destrozadas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚪"
+   ],
+   "rotulo": "¡Ha vuelto!",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Había recorrido unos cuatro mil kilómetros, cruzando ríos, llanuras y montañas nevadas.",
+   "tipo": "numero",
+   "emojis": [
+    "🐾"
+   ],
+   "fondo": "nieve",
+   "valor": "4.000",
+   "unidad": "km"
+  },
+  {
+   "texto": "Una asociación protectora reunió cartas de gente que le había dado comida por el camino. Así reconstruyeron su viaje.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🗺️"
+   ],
+   "rotulo": "Su ruta",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Bobbie se hizo famoso: recibió medallas, una casita de regalo y hasta protagonizó una película.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "🎬"
+   ],
+   "rotulo": "Perro famoso",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Tu mascota haría lo mismo? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

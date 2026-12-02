@@ -1,0 +1,182 @@
+{
+ "id": "101-once-dias-sin-dormir",
+ "titulo": "Un estudiante pasó 11 días sin dormir… para una feria de ciencias 😵💤",
+ "descripcion": "En 1963 Randy Gardner, de 17 años, aguantó 264 horas despierto para un proyecto escolar. Esto es lo que le pasó a su cerebro.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cuerpohumano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "randy gardner",
+  "sin dormir",
+  "sueño",
+  "william dement",
+  "cuerpo humano"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emojis": [
+   "😵",
+   "💤"
+  ]
+ },
+ "nota_veracidad": "Comprobado: entre diciembre de 1963 y enero de 1964, en San Diego, Randy Gardner (17 años) estuvo 264 horas despierto (11 días y 24 minutos) para una feria de ciencias, vigilado por sus amigos Bruce McAllister y Joe Marciano. El investigador del sueño William Dement (Stanford) se unió a observarlo. Tuvo problemas de memoria, irritabilidad, visión borrosa y alucinaciones (llegó a creerse el jugador de fútbol americano Paul Lowe). Después durmió unas 14 horas y se recuperó sin daños aparentes según los estudios de la época; él contó más tarde que sufrió insomnio. Guinness dejó de registrar este récord por peligroso. Es una persona viva y no se le presenta de forma negativa.",
+ "fuentes": [
+  "William C. Dement (1999), The Promise of Sleep",
+  "John J. Ross (1965), 'Neurological findings after prolonged sleep deprivation', Archives of Neurology",
+  "Guinness World Records: política sobre récords de privación de sueño"
+ ],
+ "claves": [
+  "once",
+  "días",
+  "dormir",
+  "Randy",
+  "Gardner",
+  "cerebro"
+ ],
+ "escenas": [
+  {
+   "texto": "Un chico de diecisiete años pasó once días seguidos sin dormir. Y lo hizo para una feria de ciencias.",
+   "tipo": "emoji",
+   "emojis": [
+    "😵",
+    "💤"
+   ],
+   "rotulo": "¡Sin dormir!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Fue en San Diego, en diciembre de mil novecientos sesenta y tres. Se llamaba Randy Gardner.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏫"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "anio": "1963"
+  },
+  {
+   "texto": "Quería saber qué le pasa al cuerpo sin sueño. Sus amigos lo vigilaban por turnos para que no se durmiera.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "⏰"
+   ],
+   "rotulo": "Vigilado",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Jugaban al baloncesto, a los bolos, daban paseos… cualquier cosa para mantenerlo despierto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏀",
+    "🎳"
+   ],
+   "rotulo": "¡Despierto!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Al enterarse, un famoso investigador del sueño de la Universidad de Stanford vino a estudiarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "📋"
+   ],
+   "rotulo": "Stanford",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Con los días empezó a fallarle todo: la memoria, el humor y hasta la vista.",
+   "tipo": "lista",
+   "fondo": "laboratorio",
+   "items": [
+    [
+     "🧠",
+     "Memoria"
+    ],
+    [
+     "😠",
+     "Mal humor"
+    ],
+    [
+     "👁️",
+     "Vista borrosa"
+    ]
+   ]
+  },
+  {
+   "texto": "En un momento llegó a creerse un famoso jugador de fútbol americano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏈",
+    "🤪"
+   ],
+   "rotulo": "¿Quién soy?",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Aguantó doscientas sesenta y cuatro horas: once días y veinticuatro minutos.",
+   "tipo": "numero",
+   "emojis": [
+    "⏱️"
+   ],
+   "fondo": "ciudad",
+   "valor": "264",
+   "unidad": "horas"
+  },
+  {
+   "texto": "Después durmió unas catorce horas seguidas… y se despertó casi como nuevo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛌",
+    "😴"
+   ],
+   "rotulo": "A dormir",
+   "fondo": "noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Hoy este récord ya no se registra, porque es demasiado peligroso. Así que no lo intentes.",
+   "tipo": "sello",
+   "emojis": [
+    "🚫",
+    "💤"
+   ],
+   "fondo": "ciudad",
+   "sello": "NO LO INTENTES"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

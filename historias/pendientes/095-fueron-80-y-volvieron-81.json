@@ -1,0 +1,173 @@
+{
+ "id": "095-fueron-80-y-volvieron-81",
+ "titulo": "Fueron 80 soldados a la guerra… y volvieron 81 🇱🇮🪖",
+ "descripcion": "En 1866 Liechtenstein mandó a todo su ejército a una guerra: 80 hombres. Volvieron sin un rasguño… y, según cuentan, con uno más.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#liechtenstein",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "liechtenstein",
+  "1866",
+  "guerra austro-prusiana",
+  "ejército",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "FUERON 80, VOLVIERON 81",
+  "emojis": [
+   "🪖",
+   "🇱🇮"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en la guerra austro-prusiana de 1866 Liechtenstein, aliado de Austria, envió un contingente de unos 80 hombres al mando de Peter Rheinberger a vigilar pasos alpinos del Tirol frente a Italia; no entraron en combate y volvieron todos. En 1868 Liechtenstein disolvió su ejército y no ha vuelto a tenerlo. Que regresaran 81 es una tradición popular sin documento claro; las versiones dicen que se les unió un amigo italiano o un oficial de enlace austriaco. Por eso se cuenta con 'según la historia popular' y escena duda.",
+ "fuentes": [
+  "Historisches Lexikon des Fürstentums Liechtenstein: 'Militär' y 'Rheinberger, Peter'",
+  "Encyclopaedia Britannica: 'Liechtenstein – History'"
+ ],
+ "claves": [
+  "ochenta",
+  "ochenta y uno",
+  "Liechtenstein",
+  "ejército",
+  "disparo"
+ ],
+ "escenas": [
+  {
+   "texto": "Un país mandó ochenta soldados a una guerra… y volvieron ochenta y uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪖",
+    "❓"
+   ],
+   "rotulo": "¿80 o 81?",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Era mil ochocientos sesenta y seis. Austria y Prusia estaban en guerra.",
+   "tipo": "fecha",
+   "emojis": [
+    "⚔️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ],
+   "anio": "1866"
+  },
+  {
+   "texto": "Liechtenstein, un país diminuto entre Suiza y Austria, se puso del lado de Austria.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇱🇮",
+    "🏔️"
+   ],
+   "rotulo": "Liechtenstein",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Así que envió a todo su ejército: ochenta hombres.",
+   "tipo": "numero",
+   "emojis": [
+    "🪖"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado",
+    "oficial"
+   ],
+   "accion": "andar",
+   "valor": "80",
+   "unidad": "soldados"
+  },
+  {
+   "texto": "Los mandaron a vigilar un paso de montaña en los Alpes, lejos de las grandes batallas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "🔭"
+   ],
+   "rotulo": "A vigilar",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Pasaron las semanas y no ocurrió nada. Ni un solo disparo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😴",
+    "🔇"
+   ],
+   "rotulo": "Ni un disparo",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Cuando la guerra terminó, volvieron a casa sanos y salvos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "✅"
+   ],
+   "rotulo": "Todos sanos",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y aquí viene lo curioso: según la historia popular, al llegar eran ochenta y uno.",
+   "tipo": "duda",
+   "emojis": [
+    "🪖"
+   ],
+   "fondo": "pueblo",
+   "sello": "¿LEYENDA?"
+  },
+  {
+   "texto": "Unos dicen que se les unió un amigo italiano por el camino. Otros, que era un oficial austriaco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🙂"
+   ],
+   "rotulo": "¿Quién era?",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dos años después, Liechtenstein disolvió su ejército. Y nunca más ha vuelto a tener uno.",
+   "tipo": "sello",
+   "emojis": [
+    "🕊️",
+    "🇱🇮"
+   ],
+   "fondo": "pueblo",
+   "sello": "SIN EJÉRCITO"
+  },
+  {
+   "texto": "¿Quién crees que era el número ochenta y uno? Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

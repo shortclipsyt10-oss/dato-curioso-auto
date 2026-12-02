@@ -1,0 +1,177 @@
+{
+ "id": "094-la-guerra-de-la-oreja-de-jenkins",
+ "titulo": "Le cortaron una oreja… y por eso estalló una guerra 👂⚔️",
+ "descripcion": "En 1731 un capitán inglés perdió una oreja cerca de Cuba. Años después, esa oreja acabó en el Parlamento… y Gran Bretaña declaró la guerra a España.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#blasdelezo",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "guerra de la oreja de jenkins",
+  "robert jenkins",
+  "blas de lezo",
+  "cartagena de indias",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "UNA OREJA = GUERRA",
+  "emojis": [
+   "👂",
+   "⚔️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1731 guardacostas españoles al mando de Julio León Fandiño abordaron el bergantín Rebecca de Robert Jenkins cerca de Cuba y, según Jenkins, le cortaron una oreja. En 1738 Jenkins compareció ante la Cámara de los Comunes y el caso se usó para empujar a la guerra, declarada en octubre de 1739. Que mostrara la oreja conservada en un frasco no consta en las actas: por eso va como 'dicen que' y escena duda. El nombre 'War of Jenkins' Ear' lo popularizó Thomas Carlyle en 1858. En 1741 la flota de Vernon atacó Cartagena de Indias y se retiró tras la defensa dirigida por Blas de Lezo, que había perdido un ojo, una pierna y el uso de un brazo en combates anteriores.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'War of Jenkins' Ear'",
+  "Real Academia de la Historia, Diccionario Biográfico: 'Blas de Lezo y Olavarrieta'",
+  "Richard Harding (2010), The Emergence of Britain's Global Naval Supremacy"
+ ],
+ "claves": [
+  "oreja",
+  "guerra",
+  "Jenkins",
+  "Parlamento",
+  "Cartagena",
+  "Blas",
+  "Lezo"
+ ],
+ "escenas": [
+  {
+   "texto": "Un capitán inglés perdió una oreja… y por eso estalló una guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "👂",
+    "⚔️"
+   ],
+   "rotulo": "Una oreja, una guerra",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "En mil setecientos treinta y uno, Robert Jenkins navegaba con su barco cerca de Cuba.",
+   "tipo": "fecha",
+   "emojis": [
+    "⛵"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "anio": "1731"
+  },
+  {
+   "texto": "Unos guardacostas españoles lo detuvieron porque sospechaban que hacía contrabando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🔍"
+   ],
+   "rotulo": "¡Alto!",
+   "fondo": "mar",
+   "personajes": [
+    "soldado",
+    "marinero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y según contó él, el capitán español le cortó la oreja con su espada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗡️",
+    "👂"
+   ],
+   "rotulo": "¡Zas!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasaron siete años. Y en Londres, el asunto volvió a encenderse.",
+   "tipo": "numero",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "ciudad",
+   "valor": "7",
+   "unidad": "años después"
+  },
+  {
+   "texto": "Dicen que Jenkins se presentó ante el Parlamento con su oreja guardada en un frasco.",
+   "tipo": "duda",
+   "emojis": [
+    "🫙",
+    "👂"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "marinero"
+   ],
+   "sello": "¿LEYENDA?"
+  },
+  {
+   "texto": "El escándalo fue enorme. En mil setecientos treinta y nueve, Gran Bretaña declaró la guerra a España.",
+   "tipo": "sello",
+   "emojis": [
+    "🇬🇧",
+    "🇪🇸"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "noble"
+   ],
+   "sello": "¡GUERRA!"
+  },
+  {
+   "texto": "Y un siglo después, un escritor le puso nombre: la guerra de la Oreja de Jenkins.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "👂"
+   ],
+   "rotulo": "La guerra de la Oreja",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "El momento más famoso llegó en mil setecientos cuarenta y uno: una flota británica enorme atacó Cartagena de Indias.",
+   "tipo": "versus",
+   "emojis": [
+    "⛵",
+    "🏰"
+   ],
+   "fondo": "mar",
+   "rotulos": [
+    "Flota británica",
+    "Cartagena"
+   ]
+  },
+  {
+   "texto": "Pero la defendió Blas de Lezo, un almirante tuerto, cojo y manco. Y los británicos tuvieron que retirarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛡️",
+    "🏰"
+   ],
+   "rotulo": "Blas de Lezo",
+   "fondo": "mar",
+   "personajes": [
+    "general",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Todo empezó con una oreja. Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
