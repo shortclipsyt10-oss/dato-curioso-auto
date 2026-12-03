@@ -1,0 +1,173 @@
+{
+ "id": "108-la-guerra-de-335-anos",
+ "titulo": "La guerra de 335 años en la que nadie disparó ni una bala 🇳🇱🏝️",
+ "descripcion": "Unas islas inglesas y Holanda estuvieron, según la leyenda, en guerra desde 1651 hasta 1986. La paz la firmaron con una visita y unas risas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#guerra",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "islas sorlingas",
+  "scilly",
+  "holanda",
+  "guerra de 335 años",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "335 AÑOS DE GUERRA",
+  "emojis": [
+   "🏝️",
+   "🕊️"
+  ]
+ },
+ "nota_veracidad": "Discutido: según la tradición, en 1651 el almirante holandés Maarten Tromp declaró la guerra a las islas Sorlingas (Scilly), último reducto realista en la guerra civil inglesa, tras daños a barcos holandeses. No hubo combates. En 1985 Roy Duncan, presidente del consejo de las islas, escribió a la embajada holandesa y se dijo que no constaba ningún tratado de paz; el 17 de abril de 1986 el embajador Rein Huydecoper visitó las islas y firmó la paz simbólica. Historiadores señalan que la declaración probablemente nunca fue válida legalmente, porque las islas no eran un estado: por eso va con 'según la historia' y escena duda.",
+ "fuentes": [
+  "BBC News (2006/2013): 'The 335-year war with the Netherlands'",
+  "Isles of Scilly Museum: la guerra de los 335 años",
+  "Robert Ross / Royal Netherlands Embassy (1986), comunicado de la visita de Rein Huydecoper"
+ ],
+ "claves": [
+  "335",
+  "años",
+  "guerra",
+  "Holanda",
+  "islas"
+ ],
+ "escenas": [
+  {
+   "texto": "Unas islas de Inglaterra estuvieron en guerra con Holanda durante trescientos treinta y cinco años. Y nadie disparó ni una bala.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🇳🇱"
+   ],
+   "rotulo": "¡En guerra!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Todo empezó en mil seiscientos cincuenta y uno, en las islas Sorlingas, frente a la costa inglesa.",
+   "tipo": "fecha",
+   "anio": "1651",
+   "emojis": [
+    "🏝️"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Inglaterra estaba en guerra civil, y las islas atacaban barcos holandeses que pasaban por allí.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏴‍☠️",
+    "⛵"
+   ],
+   "rotulo": "Ataques",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Según la historia, un almirante holandés se enfadó y les declaró la guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "😤"
+   ],
+   "rotulo": "¡Guerra!",
+   "fondo": "mar",
+   "personajes": [
+    "general"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero las islas se rindieron pronto ante los ingleses, y los holandeses se fueron sin disparar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏳️",
+    "⛵"
+   ],
+   "rotulo": "Sin batalla",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Nadie firmó la paz. Simplemente se olvidaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤷",
+    "💤"
+   ],
+   "rotulo": "Olvidada",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos ochenta y cinco, un político de las islas escribió a la embajada de Holanda para preguntar.",
+   "tipo": "fecha",
+   "anio": "1985",
+   "emojis": [
+    "✉️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "La respuesta: técnicamente seguían en guerra. Trescientos treinta y cinco años.",
+   "tipo": "numero",
+   "valor": "335",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Así que el embajador holandés viajó a las islas y firmaron la paz entre risas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🕊️"
+   ],
+   "rotulo": "¡Paz!",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble",
+    "anciano",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí, muchos historiadores dicen que esa guerra nunca fue oficial. Pero la paz sí se firmó.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔",
+    "📜"
+   ],
+   "sello": "¿GUERRA REAL?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

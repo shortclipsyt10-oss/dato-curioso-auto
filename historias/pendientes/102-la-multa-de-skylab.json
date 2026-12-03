@@ -1,0 +1,172 @@
+{
+ "id": "102-la-multa-de-skylab",
+ "titulo": "Una estación espacial cayó en Australia… y le pusieron una multa por basura 🛰️🧾",
+ "descripcion": "En 1979 la estación Skylab se desintegró sobre un pueblo australiano. El ayuntamiento le puso a la NASA una multa de 400 dólares por tirar basura.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "skylab",
+  "nasa",
+  "esperance",
+  "australia",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "MULTA A LA NASA",
+  "emojis": [
+   "🛰️",
+   "🧾"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Skylab reentró en la atmósfera el 11-12 de julio de 1979 y sus restos cayeron cerca de Esperance (Australia Occidental) sin herir a nadie. El condado de Esperance emitió una multa simbólica de 400 dólares australianos por arrojar basura. La NASA nunca la pagó; en 2009 el locutor estadounidense Scott Barley reunió el dinero entre sus oyentes y la pagó. El periódico San Francisco Examiner ofrecía 10.000 dólares por el primer trozo entregado, y lo ganó Stan Thornton, un joven de Esperance.",
+ "fuentes": [
+  "NASA History Office: Skylab reentry (1979)",
+  "ABC News Australia (2009): 'Esperance's Skylab littering fine paid'",
+  "David Shayler (2001), Skylab: America's Space Station"
+ ],
+ "claves": [
+  "Skylab",
+  "multa",
+  "basura",
+  "NASA",
+  "Esperance"
+ ],
+ "escenas": [
+  {
+   "texto": "Una estación espacial cayó sobre un pueblo de Australia. Y el pueblo le puso una multa por tirar basura.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️",
+    "🧾"
+   ],
+   "rotulo": "¡Multa!",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era julio de mil novecientos setenta y nueve. La estación Skylab, de la NASA, ya no se podía controlar.",
+   "tipo": "fecha",
+   "anio": "1979",
+   "emojis": [
+    "🛰️"
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Nadie sabía dónde iba a caer. Medio mundo miraba al cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "👀"
+   ],
+   "rotulo": "¿Dónde caerá?",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Al final se rompió en mil pedazos sobre el desierto, cerca de un pueblo llamado Esperance.",
+   "tipo": "emoji",
+   "emojis": [
+    "☄️",
+    "🔥"
+   ],
+   "rotulo": "Esperance",
+   "fondo": "desierto",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Por suerte no hirió a nadie. Pero los trozos de metal quedaron repartidos por el campo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔩",
+    "🏜️"
+   ],
+   "rotulo": "Sin heridos",
+   "fondo": "desierto",
+   "personajes": [
+    "granjero",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Entonces el ayuntamiento hizo algo genial: le mandó a la NASA una multa por ensuciar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "📨"
+   ],
+   "rotulo": "Por ensuciar",
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La multa era de cuatrocientos dólares.",
+   "tipo": "numero",
+   "valor": "400",
+   "unidad": "dólares",
+   "emojis": [
+    "💵"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Además, un periódico de San Francisco ofrecía diez mil dólares por el primer trozo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "💰"
+   ],
+   "rotulo": "Recompensa",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Un chico de Esperance cogió un trozo, voló hasta Estados Unidos… y se llevó el premio.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🏆"
+   ],
+   "rotulo": "¡Ganó!",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y la multa? La NASA nunca la pagó. Treinta años después, un locutor de radio la pagó por ella.",
+   "tipo": "sello",
+   "emojis": [
+    "🧾",
+    "📻"
+   ],
+   "sello": "PAGADA EN 2009",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

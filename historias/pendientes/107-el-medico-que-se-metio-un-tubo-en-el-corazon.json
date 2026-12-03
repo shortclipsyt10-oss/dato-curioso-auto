@@ -1,0 +1,175 @@
+{
+ "id": "107-el-medico-que-se-metio-un-tubo-en-el-corazon",
+ "titulo": "Se metió un tubo hasta el corazón para probar una idea… y ganó el Nobel 🫀🏅",
+ "descripcion": "En 1929 el joven médico Werner Forssmann se introdujo un catéter por el brazo hasta el corazón y bajó a hacerse una radiografía. Lo despidieron. Años después, Nobel.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cuerpohumano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "werner forssmann",
+  "cateterismo",
+  "corazón",
+  "premio nobel",
+  "medicina"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "UN TUBO HASTA EL CORAZÓN",
+  "emojis": [
+   "🫀",
+   "🏅"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1929, en Eberswalde (Alemania), el médico residente Werner Forssmann (25 años) se introdujo un catéter urinario por una vena del brazo hasta la aurícula derecha y lo documentó con una radiografía. Su jefe le había negado el permiso. La enfermera Gerda Ditzen le ayudó con el material y quería ser ella la voluntaria; según el relato de Forssmann, la ató a una camilla y se lo hizo a sí mismo. Fue muy criticado, tuvo que dejar la cardiología y se hizo urólogo. En 1956 compartió el Nobel de Medicina con André Cournand y Dickinson Richards. La cifra de 65 cm es la que dio él mismo.",
+ "fuentes": [
+  "Nobel Prize: Werner Forssmann, biografía (1956)",
+  "Forssmann W. (1929), 'Die Sondierung des rechten Herzens', Klinische Wochenschrift",
+  "Renate Forssmann-Falck (1997), 'Werner Forssmann: a pioneer of cardiology', Am J Cardiol"
+ ],
+ "claves": [
+  "Forssmann",
+  "corazón",
+  "tubo",
+  "Nobel",
+  "radiografía"
+ ],
+ "escenas": [
+  {
+   "texto": "Un médico se metió un tubo por el brazo hasta su propio corazón. Y luego fue a hacerse una radiografía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫀",
+    "🩻"
+   ],
+   "rotulo": "¡Hasta el corazón!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Fue en Alemania, en mil novecientos veintinueve. Se llamaba Werner Forssmann y tenía veinticinco años.",
+   "tipo": "fecha",
+   "anio": "1929",
+   "emojis": [
+    "🏥"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Creía que se podía llegar al corazón por una vena sin abrir el pecho. Le decían que era una locura.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🤯"
+   ],
+   "rotulo": "¿Locura?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Su jefe le prohibió hacer la prueba. Así que decidió hacerla en secreto… en sí mismo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚫",
+    "🤫"
+   ],
+   "rotulo": "Prohibido",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Una enfermera le ayudó. Ella quería ser la voluntaria, pero lo hizo en sí mismo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💉",
+    "🧑‍⚕️"
+   ],
+   "rotulo": "Voluntario",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Se metió un tubo fino por una vena del brazo, unos sesenta y cinco centímetros.",
+   "tipo": "numero",
+   "valor": "65",
+   "unidad": "cm",
+   "emojis": [
+    "📏"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Con el tubo dentro, fue a rayos equis. La foto lo demostró: llegaba al corazón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩻",
+    "🫀"
+   ],
+   "rotulo": "¡Funcionó!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "¿Su premio? Lo regañaron y tuvo que dejar la cardiología.",
+   "tipo": "emoji",
+   "emojis": [
+    "😞",
+    "🏘️"
+   ],
+   "rotulo": "Castigado",
+   "fondo": "pueblo",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero otros científicos usaron su idea para estudiar el corazón y salvar vidas.",
+   "tipo": "emoji",
+   "emojis": [
+    "❤️",
+    "🔬"
+   ],
+   "rotulo": "Su idea",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cincuenta y seis, aquel médico castigado ganó el Premio Nobel de Medicina.",
+   "tipo": "sello",
+   "emojis": [
+    "🏅",
+    "🫀"
+   ],
+   "sello": "PREMIO NOBEL",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

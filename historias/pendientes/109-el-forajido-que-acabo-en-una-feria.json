@@ -1,0 +1,172 @@
+{
+ "id": "109-el-forajido-que-acabo-en-una-feria",
+ "titulo": "Durante 60 años creyeron que era un muñeco de feria… pero era un forajido real 🤠🎡",
+ "descripcion": "Elmer McCurdy murió en 1911 tras un robo fallido. Su cuerpo recorrió ferias durante décadas hasta que, en 1976, un equipo de televisión descubrió la verdad.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#misterio",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "elmer mccurdy",
+  "forajido",
+  "feria",
+  "long beach",
+  "historia"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "NO ERA UN MUÑECO",
+  "emojis": [
+   "🤠",
+   "🎡"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Elmer McCurdy asaltó un tren en Oklahoma en octubre de 1911 creyendo que llevaba dinero y se llevó unos 46 dólares y algo de whisky; murió días después en un tiroteo con agentes. Un funerario de Pawhuska lo embalsamó con arsénico y, al no reclamarlo nadie, lo exhibió. En 1916 unos feriantes se lo llevaron haciéndose pasar por familiares y el cuerpo pasó por ferias y casas del terror. En diciembre de 1976, durante el rodaje de la serie 'El hombre de los seis millones de dólares' en el parque Nu-Pike de Long Beach, se descubrió que el 'muñeco' era un cuerpo humano. Fue identificado por el forense de Los Ángeles y enterrado en 1977 en Guthrie, Oklahoma. Se cuenta sin detalles macabros.",
+ "fuentes": [
+  "Mark Svenvold (2002), Elmer McCurdy: The Misadventures in Life and Afterlife of an American Outlaw",
+  "Los Angeles Times (1977): identificación de Elmer McCurdy",
+  "Oklahoma Historical Society: Elmer McCurdy"
+ ],
+ "claves": [
+  "Elmer",
+  "McCurdy",
+  "feria",
+  "muñeco",
+  "sesenta"
+ ],
+ "escenas": [
+  {
+   "texto": "Durante sesenta años creyeron que era un muñeco de feria. Pero era un forajido de verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤠",
+    "🎡"
+   ],
+   "rotulo": "¿Un muñeco?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Se llamaba Elmer McCurdy. En mil novecientos once asaltó un tren en Oklahoma, creyendo que llevaba dinero.",
+   "tipo": "fecha",
+   "anio": "1911",
+   "emojis": [
+    "🚂"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Se equivocó de tren. Se llevó solo cuarenta y seis dólares.",
+   "tipo": "numero",
+   "valor": "46",
+   "unidad": "dólares",
+   "emojis": [
+    "💵"
+   ],
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Poco después lo atraparon y murió en un tiroteo con los agentes.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "🌵"
+   ],
+   "rotulo": "Fin del robo",
+   "fondo": "desierto",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Nadie reclamó su cuerpo. Un funerario lo conservó y lo enseñaba a los curiosos.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚰️",
+    "👀"
+   ],
+   "rotulo": "Sin familia",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Años después, unos hombres dijeron ser sus hermanos y se lo llevaron. En realidad trabajaban en una feria.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎪",
+    "🤥"
+   ],
+   "rotulo": "Falsos hermanos",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así viajó por ferias y casas del terror. Todos creían que era un muñeco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎢",
+    "👻"
+   ],
+   "rotulo": "De feria en feria",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos setenta y seis, un equipo de televisión grababa una serie en un parque de atracciones.",
+   "tipo": "fecha",
+   "anio": "1976",
+   "emojis": [
+    "🎬"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Al mover el muñeco, se le rompió un brazo… y vieron que por dentro había un hueso de verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "😱",
+    "🦴"
+   ],
+   "rotulo": "¡Era real!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los forenses lo identificaron, y en mil novecientos setenta y siete Elmer fue enterrado en Oklahoma.",
+   "tipo": "sello",
+   "emojis": [
+    "🪦",
+    "🤠"
+   ],
+   "sello": "DESCANSA",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "103-la-guerra-de-toledo",
+ "titulo": "Dos estados de EE. UU. fueron a la guerra por una ciudad… y ganó el que perdió 🗺️⚔️",
+ "descripcion": "En 1835 Ohio y Michigan se enfrentaron con milicias por la ciudad de Toledo. El perdedor recibió un premio que acabó valiendo mucho más.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#estadosunidos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "guerra de toledo",
+  "ohio",
+  "michigan",
+  "historia",
+  "estados unidos"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "GANÓ EL QUE PERDIÓ",
+  "emojis": [
+   "🗺️",
+   "⚔️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la 'Guerra de Toledo' (1835-1836) fue una disputa fronteriza entre el estado de Ohio y el territorio de Michigan por la franja de Toledo. Hubo milicias y disparos en la 'batalla' de Phillips Corners sin heridos; el único herido conocido fue Two Stickney, hijo del mayor Benjamin Stickney (que llamó a sus hijos One y Two), apuñalado sin gravedad con una navaja por el sheriff Joseph Wood. El Congreso dio Toledo a Ohio y compensó a Michigan con la parte occidental de la Península Superior, donde después se hallaron grandes yacimientos de cobre y hierro. Michigan entró en la Unión en 1837.",
+ "fuentes": [
+  "Don Faber (2008), The Toledo War: The First Michigan-Ohio Rivalry",
+  "Michigan History Center: The Toledo War",
+  "Ohio History Connection: Toledo War"
+ ],
+ "claves": [
+  "Toledo",
+  "Ohio",
+  "Michigan",
+  "guerra",
+  "cobre"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos estados de Estados Unidos estuvieron a punto de entrar en guerra… por una sola ciudad.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚔️",
+    "🗺️"
+   ],
+   "rotulo": "¡A la guerra!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos treinta y cinco. Ohio y Michigan decían que la ciudad de Toledo era suya.",
+   "tipo": "fecha",
+   "anio": "1835",
+   "emojis": [
+    "🗺️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial",
+    "general"
+   ]
+  },
+  {
+   "texto": "Los mapas antiguos estaban mal hechos, y cada uno usaba el mapa que le daba la razón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "📏"
+   ],
+   "rotulo": "Mapas mal",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los dos mandaron a cientos de hombres armados a la frontera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔫",
+    "🥁"
+   ],
+   "rotulo": "Milicias",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado",
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Hubo disparos… pero no le dieron a nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "💥",
+    "🙈"
+   ],
+   "rotulo": "Cero heridos",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El único herido fue un hombre llamado Two Stickney. Su padre había llamado a sus hijos Uno y Dos.",
+   "tipo": "emoji",
+   "emojis": [
+    "1️⃣",
+    "2️⃣"
+   ],
+   "rotulo": "Uno y Dos",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Y la herida fue con una navaja pequeña. Sobrevivió sin problemas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔪",
+    "🩹"
+   ],
+   "rotulo": "Un rasguño",
+   "fondo": "pueblo",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Al final decidió el Congreso: Toledo sería de Ohio. Michigan perdió.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "⚖️"
+   ],
+   "rotulo": "Gana Ohio",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "A cambio le dieron a Michigan un trozo de tierra helada y lejana que nadie quería.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "🌲"
+   ],
+   "rotulo": "Premio de consolación",
+   "fondo": "nieve",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Años después, en esa tierra encontraron montañas de cobre y hierro. El premio de consolación valía una fortuna.",
+   "tipo": "sello",
+   "emojis": [
+    "⛏️",
+    "💰"
+   ],
+   "sello": "¡MINA DE ORO!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

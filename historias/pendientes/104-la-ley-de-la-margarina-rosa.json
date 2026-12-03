@@ -1,0 +1,175 @@
+{
+ "id": "104-la-ley-de-la-margarina-rosa",
+ "titulo": "La ley que obligaba a teñir la margarina de color rosa 🧈💗",
+ "descripcion": "A finales del siglo XIX, los productores de mantequilla de Estados Unidos consiguieron leyes absurdas contra la margarina. Una obligaba a venderla rosa.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "margarina",
+  "mantequilla",
+  "ley",
+  "historia",
+  "comida"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "MARGARINA ROSA",
+  "emojis": [
+   "🧈",
+   "💗"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la margarina la inventó Hippolyte Mège-Mouriès en 1869 tras un concurso promovido por Napoleón III. En EE. UU. la industria láctea impulsó leyes contra ella; Vermont, Nueva Hampshire y Dakota del Sur, entre otros, exigieron teñirla de rosa. El Tribunal Supremo anuló la ley de Nueva Hampshire en Collins v. New Hampshire (1898). Después muchos estados prohibieron venderla amarilla y se vendía blanca con una cápsula de colorante para mezclar en casa; Wisconsin mantuvo restricciones hasta 1967.",
+ "fuentes": [
+  "Collins v. New Hampshire, 171 U.S. 30 (1898)",
+  "Rebecca Rupp (2014), 'The Butter Wars', National Geographic",
+  "Smithsonian Magazine (2012): 'The Butter Wars: When Margarine Was Contraband'"
+ ],
+ "claves": [
+  "margarina",
+  "rosa",
+  "mantequilla",
+  "ley",
+  "Supremo"
+ ],
+ "escenas": [
+  {
+   "texto": "Hubo un tiempo en que, en algunos lugares de Estados Unidos, la margarina tenía que ser de color rosa. Por ley.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧈",
+    "💗"
+   ],
+   "rotulo": "¡Por ley!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La margarina nació en Francia en mil ochocientos sesenta y nueve, como mantequilla barata para el pueblo.",
+   "tipo": "fecha",
+   "anio": "1869",
+   "emojis": [
+    "🇫🇷"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Cuando llegó a Estados Unidos, se vendía muchísimo. Y los granjeros de la mantequilla se enfadaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "😠"
+   ],
+   "rotulo": "¡Competencia!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Era más barata y se parecía demasiado a la mantequilla.",
+   "tipo": "versus",
+   "emojis": [
+    "🧈",
+    "🐄"
+   ],
+   "rotulos": [
+    "Margarina",
+    "Mantequilla"
+   ],
+   "rotulo": "La guerra",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Así que presionaron a los políticos. Algunos estados aprobaron una idea rarísima.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "📜"
+   ],
+   "rotulo": "Nueva ley",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "La margarina tenía que venderse teñida de rosa, para que nadie la comprara.",
+   "tipo": "emoji",
+   "emojis": [
+    "💗",
+    "🤢"
+   ],
+   "rotulo": "Rosa obligatoria",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "El caso llegó hasta el Tribunal Supremo, que dijo que eso era demasiado.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "👨‍⚖️"
+   ],
+   "rotulo": "Supremo",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En mil ochocientos noventa y ocho anuló la ley del rosa.",
+   "tipo": "fecha",
+   "anio": "1898",
+   "emojis": [
+    "⚖️"
+   ],
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Pero vino otra trampa: prohibieron venderla amarilla. Se vendía blanca, con un sobrecito de colorante para mezclar en casa.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚪",
+    "🟡"
+   ],
+   "rotulo": "Píntala tú",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "nino"
+   ]
+  },
+  {
+   "texto": "En un estado lechero, Wisconsin, la margarina amarilla no se legalizó hasta mil novecientos sesenta y siete.",
+   "tipo": "sello",
+   "emojis": [
+    "🧀",
+    "📅"
+   ],
+   "sello": "HASTA 1967",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

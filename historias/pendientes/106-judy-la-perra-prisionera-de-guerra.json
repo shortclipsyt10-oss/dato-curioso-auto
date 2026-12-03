@@ -1,0 +1,176 @@
+{
+ "id": "106-judy-la-perra-prisionera-de-guerra",
+ "titulo": "La única perra registrada oficialmente como prisionera de guerra 🐕🎖️",
+ "descripcion": "Judy, una perra pointer de la Marina británica, sobrevivió a dos naufragios y a un campo de prisioneros. Tenía su propio número: 81A.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "judy",
+  "perra",
+  "prisionera de guerra",
+  "frank williams",
+  "medalla dickin"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PRISIONERA 81A",
+  "emojis": [
+   "🐕",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Judy (1936-1950) fue la perra pointer mascota de los cañoneros británicos HMS Gnat y HMS Grasshopper. En 1942 el Grasshopper se hundió cerca de Singapur; en la isla donde quedaron los náufragos, Judy encontró agua dulce. Capturados, acabaron en un campo de prisioneros en Sumatra, donde el aviador Frank Williams convenció al comandante para registrarla como prisionera de guerra con el número 81A. Sobrevivió al hundimiento del SS Van Waerwijck en 1944. Recibió la Medalla Dickin en 1946. Se trata un contexto duro (campo de prisioneros) con respeto, sin detalles truculentos.",
+ "fuentes": [
+  "Damien Lewis (2014), Judy: A Dog in a Million",
+  "PDSA: Dickin Medal, Judy (1946)",
+  "Imperial War Museum: Judy, the POW dog"
+ ],
+ "claves": [
+  "Judy",
+  "prisionera",
+  "81A",
+  "perra",
+  "medalla"
+ ],
+ "escenas": [
+  {
+   "texto": "En la Segunda Guerra Mundial, una perra fue registrada oficialmente como prisionera de guerra. Tenía su propio número.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🎖️"
+   ],
+   "rotulo": "Prisionera",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Se llamaba Judy y era la mascota de un barco de guerra británico en Asia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "⚓"
+   ],
+   "rotulo": "Judy",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y dos su barco se hundió cerca de Singapur.",
+   "tipo": "fecha",
+   "anio": "1942",
+   "emojis": [
+    "🌊"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Los supervivientes llegaron a una isla sin agua. Judy se puso a escarbar en la arena… y encontró agua dulce.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🐾"
+   ],
+   "rotulo": "¡Agua!",
+   "fondo": "desierto",
+   "personajes": [
+    "marinero",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero fueron capturados y llevados a un campo de prisioneros en Sumatra.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛓️",
+    "🏕️"
+   ],
+   "rotulo": "Capturados",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Allí la conoció un aviador llamado Frank Williams. Compartía con ella su poca comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍚",
+    "❤️"
+   ],
+   "rotulo": "Frank",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Para protegerla, Frank convenció al comandante del campo de registrarla como prisionera.",
+   "tipo": "emoji",
+   "emojis": [
+    "📋",
+    "✍️"
+   ],
+   "rotulo": "Registrada",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Su número era el ochenta y uno A.",
+   "tipo": "numero",
+   "valor": "81A",
+   "unidad": "prisionera",
+   "emojis": [
+    "🏷️"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Sobrevivió incluso a un segundo naufragio. Y cuando acabó la guerra, volvió a casa con Frank.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🏠"
+   ],
+   "rotulo": "Libres",
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "La condecoraron con la medalla Dickin, la más alta para un animal en Reino Unido.",
+   "tipo": "sello",
+   "emojis": [
+    "🏅",
+    "🐕"
+   ],
+   "sello": "HEROÍNA",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
