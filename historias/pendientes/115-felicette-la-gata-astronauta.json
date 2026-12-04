@@ -1,0 +1,165 @@
+{
+ "id": "115-felicette-la-gata-astronauta",
+ "titulo": "La gata callejera de París que viajó al espacio y volvió viva 🐈🚀",
+ "descripcion": "En 1963 Francia mandó al espacio a Félicette, una gata recogida de la calle. Fue el primer gato en volver del espacio, y casi nadie la recuerda.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "félicette",
+  "gata",
+  "espacio",
+  "francia",
+  "cohete"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "GATA ASTRONAUTA",
+  "emojis": [
+   "🐈",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 18 de octubre de 1963 Francia lanzó a la gata Félicette en un cohete Véronique desde el Sahara argelino. Subió unos 157 km, tuvo unos cinco minutos de ingravidez y fue recuperada viva tras unos 15 minutos de vuelo. Era una gata callejera de París elegida entre catorce candidatas. Unos dos meses después murió durante el estudio en el laboratorio (se cuenta de forma sobria). En 2019 se inauguró su estatua en la Universidad Internacional del Espacio de Estrasburgo, tras una colecta popular.",
+ "fuentes": [
+  "Smithsonian Magazine (2019): 'Félicette, the first cat in space, finally gets a memorial'",
+  "Space.com: 'Oct. 18, 1963: France's Félicette becomes the first cat in space'",
+  "BBC Sky at Night Magazine: 'The story of Félicette'"
+ ],
+ "claves": [
+  "Félicette",
+  "gata",
+  "espacio",
+  "cohete",
+  "estatua"
+ ],
+ "escenas": [
+  {
+   "texto": "Una gata recogida de las calles de París viajó al espacio… y volvió viva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🚀"
+   ],
+   "rotulo": "¡Al espacio!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En mil novecientos sesenta y tres, Francia quería estudiar qué le pasa al cerebro fuera de la Tierra.",
+   "tipo": "fecha",
+   "anio": "1963",
+   "emojis": [
+    "🧠"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Los científicos entrenaron a catorce gatos. Al final eligieron a una gata blanca y negra.",
+   "tipo": "numero",
+   "valor": "14",
+   "unidad": "gatos",
+   "emojis": [
+    "🐈"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Se llamaba Félicette. La metieron en una cápsula en la punta de un cohete, en pleno desierto del Sahara.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🏜️"
+   ],
+   "rotulo": "Félicette",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "El cohete subió a ciento cincuenta y siete kilómetros de altura.",
+   "tipo": "numero",
+   "valor": "157",
+   "unidad": "km",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Allí arriba flotó sin peso durante unos cinco minutos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🌌"
+   ],
+   "rotulo": "Flotando",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Luego la cápsula cayó con paracaídas. Los científicos corrieron a abrirla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "🏃"
+   ],
+   "rotulo": "¿Vive?",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Félicette estaba viva. Fue el primer gato en volver del espacio.",
+   "tipo": "sello",
+   "emojis": [
+    "🐈",
+    "🎉"
+   ],
+   "sello": "PRIMERA",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Pero el mundo la olvidó, y durante años hasta la prensa la llamó Félix, como si fuera un macho.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "🤦"
+   ],
+   "rotulo": "Olvidada",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En dos mil diecinueve, miles de personas pagaron entre todos una estatua suya en Estrasburgo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "🐈"
+   ],
+   "rotulo": "Su estatua",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "110-el-pavo-que-salvo-el-hijo-de-lincoln",
+ "titulo": "Iban a cocinar su pavo de Navidad… así que el niño fue a ver al presidente 🦃🎩",
+ "descripcion": "En la Casa Blanca de Abraham Lincoln, su hijo Tad se hizo amigo del pavo de la cena. Y consiguió que su padre lo indultara.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "lincoln",
+  "tad lincoln",
+  "pavo",
+  "casa blanca",
+  "indulto"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "PAVO INDULTADO",
+  "emojis": [
+   "🦃",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "La historia la contó el periodista Noah Brooks, amigo de Lincoln, en 1865 (Our Young Folks): un pavo enviado a la Casa Blanca para la cena de Navidad de 1863, Tad lo llamó Jack y su padre le perdonó la vida por escrito. La anécdota de que Tad interrumpió una reunión del gabinete y la del 'no tiene edad para votar' en 1864 vienen de ese mismo relato y no tienen otra fuente independiente: por eso van con 'según' y escena duda. El indulto oficial anual de la Casa Blanca empezó mucho después (formalmente en 1989).",
+ "fuentes": [
+  "Noah Brooks (1865), 'A Boy in the White House', Our Young Folks",
+  "Smithsonian Magazine: 'The History of Pardoning Turkeys Began With Tad Lincoln'",
+  "White House Historical Association: 'Pardoning the Thanksgiving Turkey'"
+ ],
+ "claves": [
+  "pavo",
+  "Lincoln",
+  "Tad",
+  "indulto",
+  "Jack"
+ ],
+ "escenas": [
+  {
+   "texto": "Un niño salvó a un pavo de la cena de Navidad… pidiéndoselo al presidente de Estados Unidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "🎄"
+   ],
+   "rotulo": "¡Salvado!",
+   "fondo": "palacio",
+   "personajes": [
+    "nino",
+    "rey"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos sesenta y tres, en la Casa Blanca de Abraham Lincoln.",
+   "tipo": "fecha",
+   "anio": "1863",
+   "emojis": [
+    "🎩"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Alguien regaló a la familia un pavo vivo para la cena de Navidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "🎁"
+   ],
+   "rotulo": "La cena",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pero Tad, el hijo pequeño del presidente, lo llamó Jack y empezó a pasearlo por los jardines.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "🌳"
+   ],
+   "rotulo": "Jack",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Se hicieron inseparables. Jack seguía al niño a todas partes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "❤️"
+   ],
+   "rotulo": "Amigos",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Un día le dijeron que había llegado la hora de cocinarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "😱"
+   ],
+   "rotulo": "¡No!",
+   "fondo": "palacio",
+   "personajes": [
+    "nino",
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Según el relato de un periodista amigo de Lincoln, Tad entró llorando en plena reunión del gobierno.",
+   "tipo": "duda",
+   "emojis": [
+    "😭",
+    "🏛️"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Lincoln escuchó a su hijo, cogió una tarjeta y escribió un perdón oficial para el pavo.",
+   "tipo": "emoji",
+   "emojis": [
+    "✍️",
+    "📜"
+   ],
+   "rotulo": "Indultado",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Jack se quedó a vivir en la Casa Blanca, como uno más.",
+   "tipo": "sello",
+   "emojis": [
+    "🦃",
+    "🏠"
+   ],
+   "sello": "PERDONADO",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Hoy, cada año, el presidente de Estados Unidos indulta a un pavo delante de las cámaras.",
+   "tipo": "emoji",
+   "emojis": [
+    "📸",
+    "🦃"
+   ],
+   "rotulo": "Tradición",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

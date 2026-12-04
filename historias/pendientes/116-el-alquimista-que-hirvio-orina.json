@@ -1,0 +1,165 @@
+{
+ "id": "116-el-alquimista-que-hirvio-orina",
+ "titulo": "Buscaba oro hirviendo miles de litros de orina… y encontró algo que brillaba 🧪✨",
+ "descripcion": "En 1669 un alquimista de Hamburgo quería fabricar oro con orina. No lo consiguió, pero descubrió un elemento químico que brilla en la oscuridad.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hennig brand",
+  "fósforo",
+  "alquimia",
+  "química",
+  "hamburgo"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "ORO DE ORINA",
+  "emojis": [
+   "🧪",
+   "✨"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1669 el alquimista Hennig Brand, en Hamburgo, buscaba la piedra filosofal y, al dejar pudrir y hervir grandes cantidades de orina, obtuvo fósforo, una sustancia que brillaba en la oscuridad. Es el primer elemento cuyo descubridor se conoce por nombre. La cifra de unos 5.500 litros (1.500 galones) es la que da John Emsley y es aproximada; que la orina viniera de soldados o bebedores de cerveza es un relato que se repite sin fuente sólida, por eso va con 'dicen que' y escena duda.",
+ "fuentes": [
+  "John Emsley (2000), The 13th Element: The Sordid Tale of Murder, Fire, and Phosphorus",
+  "Royal Society of Chemistry: Phosphorus, history",
+  "Encyclopaedia Britannica: Hennig Brand"
+ ],
+ "claves": [
+  "orina",
+  "oro",
+  "fósforo",
+  "brillaba",
+  "Brand"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre hirvió miles de litros de orina para fabricar oro… y descubrió algo que brillaba en la oscuridad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "✨"
+   ],
+   "rotulo": "¿Oro?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Fue en mil seiscientos sesenta y nueve, en Hamburgo. Se llamaba Hennig Brand y era alquimista.",
+   "tipo": "fecha",
+   "anio": "1669",
+   "emojis": [
+    "⚗️"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Los alquimistas soñaban con convertir cosas normales en oro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "💭"
+   ],
+   "rotulo": "El sueño",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Brand pensó: la orina es amarilla como el oro… quizá el oro está dentro.",
+   "tipo": "emoji",
+   "emojis": [
+    "💛",
+    "🤔"
+   ],
+   "rotulo": "Su idea",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Así que reunió orina en enormes cubos. Unos cinco mil quinientos litros.",
+   "tipo": "numero",
+   "valor": "5.500",
+   "unidad": "litros",
+   "emojis": [
+    "🪣"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Dicen que se la conseguían soldados y bebedores de cerveza del barrio.",
+   "tipo": "duda",
+   "emojis": [
+    "🍺",
+    "🪣"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "La dejó pudrirse durante semanas. El olor debía de ser insoportable.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤢",
+    "💨"
+   ],
+   "rotulo": "¡Qué olor!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Luego la hirvió hasta hacer una pasta y la calentó al rojo vivo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "⚗️"
+   ],
+   "rotulo": "Al fuego",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Y del fondo salió una sustancia que brillaba con luz verde en la oscuridad.",
+   "tipo": "emoji",
+   "emojis": [
+    "💚",
+    "✨"
+   ],
+   "rotulo": "¡Brilla!",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "No era oro. Era fósforo, el primer elemento químico con descubridor conocido. Hoy está en cada cerilla.",
+   "tipo": "sello",
+   "emojis": [
+    "🔥",
+    "🧪"
+   ],
+   "sello": "FÓSFORO",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

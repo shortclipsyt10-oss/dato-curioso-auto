@@ -1,0 +1,177 @@
+{
+ "id": "111-smoky-la-perrita-del-cable",
+ "titulo": "Una perrita de 2 kilos hizo en minutos el trabajo de 250 soldados 🐕🔌",
+ "descripcion": "Smoky, una Yorkshire encontrada en la selva, cruzó un tubo de 21 metros bajo una pista de aviones con un cable atado al collar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "smoky",
+  "yorkshire",
+  "perros",
+  "segunda guerra mundial",
+  "bill wynne"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PERRITA HÉROE",
+  "emojis": [
+   "🐕",
+   "🔌"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Smoky, una Yorkshire de unos 1,8 kg, fue encontrada en 1944 en Nueva Guinea y comprada por el cabo William Wynne. En Lingayen (Luzón, Filipinas) arrastró un cable de telégrafo por un tubo de unos 21 metros (70 pies) bajo una pista; así evitó que unos 250 hombres excavaran durante unos tres días expuestos a ataques. Después visitó hospitales y se la considera una de las primeras perras de terapia. Tiene un monumento en Cleveland (2005).",
+ "fuentes": [
+  "William A. Wynne (1996), Yorkie Doodle Dandy",
+  "National Geographic (2014): 'The tiny Yorkie who became a WWII hero'",
+  "National WWII Museum: 'Best Friends Forever'"
+ ],
+ "claves": [
+  "Smoky",
+  "perrita",
+  "cable",
+  "tubo",
+  "soldados"
+ ],
+ "escenas": [
+  {
+   "texto": "Una perrita de menos de dos kilos hizo en minutos el trabajo de doscientos cincuenta soldados.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "💪"
+   ],
+   "rotulo": "¡2 kilos!",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Se llamaba Smoky. En mil novecientos cuarenta y cuatro, un soldado la encontró en un agujero en plena selva.",
+   "tipo": "fecha",
+   "anio": "1944",
+   "emojis": [
+    "🌴"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "El cabo Bill Wynne la compró y la llevaba a todas partes en su mochila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎒",
+    "🐕"
+   ],
+   "rotulo": "Compañeros",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En Filipinas hubo un problema: había que pasar un cable por debajo de una pista de aviones.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🔌"
+   ],
+   "rotulo": "Problema",
+   "fondo": "desierto",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Solo había un tubo estrecho y medio lleno de tierra de veintiún metros.",
+   "tipo": "numero",
+   "valor": "21",
+   "unidad": "metros",
+   "emojis": [
+    "📏"
+   ],
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Si no, doscientos cincuenta hombres tendrían que cavar durante tres días, a la vista del enemigo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛏️",
+    "⚠️"
+   ],
+   "rotulo": "3 días",
+   "fondo": "desierto",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces le ataron el cable al collar. Bill la llamaba desde el otro lado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧶",
+    "📣"
+   ],
+   "rotulo": "¡Ven, Smoky!",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Smoky avanzó a oscuras, parándose y volviendo a avanzar… y salió por el otro extremo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🕳️"
+   ],
+   "rotulo": "¡Lo logró!",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tardó solo unos minutos. Ningún soldado tuvo que ponerse en peligro.",
+   "tipo": "sello",
+   "emojis": [
+    "⏱️",
+    "🐕"
+   ],
+   "sello": "HÉROE",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Después visitó hospitales para animar a los heridos. Fue una de las primeras perras de terapia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏥",
+    "❤️"
+   ],
+   "rotulo": "Terapia",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "112-el-sargento-bill-la-cabra-soldado",
+ "titulo": "Una cabra se coló en el ejército… y volvió de la guerra con tres medallas 🐐🎖️",
+ "descripcion": "Bill era la cabra de un pueblo de Canadá. Unos soldados se la llevaron a la Primera Guerra Mundial y acabó siendo sargento.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sargento bill",
+  "cabra",
+  "canadá",
+  "primera guerra mundial",
+  "broadview"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "CABRA SARGENTO",
+  "emojis": [
+   "🐐",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Bill, una cabra de Broadview (Saskatchewan), fue adoptada como mascota por soldados del 5.º Batallón canadiense en 1914, viajó escondida a Inglaterra y luego a Francia, tuvo rango honorífico de sargento y recibió las medallas 1914 Star, British War Medal y Victory Medal. Volvió a Broadview y hoy está disecada en el museo del pueblo. Que se comiera documentos del batallón y que salvara a tres soldados empujándolos a una trinchera antes de una explosión son relatos de la época difíciles de comprobar: van con 'dicen que' y escena duda.",
+ "fuentes": [
+  "Veterans Affairs Canada: 'Tales of Animals in War – Sergeant Bill'",
+  "CBC News (2017): 'Sergeant Bill, the goat who went to war'",
+  "Broadview Museum, Saskatchewan"
+ ],
+ "claves": [
+  "Bill",
+  "cabra",
+  "sargento",
+  "medallas",
+  "soldados"
+ ],
+ "escenas": [
+  {
+   "texto": "Una cabra se fue a la guerra… y volvió con tres medallas y el rango de sargento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🎖️"
+   ],
+   "rotulo": "¡Sargento!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos catorce, en Broadview, un pueblo pequeño de Canadá.",
+   "tipo": "fecha",
+   "anio": "1914",
+   "emojis": [
+    "🚂"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un tren lleno de soldados paró en la estación, y una niña les dejó llevarse a su cabra, Bill, como mascota.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🚂"
+   ],
+   "rotulo": "Bill",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Estaba prohibido llevar animales, así que la escondieron en una caja para cruzar el océano.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "🚢"
+   ],
+   "rotulo": "Polizón",
+   "fondo": "mar",
+   "personajes": [
+    "soldado",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Llegó hasta las trincheras de Francia con su batallón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🪖"
+   ],
+   "rotulo": "Francia",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Dicen que una vez la arrestaron… por comerse los papeles del batallón.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "😋"
+   ],
+   "rotulo": "¡Arrestada!",
+   "fondo": "campo",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y según contaban los soldados, empujó a tres compañeros a una trinchera justo antes de que estallara un proyectil.",
+   "tipo": "duda",
+   "emojis": [
+    "💥",
+    "🐐"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Sobrevivió a heridas y a años de batallas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩹",
+    "🐐"
+   ],
+   "rotulo": "Resistió",
+   "fondo": "campo",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Al terminar la guerra recibió tres medallas, como cualquier soldado.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "medallas",
+   "emojis": [
+    "🎖️"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Volvió a Broadview, y hoy se le puede ver en el museo del pueblo.",
+   "tipo": "sello",
+   "emojis": [
+    "🏛️",
+    "🐐"
+   ],
+   "sello": "HÉROE",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

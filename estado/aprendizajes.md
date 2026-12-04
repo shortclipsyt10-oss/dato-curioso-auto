@@ -1,43 +1,37 @@
-# Aprendizajes (actualizado 2026-12-03)
+# Aprendizajes (actualizado 2026-12-04)
 
 ## Datos disponibles
-- Medición del 03/12 11:57 UTC. 22 videos subidos; 19 con más de 24 h. 035 Epidemia de risa (18 h) se mira con cautela; 036 Oso de Lord Byron (15 h, 0 visitas) todavía no cuenta.
+- Medición del 04/12 10:34 UTC. 22 videos subidos; 20 con más de 24 h. 036 Oso de Lord Byron (17 h) se mira con cautela; 037 Phineas Gage (14 h, 0 visitas) todavía no cuenta (retraso de distribución habitual).
 
-## Ranking (más de 24 h)
+## Ranking (más de 24 h, por visitas/hora)
 | Video | Horas | Visitas | /h | Likes % |
 |---|---|---|---|---|
-| 034 Gran hedor de Londres | 42 | 1.130 | 27 | **3,9** |
-| 033 Lluvia de carne | 66 | 1.031 | 16 | 1,1 |
-| 030 Mike, pollo sin cabeza | 138 | 1.316 | 10 | **0,7** |
-| 031 Jack, babuino | 114 | 1.052 | 9 | 1,4 |
-| 032 Aeropuerto, 18 años | 90 | 759 | 8 | 2,4 |
-| 005 Pulpo 3 corazones | 184 | 1.428 | 8 | 3,0 |
-| 028 Torre Eiffel… dos veces | 166 | 1.217 | 7 | 2,3 |
-| 015 Ketchup | 172 | 1.252 | 7 | **0,8** |
-| 004 Baile 1518 | 187 | 1.340 | 7 | 2,7 |
-| 002 Wojtek | 205 | 1.407 | 7 | 3,6 |
-| 003 Napoleón… conejos | 190 | 1.219 | 6 | **4,7** |
-| 026 Isla de los faisanes | 169 | 1.049 | 6 | 3,2 |
-| 029 Maratón | 163 | 1.008 | 6 | 2,6 |
-| 012 Pasteles | 196 | 950 | 5 | 2,8 |
-| 013 Yamaguchi | 193 | 651 | 3 | 3,1 |
-| 008 Cleopatra | 214 | 377 | 2 | 1,9 |
-| 006 Miel | 181 | **0** | 0 | — |
+| 035 Epidemia de risa | 41 | 1.006 | 25 | **0,8** |
+| 034 Gran hedor de Londres | 65 | 1.135 | 18 | **3,8** |
+| 033 Lluvia de carne | 89 | 1.034 | 12 | 1,1 |
+| 030 Mike, pollo sin cabeza | 161 | 1.316 | 8 | 0,7 |
+| 031 Jack, babuino | 137 | 1.052 | 8 | 1,4 |
+| 005 Pulpo 3 corazones | 207 | 1.428 | 7 | 3,0 |
+| 002 Wojtek | 228 | 1.407 | 6 | 3,6 |
+| 003 Napoleón… conejos | 213 | 1.219 | 6 | **4,6** |
+| 026 Isla de los faisanes | 192 | 1.049 | 6 | 3,2 |
+| 013 Yamaguchi | 216 | 651 | 3 | 3,1 |
+| 008 Cleopatra | 237 | 377 | 2 | 1,9 |
+| 006 Miel | 204 | **0** | 0 | — |
 
-Fuera de concurso: 035 "La epidemia de risa que cerró colegios": 1.000 visitas en 18 h (56/h) pero solo 0,8 % de likes.
+Fuera de concurso: **036 "Le prohibieron tener perro… así que se llevó un oso a la universidad"**: 1.123 visitas en 17 h (**68/h, el mejor arranque de la historia del canal**) y 2,3 % de likes.
 
 ## Qué funciona
-- **Arranque rápido = rareza absurda con institución o cifra** ("paró el Parlamento", "cerró colegios", "18 meses", "El día que…"). El día 1 sigue decidiendo casi todo.
-- **Likes altos = historia con institución/ejército o animal con papel humano** (Napoleón 4,7 %, Gran hedor 3,9 %, Wojtek 3,6 %, Faisanes 3,2 %).
-- El Gran hedor confirma el techo: pasó de 1.102 (18 h) a 1.130 (42 h). Ningún video ha superado 1.430. El tema decide la velocidad del primer día, no el techo.
+- **Persona famosa + animal + norma esquivada** ("le prohibieron… así que…"): Lord Byron bate el récord de arranque. Es la misma familia que Napoleón/conejos (mejor ratio de likes).
+- **Institución que reacciona a algo absurdo** (Gran hedor 3,8 %, Faisanes 3,2 %) y **animal con papel humano** (Wojtek 3,6 %): clics y likes a la vez.
+- El techo se mantiene: la epidemia de risa se paró en 1.006 y el Gran hedor en 1.135. Ningún video pasa de 1.430; el tema decide la velocidad del día 1, no el techo.
 
 ## Qué no
-- Rareza de shock sin protagonista con el que empatizar: Mike 0,7 %, ketchup 0,8 %, epidemia de risa 0,8 %, lluvia de carne 1,1 %. Muchos clics, pocos likes.
+- Shock sin protagonista con el que empatizar: epidemia de risa, Mike, ketchup, lluvia de carne (0,7-1,1 % de likes).
 - Comparación sin historia (Cleopatra) y supervivencia trágica (Yamaguchi): lo peor.
-- 006 Miel: 181 h con 0 visitas. Sigue sin distribuirse; habría que resubirlo.
-- Títulos en pregunta: aún sin publicar, sin datos. No añado más.
+- 006 Miel: 204 h y 0 visitas. No se ha distribuido; habría que resubirlo.
 
-## Qué hago distinto hoy (102-109)
-- 5 en la línea ganadora (institución que reacciona + cifra, o animal con papel humano, buscando clic Y likes): **Skylab y la multa de 400 dólares a la NASA**, **la guerra Ohio-Michigan por Toledo** (ganó el que perdió), **la ley de la margarina rosa** (comida + Tribunal Supremo, prueba si la institución rescata los likes de la paleta comida), **Bamse, el perro de la Marina que cogía el autobús** y **Judy, la perra prisionera de guerra 81A**.
-- 3 pruebas: **médico que se mete un tubo en el corazón y gana el Nobel** (cuerpo con final de redención), **la guerra de 335 años** (cifra enorme + escena duda, para ver si la honestidad de "leyenda" frena), y **el forajido que pasó 60 años como muñeco de feria** (rareza con protagonista y giro final).
-- Próxima vez: ver si la epidemia de risa mantiene ritmo tras 24 h y si los likes del Oso de Lord Byron (animal + persona famosa) siguen el patrón Napoleón.
+## Qué hago distinto hoy (110-117)
+- 5 en la línea ganadora, con títulos tipo "…así que…": **el pavo que salvó el hijo de Lincoln** (famoso + animal + norma esquivada, copia directa del patrón Byron), **Calígula y su caballo cónsul** (famoso + animal), **Smoky, la perrita de 2 kilos que hizo el trabajo de 250 soldados** y **el sargento Bill, la cabra con tres medallas** (animal con papel humano + cifra), y **la guerra del whisky por la isla Hans** (instituciones + absurdo + 49 años).
+- 3 pruebas en paletas flojas pero con protagonista empático: **Félicette, la gata que fue al espacio** (espacio + animal), **el alquimista que hirvió orina y descubrió el fósforo** (ciencia + asco, ¿da likes si hay protagonista?) y **Ruth Wakefield y la galleta pagada en chocolate** (comida con persona, para ver si salva los likes de la paleta comida).
+- Próxima vez: confirmar si Lord Byron mantiene los likes tras 24 h y cómo arranca Phineas Gage (cuerpo + supervivencia).

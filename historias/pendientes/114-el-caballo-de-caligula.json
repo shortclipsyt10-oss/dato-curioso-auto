@@ -1,0 +1,170 @@
+{
+ "id": "114-el-caballo-de-caligula",
+ "titulo": "Un emperador le dio a su caballo una casa de mármol… y dicen que quiso hacerlo cónsul 🐎👑",
+ "descripcion": "Calígula mimaba a Incitato, su caballo de carreras, como a un noble de Roma. Lo que quería hacer con él escandalizó al Senado.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#roma",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "calígula",
+  "incitato",
+  "roma",
+  "caballo",
+  "senado"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿CABALLO CÓNSUL?",
+  "emojis": [
+   "🐎",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Suetonio (Vida de Calígula, 55) cuenta que Incitato tenía establo de mármol, pesebre de marfil, mantas púrpura, collar de piedras preciosas, casa y sirvientes, que Calígula ordenaba silencio en el barrio la víspera de las carreras y que 'se dice' que pensaba nombrarlo cónsul. Dion Casio dice que lo invitaba a cenar y prometió hacerlo cónsul. Nunca llegó a serlo. Muchos historiadores creen que era una burla al Senado o una exageración de autores hostiles: por eso la narración dice 'dicen' y lleva escena duda.",
+ "fuentes": [
+  "Suetonio, Vida de los doce césares: Calígula, 55",
+  "Dion Casio, Historia romana, LIX.14",
+  "Mary Beard (2015), SPQR"
+ ],
+ "claves": [
+  "Calígula",
+  "caballo",
+  "Incitato",
+  "cónsul",
+  "Senado"
+ ],
+ "escenas": [
+  {
+   "texto": "Un emperador romano trataba a su caballo mejor que a sus senadores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "👑"
+   ],
+   "rotulo": "Mimado",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Era Calígula, emperador de Roma hace casi dos mil años. Su caballo se llamaba Incitato.",
+   "tipo": "fecha",
+   "anio": "39",
+   "emojis": [
+    "🏛️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Según el historiador Suetonio, tenía un establo de mármol y comía en un pesebre de marfil.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🏛️"
+   ],
+   "rotulo": "Mármol",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Llevaba mantas de color púrpura, el color de los emperadores, y un collar de piedras preciosas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💎",
+    "🟣"
+   ],
+   "rotulo": "Joyas",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Tenía casa propia, muebles y sirvientes solo para él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🧹"
+   ],
+   "rotulo": "Su casa",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "La noche antes de cada carrera, los soldados obligaban a todo el barrio a guardar silencio para que durmiera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤫",
+    "🌙"
+   ],
+   "rotulo": "¡Silencio!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "soldado",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Dicen que incluso lo invitaba a cenar y le servía cebada dorada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "✨"
+   ],
+   "rotulo": "Invitado",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "noble"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y lo más sonado: cuentan que pensaba nombrarlo cónsul, uno de los cargos más importantes de Roma.",
+   "tipo": "duda",
+   "emojis": [
+    "🐎",
+    "📜"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Nunca llegó a pasar. Muchos historiadores creen que era una burla para humillar al Senado.",
+   "tipo": "emoji",
+   "emojis": [
+    "😏",
+    "🏛️"
+   ],
+   "rotulo": "¿Broma?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero dos mil años después, el caballo de Calígula sigue siendo famoso.",
+   "tipo": "sello",
+   "emojis": [
+    "🐎",
+    "⭐"
+   ],
+   "sello": "FAMOSO",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "113-la-guerra-del-whisky",
+ "titulo": "Dos países pelearon 49 años por una isla… dejándose botellas de alcohol 🥃🏝️",
+ "descripcion": "Canadá y Dinamarca se disputaron una roca helada del Ártico cambiando banderas y regalándose botellas. Hasta que en 2022 la partieron por la mitad.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#geografia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "isla hans",
+  "guerra del whisky",
+  "canadá",
+  "dinamarca",
+  "groenlandia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "GUERRA DEL WHISKY",
+  "emojis": [
+   "🥃",
+   "🏝️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la isla Hans (1,3 km², deshabitada) quedó fuera del tratado de fronteras de 1973. En 1984 militares canadienses plantaron su bandera y dejaron una botella de whisky canadiense; poco después el ministro danés para Groenlandia Tom Høyem puso la bandera danesa y una botella de licor con una nota de bienvenida. El intercambio se repitió durante años. El 14 de junio de 2022 ambos países firmaron un acuerdo que divide la isla y crea una frontera terrestre entre Canadá y el Reino de Dinamarca. Se intercambiaron botellas en la firma.",
+ "fuentes": [
+  "Library of Congress, Law Library (2022): 'The Hans Island Peace Agreement'",
+  "CBC News (2022): 'Canada, Denmark reach Hans Island deal after 50-year dispute'",
+  "National Geographic: 'How Hans Island sparked a whisky war'"
+ ],
+ "claves": [
+  "isla",
+  "whisky",
+  "botella",
+  "bandera",
+  "Dinamarca"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos países se pelearon durante cuarenta y nueve años por una isla… regalándose botellas de alcohol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥃",
+    "🏝️"
+   ],
+   "rotulo": "¿Guerra?",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "La isla Hans es una roca helada del Ártico, sin árboles y sin nadie viviendo en ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🪨"
+   ],
+   "rotulo": "Isla Hans",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Está justo entre Canadá y Groenlandia, que pertenece a Dinamarca. Y los dos la querían.",
+   "tipo": "versus",
+   "emojis": [
+    "🇨🇦",
+    "🇩🇰"
+   ],
+   "rotulos": [
+    "Canadá",
+    "Dinamarca"
+   ],
+   "rotulo": "¿De quién es?"
+  },
+  {
+   "texto": "En mil novecientos ochenta y cuatro, soldados canadienses plantaron su bandera… y dejaron una botella de whisky.",
+   "tipo": "fecha",
+   "anio": "1984",
+   "emojis": [
+    "🥃"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Semanas después llegó un ministro danés, cambió la bandera y dejó una botella de licor danés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍾",
+    "🚩"
+   ],
+   "rotulo": "¡Cambio!",
+   "fondo": "nieve",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con una nota: bienvenidos a la isla danesa.",
+   "tipo": "emoji",
+   "emojis": [
+    "📝",
+    "😏"
+   ],
+   "rotulo": "Bienvenidos",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Y así siguieron durante décadas: bandera fuera, bandera dentro, y otra botella de regalo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔄",
+    "🥃"
+   ],
+   "rotulo": "Décadas",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Lo llamaron la guerra del whisky. Nunca hubo un solo disparo.",
+   "tipo": "sello",
+   "emojis": [
+    "🥃",
+    "🕊️"
+   ],
+   "sello": "0 DISPAROS",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "En dos mil veintidós llegó el final: partieron la isla por la mitad.",
+   "tipo": "fecha",
+   "anio": "2022",
+   "emojis": [
+    "✂️"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "noble",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y para celebrarlo… se intercambiaron otra botella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍾",
+    "🤝"
+   ],
+   "rotulo": "¡Salud!",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
