@@ -1,0 +1,184 @@
+{
+ "id": "122-old-abe-el-aguila-de-guerra",
+ "titulo": "Un águila fue a la guerra con un regimiento… y acabó viviendo en el Capitolio 🦅🎖️",
+ "descripcion": "Old Abe, un águila calva, acompañó a un regimiento de Wisconsin en decenas de combates de la Guerra Civil. Al volver le dieron su propio cuarto en el Capitolio.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "old abe",
+  "águila",
+  "guerra civil",
+  "wisconsin",
+  "mascota militar"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "ÁGUILA SOLDADO",
+  "emojis": [
+   "🦅",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Old Abe era un águila calva capturada de pequeña en 1861 por Ahgamahwegezhig (Chief Sky), de la nación ojibwa, que la cambió por maíz. Acabó en manos de la compañía C del 8.º Regimiento de Voluntarios de Wisconsin, que la llevó en una percha junto a la bandera durante la Guerra Civil (en torno a 37 batallas y escaramuzas según la Wisconsin Historical Society). En 1864 fue entregada al estado y vivió en el Capitolio de Madison, con cuarto y cuidador. Murió en 1881 tras inhalar humo de un incendio en el edificio. Que los confederados la llamaran 'el buitre yanqui' es anécdota citada en relatos de la época; se cuenta con 'dicen que'.",
+ "fuentes": [
+  "Wisconsin Historical Society: 'Old Abe, the War Eagle'",
+  "Wisconsin Veterans Museum: 'Old Abe'",
+  "Zeitlin, R. H. (1986), 'Old Abe the War Eagle: A True Story of the Civil War and Reconstruction'"
+ ],
+ "claves": [
+  "águila",
+  "regimiento",
+  "batallas",
+  "Capitolio",
+  "Old Abe"
+ ],
+ "escenas": [
+  {
+   "texto": "Un águila fue a la guerra con un regimiento… y acabó viviendo en un capitolio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦅",
+    "🏛️"
+   ],
+   "rotulo": "Águila soldado",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos sesenta y uno, al empezar la Guerra Civil de Estados Unidos.",
+   "tipo": "fecha",
+   "anio": "1861",
+   "emojis": [
+    "🦅"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Un cazador ojibwa encontró un aguilucho en un nido y lo cambió por un saco de maíz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦅",
+    "🌽"
+   ],
+   "rotulo": "Un saco de maíz",
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Al final, el ave acabó con unos voluntarios de Wisconsin, que la llamaron Old Abe, por Abraham Lincoln.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦅",
+    "🎩"
+   ],
+   "rotulo": "Old Abe",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado",
+    "soldado",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La llevaban a las batallas sobre una percha, junto a la bandera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦅",
+    "🚩"
+   ],
+   "rotulo": "En primera línea",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Estuvo en decenas de combates, chillando y abriendo las alas en medio del humo.",
+   "tipo": "numero",
+   "valor": "37",
+   "unidad": "combates",
+   "emojis": [
+    "⚔️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Dicen que los enemigos la llamaban el buitre yanqui y querían capturarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦅",
+    "🎯"
+   ],
+   "rotulo": "Buitre yanqui",
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sobrevivió a toda la guerra. En mil ochocientos sesenta y cuatro, el estado la recibió como a una heroína.",
+   "tipo": "sello",
+   "emojis": [
+    "🦅"
+   ],
+   "sello": "HEROÍNA",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Le dieron su propio cuarto en el Capitolio de Wisconsin, con un cuidador solo para ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🛏️"
+   ],
+   "rotulo": "Su propio cuarto",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Allí recibía visitas de miles de personas, hasta su muerte en mil ochocientos ochenta y uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "👥",
+    "🦅"
+   ],
+   "rotulo": "Celebridad",
+   "fondo": "palacio",
+   "personajes": [
+    "gente",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "123-fleming-y-la-placa-sucia",
+ "titulo": "Se fue de vacaciones sin limpiar el laboratorio… y descubrió la penicilina 🧫🍄",
+ "descripcion": "En 1928 Alexander Fleming volvió de vacaciones y encontró moho en una placa olvidada. Ese descuido acabó salvando millones de vidas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "fleming",
+  "penicilina",
+  "moho",
+  "antibióticos",
+  "1928"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "EL MOHO QUE SALVA",
+  "emojis": [
+   "🧫",
+   "🍄"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en septiembre de 1928, al volver de vacaciones de agosto, Alexander Fleming observó en el St Mary's Hospital de Londres que una placa con bacterias Staphylococcus se había contaminado con un moho (Penicillium) y que alrededor del moho no crecían las bacterias. Publicó el hallazgo en 1929, pero no logró producir el fármaco en cantidad. Howard Florey y Ernst Chain, en Oxford, lo convirtieron en medicamento a partir de 1940. Los tres compartieron el Nobel de Medicina de 1945. La frase 'qué curioso' (that's funny) se le atribuye, pero no está documentada en el momento; por eso no se cita.",
+ "fuentes": [
+  "Fleming, A. (1929), British Journal of Experimental Pathology 10: 226-236",
+  "American Chemical Society: 'Discovery and Development of Penicillin' (National Historic Chemical Landmark)",
+  "NobelPrize.org: 'The Nobel Prize in Physiology or Medicine 1945'"
+ ],
+ "claves": [
+  "vacaciones",
+  "moho",
+  "penicilina",
+  "bacterias",
+  "Nobel"
+ ],
+ "escenas": [
+  {
+   "texto": "Un científico se fue de vacaciones sin limpiar su laboratorio… y al volver descubrió la penicilina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧫",
+    "🏖️"
+   ],
+   "rotulo": "¡Qué desorden!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos veintiocho, en un hospital de Londres.",
+   "tipo": "fecha",
+   "anio": "1928",
+   "emojis": [
+    "🏥"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Alexander Fleming estudiaba bacterias, y era famoso por tener la mesa hecha un desastre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "🗑️"
+   ],
+   "rotulo": "Alexander Fleming",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En agosto se marchó de vacaciones y dejó varias placas con bacterias sobre la mesa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧳",
+    "🧫"
+   ],
+   "rotulo": "Olvidadas",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Al volver, una estaba estropeada: le había crecido un moho verdoso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "🧫"
+   ],
+   "rotulo": "Moho",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero se fijó en algo raro: alrededor del moho, las bacterias habían muerto.",
+   "tipo": "sello",
+   "emojis": [
+    "🦠"
+   ],
+   "sello": "ELIMINADAS",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Ese moho fabricaba una sustancia que mataba bacterias. La llamó penicilina.",
+   "tipo": "emoji",
+   "emojis": [
+    "💊",
+    "✨"
+   ],
+   "rotulo": "Penicilina",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El problema: no sabía cómo producirla en cantidad, y casi nadie le hizo caso durante años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤷",
+    "📄"
+   ],
+   "rotulo": "Ignorado",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Doce años después, dos científicos de Oxford lograron convertirla en medicina.",
+   "tipo": "numero",
+   "valor": "12",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y cinco, los tres ganaron el Nobel. Y los antibióticos han salvado millones de vidas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "❤️"
+   ],
+   "rotulo": "Premio Nobel",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico",
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

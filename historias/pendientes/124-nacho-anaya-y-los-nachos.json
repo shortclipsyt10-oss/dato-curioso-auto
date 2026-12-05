@@ -1,0 +1,185 @@
+{
+ "id": "124-nacho-anaya-y-los-nachos",
+ "titulo": "Llegaron con la cocina cerrada… y un camarero llamado Nacho inventó los nachos 🧀🌶️",
+ "descripcion": "En 1943, en Piedras Negras (México), Ignacio Anaya improvisó un plato con lo que quedaba en la cocina. Hoy lleva su nombre en todo el mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "nachos",
+  "ignacio anaya",
+  "piedras negras",
+  "méxico",
+  "comida"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "SE LLAMABA NACHO",
+  "emojis": [
+   "🧀",
+   "🌶️"
+  ]
+ },
+ "nota_veracidad": "Bastante aceptado: Ignacio 'Nacho' Anaya, maître del restaurante Victory Club de Piedras Negras (Coahuila), improvisó hacia 1943 unos totopos con queso fundido y jalapeños para un grupo de esposas de militares estadounidenses de Fort Duncan (Eagle Pass, Texas) cuando la cocina estaba cerrada; los llamó 'Nacho's especiales'. La historia procede del testimonio del propio Anaya y de su familia, recogido por la prensa (San Antonio Express, Smithsonian); el año exacto varía entre 1940 y 1943. Piedras Negras celebra un festival del nacho y el 21 de octubre se considera el Día Internacional del Nacho. Se cuenta con 'según contó él mismo'.",
+ "fuentes": [
+  "Smithsonian Magazine (2015): 'The Man Who Invented Nachos'",
+  "Texas State Historical Association, Handbook of Texas: 'Nachos'",
+  "Eagle Pass News-Guide: entrevistas a la familia Anaya"
+ ],
+ "claves": [
+  "cocina",
+  "Nacho",
+  "queso",
+  "jalapeños",
+  "nachos"
+ ],
+ "escenas": [
+  {
+   "texto": "Unos clientes llegaron con la cocina cerrada… y un camarero llamado Nacho inventó un plato mundial.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧀",
+    "🌶️"
+   ],
+   "rotulo": "¿Qué hay de cenar?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Fue hacia mil novecientos cuarenta y tres, en Piedras Negras, un pueblo de México pegado a Texas.",
+   "tipo": "fecha",
+   "anio": "1943",
+   "emojis": [
+    "🇲🇽"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Al otro lado del río había una base militar estadounidense.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪖",
+    "🌉"
+   ],
+   "rotulo": "La frontera",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Una tarde, un grupo de esposas de militares cruzó a cenar a un restaurante. Pero el cocinero ya se había ido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "🚪"
+   ],
+   "rotulo": "Cocina cerrada",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "mujer",
+    "mujer",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El encargado, Ignacio Anaya, al que todos llamaban Nacho, no quiso dejarlas sin comer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤵",
+    "👨‍🍳"
+   ],
+   "rotulo": "Ignacio, Nacho",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Entró en la cocina y usó lo que quedaba: tortillas fritas en triángulos, queso y unos jalapeños.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌮",
+     "Tortillas fritas"
+    ],
+    [
+     "🧀",
+     "Queso"
+    ],
+    [
+     "🌶️",
+     "Jalapeños"
+    ]
+   ],
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Lo metió al horno unos minutos y lo sacó a la mesa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "⏲️"
+   ],
+   "rotulo": "Al horno",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Les encantó. Preguntaron cómo se llamaba aquello, y él improvisó: los especiales de Nacho.",
+   "tipo": "sello",
+   "emojis": [
+    "😋"
+   ],
+   "sello": "ÉXITO",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "mujer",
+    "mujer",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Según contó él mismo, el plato cruzó la frontera, triunfó en Texas y luego en todo el planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌎",
+    "🧀"
+   ],
+   "rotulo": "Viral",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Hoy su pueblo tiene una placa y un festival del nacho en su honor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎉",
+    "🏅"
+   ],
+   "rotulo": "Homenaje",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente",
+    "musico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

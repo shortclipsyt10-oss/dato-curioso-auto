@@ -1,0 +1,177 @@
+{
+ "id": "121-hugh-glass-y-el-oso",
+ "titulo": "Lo atacó un oso y lo dieron por muerto… y se arrastró 300 kilómetros 🐻🏞️",
+ "descripcion": "En 1823 el trampero Hugh Glass sobrevivió al ataque de un oso pardo. Sus compañeros lo abandonaron, y aun así volvió solo a la civilización.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#supervivencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hugh glass",
+  "oso",
+  "supervivencia",
+  "1823",
+  "tramperos"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "LO DIERON POR MUERTO",
+  "emojis": [
+   "🐻",
+   "🏞️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en agosto de 1823 el trampero Hugh Glass, de la expedición de Andrew Henry, fue atacado por una osa grizzly cerca del río Grand (actual Dakota del Sur). Dos hombres (John Fitzgerald y el joven Jim Bridger) se quedaron a cuidarlo, lo abandonaron creyéndolo moribundo y se llevaron su rifle. Glass sobrevivió y llegó a Fort Kiowa, a unos 320 km. Muchos detalles (que se dejó comer la carne podrida por gusanos, cómo se curó, cuánto tramo se arrastró) vienen de relatos del siglo XIX adornados, por eso se cuentan con 'dicen que' y una escena 'duda'. Perdonó a Bridger por su juventud.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Hugh Glass'",
+  "South Dakota State Historical Society: 'Hugh Glass'",
+  "Hall, J. (1825), 'The Missouri Trapper', Port Folio"
+ ],
+ "claves": [
+  "oso",
+  "muerto",
+  "abandonaron",
+  "kilómetros",
+  "sobrevivió"
+ ],
+ "escenas": [
+  {
+   "texto": "Lo atacó un oso, sus compañeros lo dieron por muerto… y él se arrastró cientos de kilómetros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🏞️"
+   ],
+   "rotulo": "¿Muerto?",
+   "fondo": "campo",
+   "personajes": [
+    "oso",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos veintitrés, en las praderas salvajes del norte de Estados Unidos.",
+   "tipo": "fecha",
+   "anio": "1823",
+   "emojis": [
+    "🏕️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Hugh Glass cazaba pieles con un grupo de tramperos cuando se topó con una osa con sus crías.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🐾"
+   ],
+   "rotulo": "Encuentro",
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "oso"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La osa lo destrozó. Cuando llegaron sus compañeros, apenas respiraba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🩸"
+   ],
+   "rotulo": "Malherido",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Dos hombres se quedaron a cuidarlo. Pero lo abandonaron y se llevaron su rifle.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔫",
+    "🚶"
+   ],
+   "rotulo": "Abandonado",
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Glass despertó solo, con una pierna rota y sin armas.",
+   "tipo": "sello",
+   "emojis": [
+    "🦴"
+   ],
+   "sello": "SOLO",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Dicen que se arrastró durante días y comió lo que encontraba por el camino.",
+   "tipo": "duda",
+   "emojis": [
+    "🫐",
+    "🐛"
+   ],
+   "sello": "¿EXAGERADO?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Lo seguro es que llegó a un fuerte que estaba a unos trescientos kilómetros.",
+   "tipo": "numero",
+   "valor": "300",
+   "unidad": "km",
+   "emojis": [
+    "🏞️"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Después fue a buscar a los que lo dejaron tirado. Al más joven, lo perdonó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "Perdón",
+   "fondo": "pueblo",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Casi doscientos años después, su historia se convirtió en una película que ganó tres Óscar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "🏆"
+   ],
+   "rotulo": "De leyenda a cine",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

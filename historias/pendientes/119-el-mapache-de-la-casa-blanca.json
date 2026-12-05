@@ -1,0 +1,171 @@
+{
+ "id": "119-el-mapache-de-la-casa-blanca",
+ "titulo": "Le enviaron un mapache para la cena… y el presidente lo adoptó 🦝🏛️",
+ "descripcion": "En 1926 alguien mandó a la Casa Blanca un mapache vivo para que se lo comieran en Acción de Gracias. Calvin Coolidge decidió quedárselo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "coolidge",
+  "mapache",
+  "rebecca",
+  "casa blanca",
+  "acción de gracias"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "MAPACHE PRESIDENCIAL",
+  "emojis": [
+   "🦝",
+   "🏛️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en noviembre de 1926 una ciudadana de Misisipi envió un mapache vivo a la Casa Blanca para la cena de Acción de Gracias. Los Coolidge no se lo comieron: la llamaron Rebecca, le pusieron un collar con la inscripción 'White House Raccoon', le construyeron una caseta y Grace Coolidge la paseaba con correa. Participó en la búsqueda de huevos de Pascua de 1927. Más tarde, tras varias fugas, fue llevada al zoo de Rock Creek (Washington). Comer mapache no era raro en el sur rural de la época.",
+ "fuentes": [
+  "Calvin Coolidge Presidential Foundation: 'Rebecca the Raccoon'",
+  "White House Historical Association: 'Presidential Pets'",
+  "Smithsonian Magazine (2019): 'The raccoon who lived at the White House'"
+ ],
+ "claves": [
+  "mapache",
+  "Coolidge",
+  "cena",
+  "Rebecca",
+  "Casa Blanca"
+ ],
+ "escenas": [
+  {
+   "texto": "Le enviaron un mapache vivo para que se lo comiera… y el presidente lo adoptó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "🍽️"
+   ],
+   "rotulo": "¿La cena?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Fue en mil novecientos veintiséis, en la Casa Blanca, unos días antes de Acción de Gracias.",
+   "tipo": "fecha",
+   "anio": "1926",
+   "emojis": [
+    "🦃"
+   ],
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Una señora de Misisipi mandó un regalo al presidente Calvin Coolidge: un mapache, para la cena.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "🦝"
+   ],
+   "rotulo": "Regalo de cena",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "En aquella época, comer mapache no era tan raro en algunas zonas del sur.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍲",
+    "🤔"
+   ],
+   "rotulo": "Plato típico",
+   "fondo": "pueblo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Pero cuando los Coolidge lo vieron, nadie quiso cocinarlo.",
+   "tipo": "sello",
+   "emojis": [
+    "🦝",
+    "🔪"
+   ],
+   "sello": "INDULTADO",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Le pusieron un nombre, Rebecca, y un collar que decía: mapache de la Casa Blanca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "🏷️"
+   ],
+   "rotulo": "Rebecca",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La primera dama la paseaba con correa, y Rebecca hasta participó en la fiesta de los huevos de Pascua.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "🥚"
+   ],
+   "rotulo": "Mascota oficial",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Eso sí, era una fugitiva: se escapó varias veces y tuvieron que buscarla por la ciudad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "🏃"
+   ],
+   "rotulo": "¡Se escapa!",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Al final la llevaron al zoológico de Washington, donde pasó el resto de su vida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "🌳"
+   ],
+   "rotulo": "Al zoo",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Iba a ser la cena del presidente… y terminó siendo la mascota más famosa del país.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦝",
+    "⭐"
+   ],
+   "rotulo": "De cena a estrella",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

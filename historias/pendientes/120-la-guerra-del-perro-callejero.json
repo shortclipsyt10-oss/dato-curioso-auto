@@ -1,0 +1,180 @@
+{
+ "id": "120-la-guerra-del-perro-callejero",
+ "titulo": "Un soldado corrió tras su perro… y casi empieza una guerra entre dos países 🐕⚔️",
+ "descripcion": "En 1925, en la frontera entre Grecia y Bulgaria, un incidente con un perro escapado acabó en una invasión. La Sociedad de Naciones tuvo que pararla.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "guerra del perro callejero",
+  "grecia",
+  "bulgaria",
+  "petrich",
+  "sociedad de naciones"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "GUERRA POR UN PERRO",
+  "emojis": [
+   "🐕",
+   "⚔️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en octubre de 1925 un incidente fronterizo en el puesto de Demir Kapia, cerca de Petrich, en el que murió un soldado griego, llevó al gobierno de Pangalos a invadir Bulgaria. La Sociedad de Naciones exigió el alto el fuego, Grecia se retiró y fue condenada a pagar una indemnización (unas 45.000 libras). El episodio se conoce como 'la guerra del perro callejero'. Que todo empezara porque el soldado cruzó la frontera persiguiendo a su perro es la versión popular, pero no está confirmado: por eso se cuenta con 'según la versión más famosa' y una escena 'duda'. Hubo víctimas, así que se cuenta con tono sobrio.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Greco-Bulgarian incident (1925)'",
+  "League of Nations, Official Journal (1925-1926): informe de la comisión Rumbold",
+  "Barros, J. (1970), 'The League of Nations and the Great Powers: The Greek-Bulgarian Incident, 1925'"
+ ],
+ "claves": [
+  "perro",
+  "frontera",
+  "guerra",
+  "Sociedad de Naciones",
+  "multa"
+ ],
+ "escenas": [
+  {
+   "texto": "Según la versión más famosa, un soldado corrió detrás de su perro… y casi provoca una guerra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏃"
+   ],
+   "rotulo": "¡Vuelve!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Fue en mil novecientos veinticinco, en la frontera entre Grecia y Bulgaria.",
+   "tipo": "fecha",
+   "anio": "1925",
+   "emojis": [
+    "🗺️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Cuentan que a un soldado griego se le escapó el perro y cruzó la frontera para traerlo de vuelta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚧"
+   ],
+   "rotulo": "Al otro lado",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Si de verdad fue por el perro, nadie lo ha podido confirmar.",
+   "tipo": "duda",
+   "emojis": [
+    "🐕"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Lo seguro es que hubo disparos, y un soldado griego murió.",
+   "tipo": "emoji",
+   "emojis": [
+    "💥",
+    "🕯️"
+   ],
+   "rotulo": "Incidente",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Grecia respondió enviando a su ejército, que entró en Bulgaria.",
+   "tipo": "versus",
+   "emojis": [
+    "🇬🇷",
+    "🇧🇬"
+   ],
+   "rotulos": [
+    "Grecia",
+    "Bulgaria"
+   ],
+   "rotulo": "Invasión",
+   "fondo": "campo",
+   "personajes": [
+    "general",
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Entonces intervino la Sociedad de Naciones, el abuelo de la ONU, y ordenó parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕊️",
+    "⚖️"
+   ],
+   "rotulo": "¡Alto el fuego!",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y por una vez, funcionó: Grecia retiró sus tropas en pocos días.",
+   "tipo": "sello",
+   "emojis": [
+    "🏳️"
+   ],
+   "sello": "RETIRADA",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Además, tuvo que pagar una multa enorme a Bulgaria.",
+   "tipo": "emoji",
+   "emojis": [
+    "💰",
+    "🧾"
+   ],
+   "rotulo": "A pagar",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Desde entonces, a aquel episodio lo llaman la guerra del perro callejero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "📜"
+   ],
+   "rotulo": "La guerra del perro",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

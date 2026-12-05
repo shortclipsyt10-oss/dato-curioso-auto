@@ -1,0 +1,172 @@
+{
+ "id": "118-tirpitz-el-cerdo-del-barco-enemigo",
+ "titulo": "Un cerdo saltó de un barco enemigo… y la Marina británica lo adoptó 🐷🚢",
+ "descripcion": "En 1915 un barco alemán se hundía frente a Chile y un cerdo se lanzó al agua. Los marineros británicos lo rescataron y acabó siendo su mascota.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "tirpitz",
+  "cerdo",
+  "marina",
+  "primera guerra mundial",
+  "hms glasgow"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "CERDO DESERTOR",
+  "emojis": [
+   "🐷",
+   "🚢"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en marzo de 1915 el crucero alemán SMS Dresden fue hundido por su tripulación en la isla Robinson Crusoe (Chile) tras el ataque de buques británicos. Un cerdo que iba a bordo como provisión nadó hasta el HMS Glasgow y fue rescatado; los marineros lo llamaron Tirpitz, por el almirante alemán, y fue la mascota del barco. Le dieron en broma una 'Cruz de Hierro'. Después fue subastado con fines benéficos para la Cruz Roja británica (recaudó cerca de 1.785 libras). Su cabeza disecada se conserva en el Imperial War Museum de Londres. La cifra de la subasta varía según la fuente, por eso no se dice en la narración.",
+ "fuentes": [
+  "Imperial War Museums: 'Tirpitz the pig' (objeto EPH 2400)",
+  "National Museum of the Royal Navy: 'Tirpitz the pig'",
+  "BBC News (2014): 'The pig that survived a WW1 sea battle'"
+ ],
+ "claves": [
+  "cerdo",
+  "barco",
+  "rescataron",
+  "mascota",
+  "Tirpitz"
+ ],
+ "escenas": [
+  {
+   "texto": "Un cerdo saltó de un barco enemigo que se hundía… y la Marina británica lo adoptó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐷",
+    "🚢"
+   ],
+   "rotulo": "¡Al agua!",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Fue en mil novecientos quince, en plena Primera Guerra Mundial, frente a una isla de Chile.",
+   "tipo": "fecha",
+   "anio": "1915",
+   "emojis": [
+    "⚓"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Barcos británicos acorralaron al crucero alemán Dresden. Su tripulación decidió hundirlo y escapar a tierra.",
+   "tipo": "versus",
+   "emojis": [
+    "🇬🇧",
+    "🇩🇪"
+   ],
+   "rotulos": [
+    "Británicos",
+    "Alemanes"
+   ],
+   "rotulo": "Batalla en el mar",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pero alguien se quedó a bordo: un cerdo que llevaban como comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐷",
+    "🍽️"
+   ],
+   "rotulo": "Olvidado",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Mientras el barco se hundía, el cerdo se lanzó al agua y nadó hacia los británicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐷",
+    "🌊"
+   ],
+   "rotulo": "Nadando",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dicen que tardaron un buen rato en sacarlo, porque era enorme y pesaba muchísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐷",
+    "💪"
+   ],
+   "rotulo": "¡Arriba!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Los marineros no se lo comieron. Lo adoptaron y le pusieron Tirpitz, como el almirante alemán.",
+   "tipo": "sello",
+   "emojis": [
+    "🐷"
+   ],
+   "sello": "ADOPTADO",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En broma, le dieron una Cruz de Hierro por no abandonar su barco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎖️",
+    "🐷"
+   ],
+   "rotulo": "Condecorado",
+   "fondo": "mar",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Al final lo subastaron para recaudar dinero para la Cruz Roja.",
+   "tipo": "emoji",
+   "emojis": [
+    "💰",
+    "🏥"
+   ],
+   "rotulo": "Subasta solidaria",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Hoy su cabeza se guarda en el Museo Imperial de la Guerra, en Londres.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🐷"
+   ],
+   "rotulo": "En el museo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

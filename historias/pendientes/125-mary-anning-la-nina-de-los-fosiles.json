@@ -1,0 +1,176 @@
+{
+ "id": "125-mary-anning-la-nina-de-los-fosiles",
+ "titulo": "Una niña de 12 años halló un monstruo marino… y otros se llevaron el mérito 🦕🐚",
+ "descripcion": "Mary Anning recogía fósiles en las playas de Lyme Regis para vender. Con 12 años sacó de la roca un ictiosaurio entero y cambió la ciencia.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "mary anning",
+  "fósiles",
+  "ictiosaurio",
+  "lyme regis",
+  "paleontología"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "LE ROBARON EL MÉRITO",
+  "emojis": [
+   "🦕",
+   "👧"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Mary Anning (1799-1847), de Lyme Regis (Inglaterra), vendía fósiles con su familia. En 1811 su hermano Joseph encontró un cráneo y en 1812 Mary, con unos 12 años, desenterró el resto del esqueleto: uno de los primeros ictiosaurios completos conocidos. En 1823 encontró el primer plesiosaurio completo. Muchos de sus hallazgos se publicaron sin citarla y la Sociedad Geológica de Londres no admitía mujeres. En 2010 la Royal Society la incluyó entre las diez mujeres británicas más influyentes en la ciencia y en 2022 se inauguró su estatua en Lyme Regis tras una campaña iniciada por una niña. La idea de que inspiró el trabalenguas 'She sells seashells' es discutida y no se cuenta.",
+ "fuentes": [
+  "Natural History Museum (Londres): 'Mary Anning: the unsung hero of fossil discovery'",
+  "Torrens, H. (1995), British Journal for the History of Science 28: 257-284",
+  "BBC News (2022): 'Mary Anning statue unveiled in Lyme Regis'"
+ ],
+ "claves": [
+  "fósiles",
+  "monstruo",
+  "Mary",
+  "mérito",
+  "estatua"
+ ],
+ "escenas": [
+  {
+   "texto": "Una niña de doce años encontró un monstruo marino… y otros se llevaron el mérito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦕",
+    "👧"
+   ],
+   "rotulo": "¡Un monstruo!",
+   "fondo": "mar",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Se llamaba Mary Anning, y vivía en un pueblo de la costa de Inglaterra a principios del siglo diecinueve.",
+   "tipo": "fecha",
+   "anio": "1811",
+   "emojis": [
+    "🏖️"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Su familia era muy pobre: recogían piedras con formas raras en los acantilados y las vendían.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐚",
+    "💰"
+   ],
+   "rotulo": "Fósiles a la venta",
+   "fondo": "mar",
+   "personajes": [
+    "nino",
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Un día, su hermano encontró una calavera enorme, con dientes afilados.",
+   "tipo": "emoji",
+   "emojis": [
+    "💀",
+    "🦷"
+   ],
+   "rotulo": "Una calavera",
+   "fondo": "mar",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Meses después, Mary excavó el resto: un reptil marino de más de cinco metros.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "metros",
+   "emojis": [
+    "🦕"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Era un ictiosaurio, un animal que nadie había visto tan completo.",
+   "tipo": "sello",
+   "emojis": [
+    "🦕"
+   ],
+   "sello": "DESCUBIERTO",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Mary siguió buscando toda su vida y encontró otros monstruos asombrosos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🦴"
+   ],
+   "rotulo": "Cazadora de fósiles",
+   "fondo": "mar",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero era mujer y pobre. No la dejaron entrar en la Sociedad Geológica, y otros publicaron sus hallazgos sin nombrarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚫",
+    "📚"
+   ],
+   "rotulo": "Sin mérito",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico",
+    "cientifico",
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Casi dos siglos después, una niña de su pueblo empezó una campaña para recordarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "👧",
+    "✍️"
+   ],
+   "rotulo": "Una campaña",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "gente"
+   ]
+  },
+  {
+   "texto": "En dos mil veintidós, Mary Anning por fin tuvo su estatua, mirando al mar donde encontró sus monstruos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "🌊"
+   ],
+   "rotulo": "Por fin",
+   "fondo": "mar",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
