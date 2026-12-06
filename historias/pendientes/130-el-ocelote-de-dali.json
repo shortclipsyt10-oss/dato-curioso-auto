@@ -1,0 +1,183 @@
+{
+ "id": "130-el-ocelote-de-dali",
+ "titulo": "Dalí llevaba un ocelote a los restaurantes… y decía que era un gato pintado 🐆🎨",
+ "descripcion": "En los años sesenta, Salvador Dalí paseaba por Nueva York y París con Babou, un ocelote con collar de joyas. Y tenía una excusa genial cuando la gente se asustaba.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#arte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "dalí",
+  "ocelote",
+  "babou",
+  "arte",
+  "anécdotas"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "UN OCELOTE EN EL RESTAURANTE",
+  "emojis": [
+   "🐆",
+   "🎨"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en los años sesenta Salvador Dalí tuvo un ocelote llamado Babou, con el que fue fotografiado muchas veces (por ejemplo, viajando en el transatlántico SS France y en Nueva York, 1965). La anécdota del restaurante de Nueva York en la que una clienta se asustó y Dalí le dijo que era un gato doméstico que él había 'pintado' con estampado de ocelote es muy repetida pero solo se conoce por relatos, por eso va con 'dicen que' y escena 'duda'. Hoy está prohibido tener animales salvajes así; no se presenta como algo a imitar.",
+ "fuentes": [
+  "Fundació Gala-Salvador Dalí: archivo fotográfico (Dalí y Babou, 1965)",
+  "Smithsonian Magazine: 'Salvador Dalí's pet ocelot'",
+  "Mental Floss: 'Babou, Salvador Dalí's ocelot'"
+ ],
+ "claves": [
+  "ocelote",
+  "restaurante",
+  "pintado",
+  "gato",
+  "Dalí"
+ ],
+ "escenas": [
+  {
+   "texto": "Salvador Dalí llevaba un felino salvaje a los restaurantes… y decía que era un gato pintado.",
+   "tipo": "emoji",
+   "rotulo": "¿Un gato?",
+   "emojis": [
+    "🐆",
+    "🍽️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En los años sesenta, el pintor ya era famosísimo por sus relojes derretidos y su bigote.",
+   "tipo": "fecha",
+   "anio": "1965",
+   "emojis": [
+    "🎨"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Y tenía una mascota muy especial: Babou, un ocelote.",
+   "tipo": "emoji",
+   "rotulo": "Babou",
+   "emojis": [
+    "🐆"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo llevaba con correa y collar de joyas, a hoteles, barcos y restaurantes de lujo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏨",
+     "Hoteles"
+    ],
+    [
+     "🚢",
+     "Barcos"
+    ],
+    [
+     "🍽️",
+     "Restaurantes"
+    ]
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Dicen que un día, en un restaurante de Nueva York, una señora se asustó al verlo.",
+   "tipo": "duda",
+   "emojis": [
+    "😱",
+    "🐆"
+   ],
+   "sello": "¿VERDAD?",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Dalí, muy tranquilo, le dijo que era un gato normal…",
+   "tipo": "emoji",
+   "rotulo": "Calma",
+   "emojis": [
+    "🐈"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "…al que él mismo había pintado con manchas para que pareciera un ocelote.",
+   "tipo": "emoji",
+   "rotulo": "Arte",
+   "emojis": [
+    "🖌️",
+    "🐆"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Según el relato, la señora se lo creyó y siguió comiendo.",
+   "tipo": "versus",
+   "emojis": [
+    "🐈",
+    "🐆"
+   ],
+   "rotulos": [
+    "Gato",
+    "Ocelote"
+   ],
+   "rotulo": "¿Cuál es?",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Hoy hay fotos de Babou por todas partes, siempre al lado de su dueño.",
+   "tipo": "emoji",
+   "rotulo": "Inseparables",
+   "emojis": [
+    "📸",
+    "🐆"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí: hoy no se puede tener un animal salvaje como mascota.",
+   "tipo": "sello",
+   "emojis": [
+    "🐆"
+   ],
+   "sello": "PROHIBIDO",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

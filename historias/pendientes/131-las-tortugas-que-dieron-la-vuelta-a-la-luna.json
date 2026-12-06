@@ -1,0 +1,162 @@
+{
+ "id": "131-las-tortugas-que-dieron-la-vuelta-a-la-luna",
+ "titulo": "Los primeros en dar la vuelta a la Luna no fueron astronautas… fueron dos tortugas 🐢🌕",
+ "descripcion": "En septiembre de 1968, tres meses antes del Apolo 8, la nave soviética Zond 5 rodeó la Luna con dos tortugas a bordo. Y volvieron vivas a la Tierra.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "tortugas",
+  "zond 5",
+  "luna",
+  "carrera espacial",
+  "1968"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "TORTUGAS EN LA LUNA",
+  "emojis": [
+   "🐢",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la sonda soviética Zond 5 se lanzó el 15 de septiembre de 1968, rodeó la Luna el 18 y cayó en el océano Índico el 21 de septiembre. Llevaba dos tortugas rusas (de Horsfield), además de moscas, gusanos de harina, plantas y semillas. Fueron los primeros seres vivos en rodear la Luna y volver; las tortugas perdieron alrededor de un 10 % de peso pero estaban vivas. El Apolo 8, con los primeros humanos en rodear la Luna, despegó en diciembre de 1968.",
+ "fuentes": [
+  "NASA NSSDCA: 'Zond 5'",
+  "Encyclopaedia Britannica: 'Zond'",
+  "Smithsonian National Air and Space Museum: 'The Tortoises That Beat Humans to the Moon'"
+ ],
+ "claves": [
+  "tortugas",
+  "Luna",
+  "nave",
+  "vivas",
+  "astronautas"
+ ],
+ "escenas": [
+  {
+   "texto": "Los primeros seres vivos en dar la vuelta a la Luna no fueron astronautas. Fueron dos tortugas.",
+   "tipo": "emoji",
+   "rotulo": "Pioneras",
+   "emojis": [
+    "🐢",
+    "🌕"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Fue en mil novecientos sesenta y ocho, en plena carrera espacial.",
+   "tipo": "fecha",
+   "anio": "1968",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Estados Unidos y la Unión Soviética competían por llegar primero a la Luna.",
+   "tipo": "versus",
+   "emojis": [
+    "🇺🇸",
+    "🚀"
+   ],
+   "rotulos": [
+    "EE. UU.",
+    "URSS"
+   ],
+   "rotulo": "La carrera",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Antes de mandar personas, los soviéticos quisieron probar si se podía volver vivo.",
+   "tipo": "emoji",
+   "rotulo": "La prueba",
+   "emojis": [
+    "🧪",
+    "🛰️"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que metieron en una nave a dos tortugas, con moscas, gusanos y semillas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐢",
+     "Dos tortugas"
+    ],
+    [
+     "🪰",
+     "Moscas"
+    ],
+    [
+     "🌱",
+     "Semillas"
+    ]
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "La nave viajó hasta la Luna, la rodeó… y emprendió el regreso.",
+   "tipo": "emoji",
+   "rotulo": "Vuelta a la Luna",
+   "emojis": [
+    "🛰️",
+    "🌕"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Seis días después del despegue, cayó en el océano Índico.",
+   "tipo": "emoji",
+   "rotulo": "¡Al agua!",
+   "emojis": [
+    "🌊",
+    "🪂"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Las tortugas habían perdido algo de peso… pero estaban vivas.",
+   "tipo": "sello",
+   "emojis": [
+    "🐢"
+   ],
+   "sello": "VIVAS",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tres meses después, los primeros humanos rodearon la Luna. Las tortugas habían llegado antes.",
+   "tipo": "versus",
+   "emojis": [
+    "🐢",
+    "👨‍🚀"
+   ],
+   "rotulos": [
+    "Septiembre",
+    "Diciembre"
+   ],
+   "rotulo": "¿Quién primero?",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

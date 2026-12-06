@@ -1,0 +1,171 @@
+{
+ "id": "127-el-pony-que-subio-en-el-ascensor-de-la-casa-blanca",
+ "titulo": "Su hermano estaba enfermo… así que le subió un pony en el ascensor de la Casa Blanca 🐴🏛️",
+ "descripcion": "En 1903, el hijo pequeño del presidente Theodore Roosevelt quiso animar a su hermano enfermo. Su solución: meter al pony de la familia en el ascensor.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "theodore roosevelt",
+  "pony",
+  "algonquin",
+  "casa blanca",
+  "1903"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "UN PONY EN EL ASCENSOR",
+  "emojis": [
+   "🐴",
+   "🛗"
+  ]
+ },
+ "nota_veracidad": "Comprobado y contado por la White House Historical Association y la propia familia: en 1903 Archie Roosevelt, de unos nueve años, estaba enfermo en cama (sarampión) y su hermano Quentin, con ayuda de un lacayo, subió en el ascensor de la Casa Blanca al pony Algonquin para visitarlo. Se dice que el pony se quedó mirándose en el espejo del ascensor; ese detalle es anecdótico. Los Roosevelt tenían de verdad un zoo de mascotas (serpientes, un tejón, una guacamaya, etc.).",
+ "fuentes": [
+  "White House Historical Association: 'Presidential Pets: Algonquin'",
+  "Theodore Roosevelt Center (Dickinson State University): 'Roosevelt family pets'",
+  "National Park Service: 'Sagamore Hill – The Roosevelt Pets'"
+ ],
+ "claves": [
+  "pony",
+  "ascensor",
+  "enfermo",
+  "presidente",
+  "mascotas"
+ ],
+ "escenas": [
+  {
+   "texto": "Un niño metió un pony en el ascensor de la Casa Blanca… para animar a su hermano.",
+   "tipo": "emoji",
+   "rotulo": "¿Un pony?",
+   "emojis": [
+    "🐴",
+    "🛗"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Fue en mil novecientos tres. El presidente era Theodore Roosevelt.",
+   "tipo": "fecha",
+   "anio": "1903",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Su familia era famosa por sus mascotas: serpientes, un tejón, un loro… y un pony llamado Algonquin.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐍",
+     "Serpientes"
+    ],
+    [
+     "🦡",
+     "Un tejón"
+    ],
+    [
+     "🐴",
+     "Algonquin"
+    ]
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Un día, su hijo Archie cayó enfermo de sarampión y tuvo que quedarse en cama.",
+   "tipo": "emoji",
+   "rotulo": "En cama",
+   "emojis": [
+    "🤒",
+    "🛏️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Su hermano pequeño, Quentin, tuvo una idea: llevarle a su mejor amigo.",
+   "tipo": "emoji",
+   "rotulo": "La idea",
+   "emojis": [
+    "💡",
+    "🐴"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con ayuda de un empleado, metió al pony en el ascensor y subió hasta el dormitorio.",
+   "tipo": "emoji",
+   "rotulo": "Planta de arriba",
+   "emojis": [
+    "🛗",
+    "⬆️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "nino",
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Dicen que el pony se quedó embobado mirándose en el espejo del ascensor.",
+   "tipo": "duda",
+   "emojis": [
+    "🪞",
+    "🐴"
+   ],
+   "sello": "¿VERDAD?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Archie, al ver aparecer a su pony junto a la cama, se puso feliz.",
+   "tipo": "emoji",
+   "rotulo": "Sorpresa",
+   "emojis": [
+    "😄",
+    "🐴"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy sigue siendo una de las anécdotas favoritas de la Casa Blanca.",
+   "tipo": "sello",
+   "emojis": [
+    "🏛️"
+   ],
+   "sello": "HISTORIA",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

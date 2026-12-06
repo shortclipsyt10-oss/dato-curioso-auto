@@ -1,0 +1,165 @@
+{
+ "id": "132-la-mujer-a-la-que-le-cayo-un-meteorito",
+ "titulo": "Le cayó un meteorito encima mientras dormía la siesta… y sobrevivió ☄️🛋️",
+ "descripcion": "En 1954, Ann Hodges dormía en su sofá en Alabama cuando una roca del espacio atravesó el techo y la golpeó. Lo más raro vino después: el juicio por quedarse la roca.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "meteorito",
+  "ann hodges",
+  "sylacauga",
+  "alabama",
+  "1954"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "LE CAYÓ UN METEORITO",
+  "emojis": [
+   "☄️",
+   "🛋️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 30 de noviembre de 1954, en Sylacauga (Alabama, EE. UU.), un meteorito de unos 4 kg atravesó el techo de la casa de Ann Elizabeth Hodges, rebotó en una radio y la golpeó en la cadera mientras dormía en el sofá; le dejó un enorme moratón. Es el primer caso bien documentado de una persona herida directamente por un meteorito. La dueña de la casa, Birdie Guy, reclamó la roca; llegaron a un acuerdo por 500 dólares y en 1956 Hodges la donó al Museo de Historia Natural de Alabama, donde se expone.",
+ "fuentes": [
+  "Alabama Museum of Natural History: 'The Hodges Meteorite'",
+  "Smithsonian Magazine: 'The Only Person Known to Have Been Hit by a Meteorite'",
+  "NASA: 'Sylacauga meteorite'"
+ ],
+ "claves": [
+  "meteorito",
+  "techo",
+  "siesta",
+  "moratón",
+  "juicio"
+ ],
+ "escenas": [
+  {
+   "texto": "Una mujer dormía la siesta en su sofá… cuando le cayó encima una roca del espacio.",
+   "tipo": "emoji",
+   "rotulo": "¡Del cielo!",
+   "emojis": [
+    "☄️",
+    "🛋️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Fue el treinta de noviembre de mil novecientos cincuenta y cuatro, en un pueblo de Alabama.",
+   "tipo": "fecha",
+   "anio": "1954",
+   "emojis": [
+    "🏠"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Ann Hodges se había tumbado tapada con una manta.",
+   "tipo": "emoji",
+   "rotulo": "La siesta",
+   "emojis": [
+    "😴",
+    "🛏️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "De repente, un meteorito de cuatro kilos atravesó el techo.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "kg",
+   "emojis": [
+    "☄️"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Rebotó en la radio… y le golpeó en la cadera.",
+   "tipo": "emoji",
+   "rotulo": "¡Pum!",
+   "emojis": [
+    "📻",
+    "💥"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Solo le dejó un moratón gigante. Fue la primera persona herida por un meteorito con pruebas.",
+   "tipo": "sello",
+   "emojis": [
+    "🩹"
+   ],
+   "sello": "SOBREVIVIÓ",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Pero entonces empezó lo raro: la dueña de la casa dijo que la roca era suya.",
+   "tipo": "versus",
+   "emojis": [
+    "👩",
+    "🏠"
+   ],
+   "rotulos": [
+    "Ann",
+    "La casera"
+   ],
+   "rotulo": "¿De quién es?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Acabaron en un pleito, y Ann tuvo que pagarle para quedarse su propio meteorito.",
+   "tipo": "emoji",
+   "rotulo": "Pleito",
+   "emojis": [
+    "⚖️",
+    "💵"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Al final lo regaló a un museo, donde todavía se puede ver.",
+   "tipo": "emoji",
+   "rotulo": "En el museo",
+   "emojis": [
+    "🏛️",
+    "☄️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

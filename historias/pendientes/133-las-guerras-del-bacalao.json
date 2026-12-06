@@ -1,0 +1,174 @@
+{
+ "id": "133-las-guerras-del-bacalao",
+ "titulo": "¿Cómo le ganó Islandia a la Marina británica? Con unas tijeras ✂️🐟",
+ "descripcion": "Entre 1958 y 1976, Islandia y el Reino Unido se enfrentaron tres veces por el bacalao. Islandia, sin ejército, ganó con una herramienta muy simple.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "guerras del bacalao",
+  "islandia",
+  "reino unido",
+  "pesca",
+  "bacalao"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "GANÓ CON TIJERAS",
+  "emojis": [
+   "✂️",
+   "🐟"
+  ]
+ },
+ "nota_veracidad": "Comprobado: las 'Guerras del Bacalao' (1958, 1972-73 y 1975-76) enfrentaron a Islandia y el Reino Unido por los caladeros. Islandia amplió sus aguas de pesca a 12, 50 y luego 200 millas náuticas; su guardia costera usó cortadores de redes (unas grandes cizallas arrastradas por el barco, aquí llamadas 'tijeras') para cortar las redes de los arrastreros británicos, y la Marina Real envió fragatas. Hubo choques entre barcos. Islandia amenazó con cerrar la base de la OTAN de Keflavík y en 1976 el Reino Unido aceptó el límite de 200 millas. Hubo un fallecido islandés en un accidente (1973), por eso no se cuenta en tono de broma.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Cod Wars'",
+  "UK National Archives: 'The Cod Wars'",
+  "Guðmundur J. Guðmundsson (2006), 'The Cod and the Cold War', Scandinavian Journal of History"
+ ],
+ "claves": [
+  "Islandia",
+  "bacalao",
+  "redes",
+  "tijeras",
+  "Marina"
+ ],
+ "escenas": [
+  {
+   "texto": "Un país sin ejército venció a la poderosa Marina británica… usando unas tijeras gigantes.",
+   "tipo": "emoji",
+   "rotulo": "¿Tijeras?",
+   "emojis": [
+    "✂️",
+    "🐟"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "El país era Islandia, y todo empezó en mil novecientos cincuenta y ocho.",
+   "tipo": "fecha",
+   "anio": "1958",
+   "emojis": [
+    "🇮🇸"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Su economía dependía casi por completo de un pez: el bacalao.",
+   "tipo": "emoji",
+   "rotulo": "El tesoro",
+   "emojis": [
+    "🐟",
+    "💰"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Así que Islandia decidió que el mar alrededor de la isla solo era para sus pescadores.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊"
+   ],
+   "sello": "PROHIBIDO",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Los barcos británicos siguieron pescando, protegidos por buques de guerra.",
+   "tipo": "versus",
+   "emojis": [
+    "🇮🇸",
+    "🇬🇧"
+   ],
+   "rotulos": [
+    "Islandia",
+    "Reino Unido"
+   ],
+   "rotulo": "Frente a frente",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Islandia respondió con su guardia costera y un arma secreta: un cortador de redes.",
+   "tipo": "emoji",
+   "rotulo": "El arma",
+   "emojis": [
+    "✂️",
+    "🚤"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pasaban junto a los pesqueros y les cortaban las redes, con todo el pescado dentro.",
+   "tipo": "emoji",
+   "rotulo": "¡Zas!",
+   "emojis": [
+    "🕸️",
+    "✂️"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Hubo barcos que chocaron entre sí. Fueron tres enfrentamientos en casi veinte años.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "guerras",
+   "emojis": [
+    "🚢"
+   ],
+   "fondo": "mar"
+  },
+  {
+   "texto": "Al final, Islandia amenazó con cerrar una base militar clave para sus aliados.",
+   "tipo": "emoji",
+   "rotulo": "Jaque",
+   "emojis": [
+    "🛩️",
+    "🔒"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y en mil novecientos setenta y seis, el Reino Unido aceptó. El bacalao era de Islandia.",
+   "tipo": "emoji",
+   "rotulo": "Victoria",
+   "emojis": [
+    "🏆",
+    "🐟"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

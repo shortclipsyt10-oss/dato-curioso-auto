@@ -1,0 +1,176 @@
+{
+ "id": "128-los-murcielagos-bomba",
+ "titulo": "El ejército quiso atacar con murciélagos… y quemaron su propia base 🦇🔥",
+ "descripcion": "Durante la Segunda Guerra Mundial, Estados Unidos probó un plan increíble: soltar murciélagos con pequeñas bombas incendiarias. En la primera prueba, salió fatal.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "murciélagos",
+  "proyecto x-ray",
+  "bomba murciélago",
+  "carlsbad",
+  "segunda guerra mundial"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "QUEMARON SU BASE",
+  "emojis": [
+   "🦇",
+   "🔥"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el Proyecto X-Ray lo propuso el dentista Lytle S. Adams tras Pearl Harbor (1942) y lo desarrollaron la Marina y el Ejército de EE. UU. La idea era soltar murciélagos de cola libre mexicanos con pequeñas cargas incendiarias. El 15 de mayo de 1943 varios murciélagos armados se escaparon en la base auxiliar de Carlsbad (Nuevo México) y provocaron un incendio que quemó edificios de la base. El programa se canceló en 1944 tras costar unos dos millones de dólares. No se mencionan víctimas porque no consta ninguna.",
+ "fuentes": [
+  "Smithsonian Magazine: 'The Bat Bombers' (Air & Space)",
+  "J. Couffer (1992), 'Bat Bomb: World War II's Other Secret Weapon', University of Texas Press",
+  "National WWII Museum: 'Bat Bombs'"
+ ],
+ "claves": [
+  "murciélagos",
+  "bombas",
+  "base",
+  "incendio",
+  "ejército"
+ ],
+ "escenas": [
+  {
+   "texto": "El ejército quiso atacar con murciélagos… y acabó quemando su propia base.",
+   "tipo": "emoji",
+   "rotulo": "Fuego amigo",
+   "emojis": [
+    "🦇",
+    "🔥"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Todo empezó en mil novecientos cuarenta y dos, en plena Segunda Guerra Mundial.",
+   "tipo": "fecha",
+   "anio": "1942",
+   "emojis": [
+    "✈️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Un dentista estadounidense escribió a la Casa Blanca con una idea muy rara.",
+   "tipo": "emoji",
+   "rotulo": "Una carta",
+   "emojis": [
+    "🦷",
+    "✉️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Atar diminutas bombas incendiarias a miles de murciélagos y soltarlos desde aviones.",
+   "tipo": "emoji",
+   "rotulo": "El plan",
+   "emojis": [
+    "🦇",
+    "💣"
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los murciélagos se esconderían en los tejados enemigos… y prenderían fuego a todo.",
+   "tipo": "emoji",
+   "rotulo": "La teoría",
+   "emojis": [
+    "🏠",
+    "🔥"
+   ],
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Al ejército le pareció buena idea, y empezó a hacer pruebas en una base de Nuevo México.",
+   "tipo": "sello",
+   "emojis": [
+    "🏜️"
+   ],
+   "sello": "APROBADO",
+   "fondo": "desierto",
+   "personajes": [
+    "general",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Pero en una prueba, varios murciélagos ya armados se escaparon.",
+   "tipo": "emoji",
+   "rotulo": "¡Se escapan!",
+   "emojis": [
+    "🦇",
+    "🦇",
+    "🦇"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Se metieron bajo los edificios de la propia base… y la incendiaron.",
+   "tipo": "emoji",
+   "rotulo": "¡Fuego!",
+   "emojis": [
+    "🔥",
+    "🏚️"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El proyecto costó unos dos millones de dólares.",
+   "tipo": "numero",
+   "valor": "2.000.000",
+   "unidad": "dólares",
+   "emojis": [
+    "💵"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y al final lo cancelaron sin usar ni un solo murciélago en la guerra.",
+   "tipo": "sello",
+   "emojis": [
+    "🦇"
+   ],
+   "sello": "CANCELADO",
+   "fondo": "ciudad",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

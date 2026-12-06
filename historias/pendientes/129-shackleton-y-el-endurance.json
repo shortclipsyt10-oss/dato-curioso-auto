@@ -1,0 +1,179 @@
+{
+ "id": "129-shackleton-y-el-endurance",
+ "titulo": "Su barco quedó atrapado en el hielo dos años… y no murió ni uno de sus hombres 🚢🧊",
+ "descripcion": "En 1915 el hielo de la Antártida aplastó el barco de Ernest Shackleton. Lo que vino después es una de las mayores hazañas de supervivencia de la historia.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#supervivencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "shackleton",
+  "endurance",
+  "antártida",
+  "isla elefante",
+  "supervivencia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "NO MURIÓ NADIE",
+  "emojis": [
+   "🚢",
+   "🧊"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el Endurance quedó atrapado en el hielo del mar de Weddell en enero de 1915 y se hundió en noviembre de 1915. Los 28 hombres de esa expedición acamparon sobre el hielo, llegaron en botes a la isla Elefante (abril de 1916) y Shackleton con cinco hombres navegó unos 1.300 km en el bote James Caird hasta Georgia del Sur, cruzó sus montañas y organizó el rescate; tras varios intentos, todos fueron rescatados el 30 de agosto de 1916. Todos los hombres del Endurance sobrevivieron (no así tres del grupo del mar de Ross, otra parte de la expedición, que no se menciona). El pecio se encontró en 2022 a unos 3.000 m de profundidad.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Ernest Shackleton'",
+  "Scott Polar Research Institute (Universidad de Cambridge): 'Imperial Trans-Antarctic Expedition'",
+  "Falklands Maritime Heritage Trust (2022): hallazgo del Endurance"
+ ],
+ "claves": [
+  "hielo",
+  "barco",
+  "bote",
+  "rescate",
+  "sobrevivieron"
+ ],
+ "escenas": [
+  {
+   "texto": "Su barco quedó atrapado en el hielo… y aun así no murió ni uno solo de sus hombres.",
+   "tipo": "emoji",
+   "rotulo": "Atrapados",
+   "emojis": [
+    "🚢",
+    "🧊"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "En mil novecientos quince, el explorador Ernest Shackleton quería cruzar la Antártida.",
+   "tipo": "fecha",
+   "anio": "1915",
+   "emojis": [
+    "🧭"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Pero el hielo rodeó su barco, el Endurance, y no lo soltó durante meses.",
+   "tipo": "emoji",
+   "rotulo": "El Endurance",
+   "emojis": [
+    "🚢",
+    "❄️"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Hasta que lo aplastó como una lata y se hundió. Veintiocho hombres, solos sobre el hielo.",
+   "tipo": "numero",
+   "valor": "28",
+   "unidad": "hombres",
+   "emojis": [
+    "🧊"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Arrastraron los botes y acamparon sobre el mar congelado, comiendo focas y pingüinos.",
+   "tipo": "emoji",
+   "rotulo": "Acampada",
+   "emojis": [
+    "⛺",
+    "🐧"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "marinero"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Cuando el hielo se rompió, remaron hasta una isla perdida.",
+   "tipo": "emoji",
+   "rotulo": "Isla Elefante",
+   "emojis": [
+    "🛶",
+    "🏝️"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Shackleton y cinco hombres cruzaron mil trescientos kilómetros de océano en un bote diminuto.",
+   "tipo": "numero",
+   "valor": "1.300",
+   "unidad": "km",
+   "emojis": [
+    "🛶"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Después escalaron montañas heladas hasta llegar a una estación ballenera.",
+   "tipo": "emoji",
+   "rotulo": "¡Ayuda!",
+   "emojis": [
+    "🏔️",
+    "🥾"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Volvió a por los demás. Tras varios intentos, los rescató a todos.",
+   "tipo": "emoji",
+   "rotulo": "Rescate",
+   "emojis": [
+    "🚢",
+    "🙌"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ni una sola muerte en su barco. Y en dos mil veintidós encontraron el Endurance bajo el mar.",
+   "tipo": "sello",
+   "emojis": [
+    "⚓"
+   ],
+   "sello": "TODOS VIVOS",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

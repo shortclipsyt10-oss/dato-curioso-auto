@@ -1,0 +1,177 @@
+{
+ "id": "126-las-ratas-que-tuvieron-abogado",
+ "titulo": "Acusaron a las ratas de un pueblo… y un abogado las defendió en el juicio 🐀⚖️",
+ "descripcion": "En la Francia de principios del siglo XVI, un tribunal llamó a juicio a las ratas que se comían la cebada. Y el abogado Barthélemy de Chasseneuz se tomó su defensa muy en serio.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#juicios",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ratas",
+  "juicio",
+  "autun",
+  "chasseneuz",
+  "juicios a animales"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "JUICIO A LAS RATAS",
+  "emojis": [
+   "🐀",
+   "⚖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en la Europa medieval y moderna hubo juicios a animales, y Barthélemy de Chasseneuz (o Chassenée), jurista de Autun (Borgoña), defendió a ratas acusadas de destrozar la cebada a principios del siglo XVI; él mismo escribió sobre juicios a animales (Consilia, 1531). El relato de sus argumentos (que no todas las ratas habían sido citadas y que no podían acudir por miedo a los gatos) viene sobre todo de la recopilación de E. P. Evans (1906) y fuentes del XIX; no hay acta original conservada y no se sabe el veredicto ni el año exacto (hacia 1510-1520; el 1510 en pantalla es aproximado), por eso va con 'dicen que' y una escena 'duda'.",
+ "fuentes": [
+  "E. P. Evans (1906), 'The Criminal Prosecution and Capital Punishment of Animals'",
+  "Encyclopaedia Britannica: 'Barthélemy de Chasseneuz'",
+  "Smithsonian Magazine: 'When Animals Were Put on Trial'"
+ ],
+ "claves": [
+  "ratas",
+  "juicio",
+  "abogado",
+  "gatos",
+  "tribunal"
+ ],
+ "escenas": [
+  {
+   "texto": "Unas ratas fueron llevadas a juicio… y tuvieron abogado defensor.",
+   "tipo": "emoji",
+   "rotulo": "¿En serio?",
+   "emojis": [
+    "🐀",
+    "⚖️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pasó en Francia, a principios del siglo dieciséis, en la región de Borgoña.",
+   "tipo": "fecha",
+   "anio": "1510",
+   "emojis": [
+    "🏰"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Las ratas se estaban comiendo la cebada de los campesinos, y el tribunal decidió acusarlas.",
+   "tipo": "emoji",
+   "rotulo": "Acusadas",
+   "emojis": [
+    "🐀",
+    "🌾"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces, en aquella época, los animales podían ser juzgados como si fueran personas.",
+   "tipo": "sello",
+   "emojis": [
+    "📜"
+   ],
+   "sello": "LEGAL",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "noble"
+   ]
+  },
+  {
+   "texto": "El abogado Barthélemy de Chasseneuz aceptó defenderlas.",
+   "tipo": "emoji",
+   "rotulo": "El defensor",
+   "emojis": [
+    "👨‍⚖️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Primero dijo que la citación no valía, porque no se había avisado a todas las ratas.",
+   "tipo": "emoji",
+   "rotulo": "Primer truco",
+   "emojis": [
+    "📢",
+    "🐀"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "noble",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dicen que después explicó que sus clientas no podían venir… porque los gatos del pueblo eran un peligro.",
+   "tipo": "duda",
+   "emojis": [
+    "🐈",
+    "🐀"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Así que pidió que el pueblo garantizara el viaje seguro de las ratas.",
+   "tipo": "versus",
+   "emojis": [
+    "🐀",
+    "🐈"
+   ],
+   "rotulos": [
+    "Ratas",
+    "Gatos"
+   ],
+   "rotulo": "Exigencia",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Nadie sabe cómo acabó el juicio. Pero el abogado se hizo famoso en toda Francia.",
+   "tipo": "emoji",
+   "rotulo": "Fama",
+   "emojis": [
+    "🏆",
+    "📚"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "noble",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y escribió un libro entero sobre cómo juzgar a los animales.",
+   "tipo": "emoji",
+   "rotulo": "Su obra",
+   "emojis": [
+    "📖"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
