@@ -1,0 +1,177 @@
+{
+ "id": "140-el-pajaro-de-mozart",
+ "titulo": "Mozart compró un pájaro que cantaba su música… y le hizo un funeral 🐦🎹",
+ "descripcion": "En 1784, Mozart oyó en una tienda de Viena a un estornino silbando una melodía suya. Lo compró, y durante tres años fue su compañero.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#musica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "mozart",
+  "estornino",
+  "música",
+  "viena",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "CANTABA SU MÚSICA",
+  "emojis": [
+   "🐦",
+   "🎹"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en el libro de gastos de Mozart consta que el 27 de mayo de 1784 compró un estornino por 34 kreuzer, y anotó al lado la melodía que silbaba (el tema del final de su Concierto para piano n.º 17, K. 453) con una nota cambiada y el comentario 'Das war schön!' ('¡Qué bonito!'). Cómo aprendió el pájaro una pieza recién compuesta no se sabe: quizá Mozart la había silbado en la tienda. El estornino murió el 4 de junio de 1787 y Mozart lo enterró en el jardín y le escribió un poema. Los detalles del cortejo con amigos de luto vienen de relatos posteriores, por eso van con duda.",
+ "fuentes": [
+  "Meredith J. West y Andrew P. King (1990), 'Mozart's Starling', American Scientist 78",
+  "Lyanda Lynn Haupt (2017), 'Mozart's Starling', Little, Brown",
+  "Mozarteum de Salzburgo: libro de gastos (Verzeichnüß)"
+ ],
+ "claves": [
+  "Mozart",
+  "pájaro",
+  "melodía",
+  "funeral",
+  "estornino"
+ ],
+ "escenas": [
+  {
+   "texto": "Mozart entró en una tienda de Viena y oyó a un pájaro silbando una canción suya.",
+   "tipo": "emoji",
+   "rotulo": "¡Es mi música!",
+   "emojis": [
+    "🐦",
+    "🎶"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Fue en mil setecientos ochenta y cuatro. El pájaro era un estornino.",
+   "tipo": "fecha",
+   "anio": "1784",
+   "emojis": [
+    "🎼"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo extraño es que esa melodía era nueva. Mozart acababa de escribirla.",
+   "tipo": "duda",
+   "emojis": [
+    "🤯"
+   ],
+   "sello": "¿CÓMO?",
+   "fondo": "ciudad",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Nadie sabe cómo la aprendió. Quizá Mozart la silbó en la tienda y el pájaro la copió.",
+   "tipo": "emoji",
+   "rotulo": "Imitador",
+   "emojis": [
+    "😗",
+    "🐦"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo compró en el acto y lo apuntó en su libro de gastos, con la melodía dibujada.",
+   "tipo": "emoji",
+   "rotulo": "Comprado",
+   "emojis": [
+    "📒",
+    "✍️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "El pájaro cantaba casi igual, con una nota cambiada. Mozart escribió al lado: qué bonito.",
+   "tipo": "emoji",
+   "rotulo": "Qué bonito",
+   "emojis": [
+    "🎵",
+    "❤️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Vivieron juntos tres años. El estornino silbaba mientras Mozart componía.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "años",
+   "emojis": [
+    "🎹"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Cuando el pájaro murió, Mozart lo enterró en el jardín.",
+   "tipo": "emoji",
+   "rotulo": "Adiós",
+   "emojis": [
+    "🐦",
+    "🌷"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Dicen que invitó a sus amigos a una pequeña procesión, vestidos de luto.",
+   "tipo": "duda",
+   "emojis": [
+    "🎩"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Lo que sí es seguro: le escribió un poema de despedida a su pequeño amigo.",
+   "tipo": "emoji",
+   "rotulo": "El poema",
+   "emojis": [
+    "📜",
+    "🐦"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

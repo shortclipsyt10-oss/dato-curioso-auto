@@ -1,0 +1,177 @@
+{
+ "id": "137-ham-el-chimpance-astronauta",
+ "titulo": "Un chimpancé viajó al espacio antes que los astronautas… y volvió vivo 🐒🚀",
+ "descripcion": "En 1961, la NASA mandó a Ham al espacio con una tarea: tirar de una palanca cuando se encendiera una luz. El viaje salió peor de lo previsto, pero él cumplió.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ham",
+  "chimpancé",
+  "nasa",
+  "mercury",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "VOLVIÓ VIVO",
+  "emojis": [
+   "🐒",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 31 de enero de 1961 el chimpancé Ham voló en la misión Mercury-Redstone 2, un vuelo suborbital de unos 16 minutos. Estaba entrenado para accionar palancas al ver luces y lo hizo durante el vuelo. El cohete subió más de lo previsto, la cápsula cayó lejos del punto planeado y empezó a entrar agua, pero fue recuperado vivo con solo un golpe en la nariz. Su vuelo ayudó a preparar el de Alan Shepard (mayo de 1961). Vivió en el Zoo Nacional de Washington y luego en un zoo de Carolina del Norte hasta 1983. Se omite el debate ético sobre el uso de animales para no trivializarlo.",
+ "fuentes": [
+  "NASA: 'Ham the Chimp' / Mercury-Redstone 2 mission",
+  "Smithsonian National Air and Space Museum: 'Ham the Astrochimp'",
+  "Encyclopaedia Britannica: 'Ham (chimpanzee)'"
+ ],
+ "claves": [
+  "chimpancé",
+  "espacio",
+  "palanca",
+  "NASA",
+  "Ham"
+ ],
+ "escenas": [
+  {
+   "texto": "Antes de que ningún astronauta americano subiera al espacio, lo hizo un chimpancé.",
+   "tipo": "emoji",
+   "rotulo": "El primero",
+   "emojis": [
+    "🐒",
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Se llamaba Ham, y su gran día fue en enero de mil novecientos sesenta y uno.",
+   "tipo": "fecha",
+   "anio": "1961",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Durante meses lo entrenaron con un juego: cuando se encendía una luz, tiraba de una palanca.",
+   "tipo": "emoji",
+   "rotulo": "El entrenamiento",
+   "emojis": [
+    "💡",
+    "🕹️"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si acertaba, recibía una bolita de plátano. Ham era el mejor alumno.",
+   "tipo": "emoji",
+   "rotulo": "Premio",
+   "emojis": [
+    "🍌",
+    "⭐"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo subieron a una cápsula diminuta y el cohete despegó.",
+   "tipo": "emoji",
+   "rotulo": "¡Despegue!",
+   "emojis": [
+    "🚀",
+    "🔥"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Pero algo falló: el cohete fue mucho más rápido y más alto de lo previsto.",
+   "tipo": "sello",
+   "emojis": [
+    "⚠️"
+   ],
+   "sello": "¡FALLO!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Aun así, allá arriba, Ham siguió tirando de su palanca cada vez que veía la luz.",
+   "tipo": "emoji",
+   "rotulo": "Cumplió",
+   "emojis": [
+    "🐒",
+    "💡"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "El viaje duró unos dieciséis minutos. Luego la cápsula cayó al mar… lejísimos.",
+   "tipo": "numero",
+   "valor": "16",
+   "unidad": "minutos",
+   "emojis": [
+    "⏱️"
+   ],
+   "fondo": "mar"
+  },
+  {
+   "texto": "Y empezó a entrarle agua. Los rescatadores tardaron horas en llegar.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊"
+   ],
+   "sello": "¡AGUA!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Cuando abrieron la cápsula, Ham estaba vivo, con solo un golpe en la nariz.",
+   "tipo": "emoji",
+   "rotulo": "¡Vivo!",
+   "emojis": [
+    "🐒",
+    "🎉"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Gracias a él, tres meses después voló el primer astronauta estadounidense.",
+   "tipo": "emoji",
+   "rotulo": "Abrió el camino",
+   "emojis": [
+    "👨‍🚀",
+    "🚀"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

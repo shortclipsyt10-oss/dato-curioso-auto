@@ -1,0 +1,180 @@
+{
+ "id": "138-el-espia-que-invento-27-espias",
+ "titulo": "El espía español que se inventó 27 espías… y engañó a Hitler 🕵️",
+ "descripcion": "Juan Pujol nunca fue espía profesional. Desde Lisboa, con una guía de viajes y mucha imaginación, creó una red entera que solo existía en su cabeza.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#espias",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "juan pujol",
+  "garbo",
+  "espía",
+  "segunda guerra mundial",
+  "desembarco de normandía"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "27 ESPÍAS FALSOS",
+  "emojis": [
+   "🕵️",
+   "🎭"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Juan Pujol García, barcelonés, se ofreció a los británicos, que lo rechazaron; entonces se hizo agente alemán y desde Lisboa envió informes inventados sobre Inglaterra usando guías, mapas y revistas. Los británicos lo reclutaron en 1942 (nombre en clave Garbo). Su red ficticia llegó a unos 27 agentes inventados. En 1944, dentro de la Operación Fortitude, convenció a los alemanes de que el desembarco de Normandía era una distracción. Recibió la Cruz de Hierro alemana y la Orden del Imperio Británico (MBE). Se cuenta sin frivolizar la guerra: el foco es el engaño.",
+ "fuentes": [
+  "MI5 (Security Service): 'Garbo: The Spy Who Saved D-Day'",
+  "Juan Pujol y Nigel West (1985), 'Operation Garbo'",
+  "Encyclopaedia Britannica: 'Juan Pujol García'"
+ ],
+ "claves": [
+  "espía",
+  "inventó",
+  "27",
+  "Normandía",
+  "medallas"
+ ],
+ "escenas": [
+  {
+   "texto": "Un español engañó a Hitler con veintisiete espías que nunca existieron.",
+   "tipo": "emoji",
+   "rotulo": "Todo inventado",
+   "emojis": [
+    "🕵️",
+    "🎭"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Se llamaba Juan Pujol, era de Barcelona y quería ayudar a los británicos contra los nazis.",
+   "tipo": "emoji",
+   "rotulo": "Juan Pujol",
+   "emojis": [
+    "🇪🇸",
+    "🇬🇧"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Se ofreció como espía… y los británicos le dijeron que no.",
+   "tipo": "sello",
+   "emojis": [
+    "🙅"
+   ],
+   "sello": "RECHAZADO",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que hizo lo contrario: se ofreció a los alemanes, para engañarlos desde dentro.",
+   "tipo": "emoji",
+   "rotulo": "Plan B",
+   "emojis": [
+    "🇩🇪",
+    "😏"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Les dijo que estaba en Londres. En realidad vivía en Lisboa y se lo inventaba todo con una guía de viajes.",
+   "tipo": "emoji",
+   "rotulo": "Desde Lisboa",
+   "emojis": [
+    "📖",
+    "🗺️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Poco a poco creó una red entera de agentes falsos, con nombres y vidas propias.",
+   "tipo": "numero",
+   "valor": "27",
+   "unidad": "espías",
+   "emojis": [
+    "🕵️"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Los británicos lo descubrieron, se quedaron asombrados y por fin lo ficharon.",
+   "tipo": "emoji",
+   "rotulo": "Fichado",
+   "emojis": [
+    "🇬🇧",
+    "🤝"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En mil novecientos cuarenta y cuatro llegó su gran engaño, en el desembarco de Normandía.",
+   "tipo": "fecha",
+   "anio": "1944",
+   "emojis": [
+    "🌊"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Convenció a los alemanes de que aquel desembarco era una distracción, y el ataque de verdad vendría después.",
+   "tipo": "emoji",
+   "rotulo": "El engaño",
+   "emojis": [
+    "🎯",
+    "❌"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo más loco: recibió una medalla de cada bando.",
+   "tipo": "versus",
+   "emojis": [
+    "🇩🇪",
+    "🇬🇧"
+   ],
+   "rotulos": [
+    "Cruz de Hierro",
+    "Orden británica"
+   ],
+   "rotulo": "Doble medalla",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

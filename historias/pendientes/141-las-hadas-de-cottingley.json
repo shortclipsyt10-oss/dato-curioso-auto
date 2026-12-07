@@ -1,0 +1,183 @@
+{
+ "id": "141-las-hadas-de-cottingley",
+ "titulo": "Dos niñas engañaron al creador de Sherlock Holmes con hadas de papel 🧚📸",
+ "descripcion": "En 1917, dos primas inglesas hicieron fotos de hadas en el jardín. Hasta Arthur Conan Doyle se lo creyó. Confesaron 66 años después.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rarezas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hadas de cottingley",
+  "conan doyle",
+  "sherlock holmes",
+  "fotografía",
+  "broma"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "HADAS DE PAPEL",
+  "emojis": [
+   "🧚",
+   "📸"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1917 las primas Elsie Wright (16 años) y Frances Griffiths (9) tomaron en Cottingley (Inglaterra) dos fotos con supuestas hadas, y tres más en 1920. Arthur Conan Doyle las publicó como auténticas en The Strand Magazine en 1920. En 1983 ambas admitieron que eran figuras de papel recortadas de un libro infantil y sujetas con alfileres. Frances sostuvo hasta su muerte que la quinta foto era real; por eso hay una escena de duda. Las protagonistas ya fallecieron y la historia no las deja en mal lugar.",
+ "fuentes": [
+  "National Science and Media Museum (Bradford): 'The Cottingley Fairies'",
+  "Joe Cooper (1982-83), artículos en 'The Unexplained' con las confesiones",
+  "Encyclopaedia Britannica: 'Cottingley fairies'"
+ ],
+ "claves": [
+  "hadas",
+  "fotos",
+  "Sherlock",
+  "papel",
+  "confesaron"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos niñas engañaron al creador de Sherlock Holmes con unas hadas de papel.",
+   "tipo": "emoji",
+   "rotulo": "¿Hadas?",
+   "emojis": [
+    "🧚",
+    "📸"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos diecisiete, en Cottingley, un pueblo de Inglaterra.",
+   "tipo": "fecha",
+   "anio": "1917",
+   "emojis": [
+    "🇬🇧"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Las primas Elsie y Frances pasaban el día junto al arroyo del jardín.",
+   "tipo": "emoji",
+   "rotulo": "El arroyo",
+   "emojis": [
+    "🏞️",
+    "👧"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Un día volvieron con la cámara del padre de Elsie y una foto increíble: hadas bailando.",
+   "tipo": "emoji",
+   "rotulo": "¡Hadas!",
+   "emojis": [
+    "📷",
+    "🧚"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La foto pasó de mano en mano hasta llegar a Arthur Conan Doyle, el autor de Sherlock Holmes.",
+   "tipo": "emoji",
+   "rotulo": "El detective",
+   "emojis": [
+    "🔍",
+    "📸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "El escritor creyó que eran auténticas y lo publicó en una famosa revista.",
+   "tipo": "sello",
+   "emojis": [
+    "📰"
+   ],
+   "sello": "¡SON REALES!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Medio país discutió durante años si las hadas existían.",
+   "tipo": "emoji",
+   "rotulo": "¿Verdad o no?",
+   "emojis": [
+    "🤔",
+    "🧚"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las primas guardaron el secreto muchísimo tiempo.",
+   "tipo": "numero",
+   "valor": "66",
+   "unidad": "años",
+   "emojis": [
+    "🤫"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Ya ancianas, confesaron: eran dibujos recortados de un libro, sujetos con alfileres.",
+   "tipo": "emoji",
+   "rotulo": "El truco",
+   "emojis": [
+    "✂️",
+    "📌"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano",
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Aunque Frances juró hasta el final que la última foto sí era de verdad.",
+   "tipo": "duda",
+   "emojis": [
+    "🧚"
+   ],
+   "sello": "¿Y LA ÚLTIMA?",
+   "fondo": "campo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

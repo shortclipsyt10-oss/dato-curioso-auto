@@ -1,0 +1,186 @@
+{
+ "id": "139-el-general-que-enterro-su-pierna",
+ "titulo": "El general que le hizo un funeral de Estado a su propia pierna 🦵⚰️",
+ "descripcion": "Antonio López de Santa Anna perdió una pierna en la Guerra de los Pasteles. Años después la desenterró para darle honores militares.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#mexico",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "santa anna",
+  "méxico",
+  "pierna",
+  "guerra de los pasteles",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "FUNERAL A SU PIERNA",
+  "emojis": [
+   "🦵",
+   "⚰️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Santa Anna perdió la pierna izquierda por un disparo de cañón francés en Veracruz en 1838, durante la llamada Guerra de los Pasteles. En 1842, siendo presidente, hizo exhumar la pierna y enterrarla en un monumento en el cementerio de Santa Paula (Ciudad de México) con desfile, salvas y discursos. En 1844, tras su caída, una multitud la sacó y la arrastró por las calles. Una de sus piernas de corcho fue capturada por soldados de Illinois en 1847 y se conserva en el Museo Militar de Illinois. Se cuenta sin burlarse de la herida.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Antonio López de Santa Anna'",
+  "Will Fowler (2007), 'Santa Anna of Mexico', University of Nebraska Press",
+  "Illinois State Military Museum: pierna de Santa Anna"
+ ],
+ "claves": [
+  "pierna",
+  "funeral",
+  "general",
+  "cañón",
+  "corcho"
+ ],
+ "escenas": [
+  {
+   "texto": "Un presidente organizó un funeral con honores militares… para su propia pierna.",
+   "tipo": "emoji",
+   "rotulo": "¿Para una pierna?",
+   "emojis": [
+    "🦵",
+    "⚰️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Era Antonio López de Santa Anna. En mil ochocientos treinta y ocho, en México, luchaba contra Francia.",
+   "tipo": "fecha",
+   "anio": "1838",
+   "emojis": [
+    "🇲🇽"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "general",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Una bala de cañón le alcanzó la pierna izquierda y tuvieron que amputársela.",
+   "tipo": "sello",
+   "emojis": [
+    "💥"
+   ],
+   "sello": "¡AY!",
+   "fondo": "desierto",
+   "personajes": [
+    "medico",
+    "general"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "La enterraron en su hacienda. Pero la historia de esa pierna no había terminado.",
+   "tipo": "emoji",
+   "rotulo": "Primer entierro",
+   "emojis": [
+    "🦵",
+    "🏡"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "En mil ochocientos cuarenta y dos, ya presidente, mandó desenterrarla.",
+   "tipo": "fecha",
+   "anio": "1842",
+   "emojis": [
+    "⛏️"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "general",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La llevaron a la capital con todo lujo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🎖️",
+     "Desfile militar"
+    ],
+    [
+     "💥",
+     "Salvas de cañón"
+    ],
+    [
+     "🎤",
+     "Discursos"
+    ]
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "La enterraron en un monumento, como si fuera un héroe de la patria.",
+   "tipo": "emoji",
+   "rotulo": "Honores",
+   "emojis": [
+    "🏛️",
+    "🦵"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dos años después, el pueblo se enfadó con él, sacó la pierna y la arrastró por las calles.",
+   "tipo": "sello",
+   "emojis": [
+    "😡"
+   ],
+   "sello": "¡FUERA!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y la pierna de corcho que usaba después, la capturaron unos soldados estadounidenses en plena batalla.",
+   "tipo": "emoji",
+   "rotulo": "Robada",
+   "emojis": [
+    "🪵",
+    "🦿"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Hoy esa pierna falsa sigue expuesta en un museo de Illinois.",
+   "tipo": "emoji",
+   "rotulo": "En el museo",
+   "emojis": [
+    "🏛️",
+    "🇺🇸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

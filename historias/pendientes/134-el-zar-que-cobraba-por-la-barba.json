@@ -1,0 +1,190 @@
+{
+ "id": "134-el-zar-que-cobraba-por-la-barba",
+ "titulo": "Un zar odiaba las barbas… así que obligó a pagar por llevarla 🧔💰",
+ "descripcion": "En 1698, Pedro el Grande volvió de Europa con tijeras en la mano. Quien quisiera conservar la barba tendría que pagar, y llevar encima una moneda que lo demostrara.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rusia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pedro el grande",
+  "impuesto a la barba",
+  "rusia",
+  "historia",
+  "zar"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "IMPUESTO A LA BARBA",
+  "emojis": [
+   "🧔",
+   "💰"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en agosto de 1698, al volver de su Gran Embajada por Europa, Pedro I afeitó en persona a varios boyardos en una recepción. Después (el decreto principal es de 1705) estableció un impuesto anual a la barba, con tarifas distintas según la clase social; quien pagaba recibía una ficha de cobre con la inscripción 'dinero recibido' y una barba dibujada. Los campesinos pagaban solo al entrar en las ciudades. Catalina II lo abolió en 1772. Las cifras exactas de la tarifa varían según la fuente, por eso no se dan.",
+ "fuentes": [
+  "Encyclopaedia Britannica: 'Peter I'",
+  "Lindsey Hughes (1998), 'Russia in the Age of Peter the Great', Yale University Press",
+  "Museo del Hermitage: fichas de barba (borodovoy znak)"
+ ],
+ "claves": [
+  "barba",
+  "zar",
+  "impuesto",
+  "moneda",
+  "tijeras"
+ ],
+ "escenas": [
+  {
+   "texto": "Un zar de Rusia odiaba tanto las barbas que obligó a pagar por llevarla.",
+   "tipo": "emoji",
+   "rotulo": "¿Pagar por barba?",
+   "emojis": [
+    "🧔",
+    "💰"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era Pedro el Grande, y en mil seiscientos noventa y ocho volvía de un largo viaje por Europa.",
+   "tipo": "fecha",
+   "anio": "1698",
+   "emojis": [
+    "🇷🇺"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Allí había visto a los hombres modernos: todos bien afeitados.",
+   "tipo": "emoji",
+   "rotulo": "La moda europea",
+   "emojis": [
+    "🪒",
+    "✨"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En la fiesta de bienvenida sacó unas tijeras… y cortó él mismo la barba de los nobles.",
+   "tipo": "emoji",
+   "rotulo": "¡Zas!",
+   "emojis": [
+    "✂️",
+    "😱"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "noble",
+    "noble"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Los nobles estaban horrorizados. Para muchos, la barba era sagrada.",
+   "tipo": "sello",
+   "emojis": [
+    "🙏"
+   ],
+   "sello": "SACRÍLEGO",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "anciano"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero el zar tuvo una idea mejor: quien quisiera conservarla, pagaría un impuesto cada año.",
+   "tipo": "emoji",
+   "rotulo": "El impuesto",
+   "emojis": [
+    "🧔",
+    "🪙"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Al pagar, te daban una moneda de cobre con una barba dibujada. Había que llevarla siempre encima.",
+   "tipo": "emoji",
+   "rotulo": "El recibo",
+   "emojis": [
+    "🪙",
+    "🧔"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Si un guardia te pillaba con barba y sin moneda, te tocaba pagar… o afeitarte allí mismo.",
+   "tipo": "sello",
+   "emojis": [
+    "💂",
+    "🪒"
+   ],
+   "sello": "MULTA",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los ricos pagaban más; los campesinos, solo al entrar en la ciudad.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💎",
+     "Ricos: pagaban más"
+    ],
+    [
+     "🧑‍🌾",
+     "Campesinos: en la ciudad"
+    ],
+    [
+     "🪙",
+     "Todos: moneda encima"
+    ]
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "La norma duró unos setenta años, hasta que la emperatriz Catalina la quitó.",
+   "tipo": "numero",
+   "valor": "70",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

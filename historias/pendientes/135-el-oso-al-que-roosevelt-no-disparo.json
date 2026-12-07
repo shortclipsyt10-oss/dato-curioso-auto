@@ -1,0 +1,183 @@
+{
+ "id": "135-el-oso-al-que-roosevelt-no-disparo",
+ "titulo": "Un presidente se negó a disparar a un oso… y así nació el osito de peluche 🧸",
+ "descripcion": "En 1902, Theodore Roosevelt fue de caza y volvió sin trofeo. Un dibujo en el periódico y una pareja de tenderos hicieron el resto.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "theodore roosevelt",
+  "osito de peluche",
+  "teddy bear",
+  "historia",
+  "oso"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "NACIÓ EL PELUCHE",
+  "emojis": [
+   "🧸",
+   "🐻"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en noviembre de 1902 Roosevelt cazaba en Misisipi; su guía Holt Collier acorraló a un oso negro y lo ató a un árbol para que el presidente disparara. Roosevelt se negó por considerarlo antideportivo. Matiz: el oso estaba herido y Roosevelt ordenó que lo sacrificaran para que no sufriera; por eso la narración solo dice que él se negó a dispararle. El caricaturista Clifford Berryman lo dibujó en el Washington Post (16-11-1902) y Morris y Rose Michtom, tenderos de Brooklyn, crearon el 'Teddy's bear'. La empresa alemana Steiff fabricó osos parecidos casi a la vez. Que los Michtom pidieran permiso por carta al presidente es lo que cuenta la familia; la carta no se conserva, por eso va con «dicen que». Su tienda dio origen a la Ideal Novelty and Toy Company.",
+ "fuentes": [
+  "Theodore Roosevelt Center, Dickinson State University: 'The Story of the Teddy Bear'",
+  "National Park Service: 'The Teddy Bear'",
+  "Smithsonian National Museum of American History: osito Michtom original"
+ ],
+ "claves": [
+  "oso",
+  "presidente",
+  "peluche",
+  "dibujo",
+  "Teddy"
+ ],
+ "escenas": [
+  {
+   "texto": "Un presidente se negó a disparar a un oso… y por eso hoy existen los ositos de peluche.",
+   "tipo": "emoji",
+   "rotulo": "¿Qué?",
+   "emojis": [
+    "🧸",
+    "🐻"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos dos. Theodore Roosevelt fue de caza a Misisipi.",
+   "tipo": "fecha",
+   "anio": "1902",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "general",
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pasaron los días y el presidente no conseguía ningún oso. Estaba frustrado.",
+   "tipo": "emoji",
+   "rotulo": "Sin suerte",
+   "emojis": [
+    "😤",
+    "🌲"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces sus guías atraparon a un oso negro y lo ataron a un árbol para él.",
+   "tipo": "emoji",
+   "rotulo": "Listo para él",
+   "emojis": [
+    "🐻",
+    "🌳"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero Roosevelt dijo que no. Disparar a un animal atado le parecía de cobardes.",
+   "tipo": "sello",
+   "emojis": [
+    "🚫"
+   ],
+   "sello": "ME NIEGO",
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Un dibujante convirtió la escena en una viñeta del periódico, y todo el país la vio.",
+   "tipo": "emoji",
+   "rotulo": "Viñeta",
+   "emojis": [
+    "📰",
+    "✏️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En Nueva York, unos tenderos, Morris y Rose, cosieron un oso de tela y lo pusieron en su escaparate.",
+   "tipo": "emoji",
+   "rotulo": "El primer osito",
+   "emojis": [
+    "🧵",
+    "🧸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Lo llamaron el oso de Teddy, el apodo del presidente. Y dicen que le pidieron permiso por carta.",
+   "tipo": "emoji",
+   "rotulo": "El oso de Teddy",
+   "emojis": [
+    "✉️",
+    "🧸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Se vendieron tan rápido que tuvieron que abrir una fábrica de juguetes.",
+   "tipo": "emoji",
+   "rotulo": "¡Agotados!",
+   "emojis": [
+    "🏭",
+    "🧸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Por eso en inglés se llaman Teddy bear: el oso al que un presidente no quiso disparar.",
+   "tipo": "emoji",
+   "rotulo": "Teddy bear",
+   "emojis": [
+    "🧸",
+    "❤️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

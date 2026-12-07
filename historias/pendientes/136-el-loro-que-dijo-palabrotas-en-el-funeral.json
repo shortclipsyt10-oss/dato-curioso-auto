@@ -1,0 +1,180 @@
+{
+ "id": "136-el-loro-que-dijo-palabrotas-en-el-funeral",
+ "titulo": "El loro de un presidente soltó palabrotas en su funeral 🦜🤬",
+ "descripcion": "En 1845, en el funeral de Andrew Jackson, un invitado inesperado empezó a gritar. Tuvieron que sacarlo de la casa.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "andrew jackson",
+  "loro",
+  "funeral",
+  "historia",
+  "animales"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "PALABROTAS EN EL FUNERAL",
+  "emojis": [
+   "🦜",
+   "🤬"
+  ]
+ },
+ "nota_veracidad": "Andrew Jackson murió en junio de 1845 en su casa, The Hermitage (Tennessee), y tenía un loro llamado Poll. El episodio del funeral procede sobre todo del relato del reverendo William Menefee Norment, recogido en 1897 en 'History of Old Nashville': un loro 'se excitó y empezó a maldecir tan fuerte' que hubo que sacarlo. Es un solo testimonio y no se sabe con certeza quién le enseñó las palabrotas, por eso se cuenta con 'según un testigo' y una escena de duda.",
+ "fuentes": [
+  "The Hermitage (Andrew Jackson Foundation): 'Poll the parrot'",
+  "John Wooldridge (ed.) (1890-1897), 'History of Nashville, Tennessee', testimonio de W. M. Norment",
+  "Smithsonian Magazine: 'Andrew Jackson's swearing parrot'"
+ ],
+ "claves": [
+  "loro",
+  "funeral",
+  "presidente",
+  "palabrotas",
+  "Poll"
+ ],
+ "escenas": [
+  {
+   "texto": "En el funeral de un presidente, alguien empezó a gritar palabrotas. Era su loro.",
+   "tipo": "emoji",
+   "rotulo": "¡Silencio!",
+   "emojis": [
+    "🦜",
+    "🤬"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos cuarenta y cinco, en Tennessee. Había muerto Andrew Jackson.",
+   "tipo": "fecha",
+   "anio": "1845",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Llegaron cientos de personas a su casa para despedirse del antiguo presidente.",
+   "tipo": "emoji",
+   "rotulo": "La despedida",
+   "emojis": [
+    "🏛️",
+    "🎩"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En la casa vivía Poll, el loro de la familia. Y Poll también quiso participar.",
+   "tipo": "emoji",
+   "rotulo": "Poll",
+   "emojis": [
+    "🦜",
+    "🏠"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Con tanta gente, se puso nervioso y empezó a soltar palabrotas sin parar.",
+   "tipo": "sello",
+   "emojis": [
+    "🦜",
+    "🤬"
+   ],
+   "sello": "¡PALABROTAS!",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo decía tan alto y durante tanto rato que nadie podía escuchar la ceremonia.",
+   "tipo": "emoji",
+   "rotulo": "No se oye nada",
+   "emojis": [
+    "🙉",
+    "📢"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "anciano"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Al final tuvieron que llevarse al loro fuera de la casa.",
+   "tipo": "emoji",
+   "rotulo": "¡Fuera!",
+   "emojis": [
+    "🦜",
+    "🚪"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Según un testigo, el pájaro había aprendido esas palabras en casa. Nadie sabe de quién.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿QUIÉN FUE?",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "La historia la contó un reverendo que estaba allí, muchos años después.",
+   "tipo": "emoji",
+   "rotulo": "El testigo",
+   "emojis": [
+    "📖",
+    "✍️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que el último adiós a Andrew Jackson tuvo un invitado que no se calló.",
+   "tipo": "emoji",
+   "rotulo": "Inolvidable",
+   "emojis": [
+    "🦜",
+    "⚰️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
