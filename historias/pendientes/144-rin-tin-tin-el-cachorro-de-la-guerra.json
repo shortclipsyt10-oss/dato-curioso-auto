@@ -1,0 +1,180 @@
+{
+ "id": "144-rin-tin-tin-el-cachorro-de-la-guerra",
+ "titulo": "Un soldado rescató a un cachorro en la guerra… y acabó siendo estrella de Hollywood 🐕🎬",
+ "descripcion": "En 1918, un soldado estadounidense encontró unos cachorros en Francia. Uno de ellos, Rin Tin Tin, protagonizó veintisiete películas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#hollywood",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "rin tin tin",
+  "lee duncan",
+  "hollywood",
+  "perro",
+  "cine"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "DE LA GUERRA A HOLLYWOOD",
+  "emojis": [
+   "🐕",
+   "🎬"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en septiembre de 1918 el cabo Lee Duncan encontró en una perrera bombardeada en Lorena (Francia) una perra pastor alemán con cachorros, y se quedó con dos; uno fue Rin Tin Tin. Lo llevó a Estados Unidos y desde 1922 actuó en cine; 'Where the North Begins' (1923) fue un éxito que ayudó mucho a Warner Bros. Hizo unas 27 películas para Hollywood. La historia de que fue el más votado como mejor actor en los primeros Oscar (1929) circula mucho, pero los historiadores no han encontrado prueba; por eso va como duda.",
+ "fuentes": [
+  "Susan Orlean (2011), 'Rin Tin Tin: The Life and the Legend'",
+  "Smithsonian National Museum of American History: Rin Tin Tin",
+  "Academy of Motion Picture Arts and Sciences, archivos de 1929"
+ ],
+ "claves": [
+  "cachorro",
+  "guerra",
+  "Hollywood",
+  "películas",
+  "estrella"
+ ],
+ "escenas": [
+  {
+   "texto": "Un cachorro rescatado entre bombas acabó siendo una estrella de Hollywood.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "⭐"
+   ],
+   "rotulo": "Rin Tin Tin",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos dieciocho, en Francia, al final de la Primera Guerra Mundial.",
+   "tipo": "fecha",
+   "anio": "1918",
+   "emojis": [
+    "🇫🇷"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El soldado Lee Duncan entró en una perrera destrozada por las bombas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏚️",
+    "💣"
+   ],
+   "rotulo": "La perrera",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Dentro encontró una perra con sus cachorros, asustados pero vivos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐶"
+   ],
+   "rotulo": "¡Vivos!",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se quedó con uno y lo llamó Rin Tin Tin, como un muñeco de la suerte francés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧸",
+    "🍀"
+   ],
+   "rotulo": "Su nombre",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Al terminar la guerra se lo llevó a Estados Unidos y le enseñó a saltar y actuar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇺🇸",
+    "🦘"
+   ],
+   "rotulo": "Entrenamiento",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Un estudio de cine lo vio saltar un muro altísimo y lo contrató.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "📝"
+   ],
+   "rotulo": "¡Contratado!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Protagonizó películas sin parar, y llenaba los cines.",
+   "tipo": "numero",
+   "valor": "27",
+   "unidad": "películas",
+   "emojis": [
+    "🎥"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dicen que sus éxitos salvaron a un estudio que hoy es gigante: Warner Brothers.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎞️",
+    "💰"
+   ],
+   "rotulo": "El estudio",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y cuenta la leyenda que en los primeros Óscar fue el más votado como mejor actor.",
+   "tipo": "duda",
+   "emojis": [
+    "🏆"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

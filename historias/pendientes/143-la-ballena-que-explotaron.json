@@ -1,0 +1,177 @@
+{
+ "id": "143-la-ballena-que-explotaron",
+ "titulo": "Quisieron quitar una ballena de la playa con dinamita… y llovió ballena 🐋💥",
+ "descripcion": "En 1970, una ballena muerta apareció en una playa de Oregón. Los ingenieros de carreteras tuvieron una idea: volarla. Salió fatal.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rarezas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ballena explosiva",
+  "oregón",
+  "florence",
+  "dinamita",
+  "1970"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "LLOVIÓ BALLENA",
+  "emojis": [
+   "🐋",
+   "💥"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 12 de noviembre de 1970, la División de Carreteras de Oregón voló con media tonelada de dinamita un cachalote muerto de unos 14 metros en la playa de Florence (Oregón). Los trozos de grasa cayeron sobre los espectadores y uno aplastó el techo de un coche aparcado lejos. No hubo heridos graves. Lo grabó el periodista Paul Linnman (KATU). En 2020 la ciudad llamó a un parque 'Exploding Whale Memorial Park' por votación popular.",
+ "fuentes": [
+  "KATU News (1970), reportaje de Paul Linnman",
+  "Oregon Department of Transportation: 'The Exploding Whale'",
+  "The Oregonian (2020): parque Exploding Whale Memorial Park"
+ ],
+ "claves": [
+  "ballena",
+  "dinamita",
+  "explotó",
+  "coche",
+  "parque"
+ ],
+ "escenas": [
+  {
+   "texto": "Un día, en una playa de Estados Unidos, llovieron trozos de ballena.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🌧️"
+   ],
+   "rotulo": "¿Qué?",
+   "fondo": "mar",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos setenta, en Florence, un pueblo de Oregón.",
+   "tipo": "fecha",
+   "anio": "1970",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Una ballena muerta de catorce metros apareció en la arena. Y olía cada día peor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🤢"
+   ],
+   "rotulo": "Ocho toneladas",
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El problema le tocó a los ingenieros de carreteras. Y tuvieron una idea.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚧",
+    "💡"
+   ],
+   "rotulo": "La idea",
+   "fondo": "mar",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Volarla con dinamita, para que las gaviotas se comieran los trocitos.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "kilos de dinamita",
+   "emojis": [
+    "🧨"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Llegó la gente, llegaron las cámaras, y empezó la cuenta atrás.",
+   "tipo": "emoji",
+   "emojis": [
+    "📹",
+    "⏱️"
+   ],
+   "rotulo": "3, 2, 1…",
+   "fondo": "mar",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "La explosión lanzó grasa de ballena por todas partes, encima del público.",
+   "tipo": "sello",
+   "emojis": [
+    "💥",
+    "🐋"
+   ],
+   "sello": "¡BOOM!",
+   "fondo": "mar",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Un trozo enorme aplastó el techo de un coche aparcado lejísimos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "💥"
+   ],
+   "rotulo": "El coche",
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y las gaviotas, asustadas por el ruido, ni se acercaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🙅"
+   ],
+   "rotulo": "Plan fallido",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Por suerte nadie salió herido. Y en dos mil veinte, el pueblo le puso a un parque el nombre de la ballena explosiva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏞️",
+    "🐋"
+   ],
+   "rotulo": "Parque Ballena Explosiva",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

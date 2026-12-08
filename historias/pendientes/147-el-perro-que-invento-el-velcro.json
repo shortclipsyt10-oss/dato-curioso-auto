@@ -1,0 +1,181 @@
+{
+ "id": "147-el-perro-que-invento-el-velcro",
+ "titulo": "Salió a pasear con su perro por la montaña… y volvió con la idea del velcro 🐕🌿",
+ "descripcion": "En 1941, un ingeniero suizo se cansó de quitarle pinchos a su perra. Los miró al microscopio y tuvo una idea que hoy está en tus zapatillas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#inventos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "velcro",
+  "george de mestral",
+  "inventos",
+  "suiza",
+  "ciencia"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "ASÍ NACIÓ EL VELCRO",
+  "emojis": [
+   "🐕",
+   "🌿"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el ingeniero suizo George de Mestral tuvo la idea en 1941, tras una excursión por los Alpes con su perro, al observar al microscopio los ganchitos de los frutos de bardana (cardillos) pegados al pelo. Tardó unos diez años en fabricarlo y lo patentó en Suiza en 1955 (solicitud de 1951). El nombre viene del francés 'velours' (terciopelo) y 'crochet' (gancho). Algunas fuentes dicen que el perro se llamaba Milka; no se menciona para no afirmar algo poco documentado.",
+ "fuentes": [
+  "Velcro Companies: 'George de Mestral'",
+  "Patente suiza CH 295638 (1955)",
+  "Lemelson-MIT Program: 'George de Mestral, Velcro'"
+ ],
+ "claves": [
+  "perro",
+  "pinchos",
+  "microscopio",
+  "ganchos",
+  "velcro"
+ ],
+ "escenas": [
+  {
+   "texto": "El velcro de tus zapatillas existe gracias a un paseo con un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "🐕"
+   ],
+   "rotulo": "¿Un perro?",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos cuarenta y uno, en las montañas de Suiza.",
+   "tipo": "fecha",
+   "anio": "1941",
+   "emojis": [
+    "🇨🇭"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El ingeniero George de Mestral volvió de una excursión con su perro lleno de pinchitos de planta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🌿"
+   ],
+   "rotulo": "Pinchos",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Estaban pegados a su ropa y al pelo del perro. Y no había forma de quitarlos.",
+   "tipo": "emoji",
+   "emojis": [
+    "😤",
+    "🧥"
+   ],
+   "rotulo": "¡Qué pesados!",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En vez de tirarlos, puso uno bajo el microscopio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Curiosidad",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Vio miles de ganchitos diminutos que se enganchaban a los pelos como anzuelos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪝",
+    "🧶"
+   ],
+   "rotulo": "Ganchitos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y pensó: si copio esto, puedo cerrar cualquier cosa sin botones.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡"
+   ],
+   "rotulo": "¡La idea!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Todos se rieron de él. Tardó años en conseguir que funcionara.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Lo llamó velcro, por dos palabras francesas: terciopelo y gancho.",
+   "tipo": "versus",
+   "emojis": [
+    "🧵",
+    "🪝"
+   ],
+   "rotulos": [
+    "Velours",
+    "Crochet"
+   ],
+   "rotulo": "Vel + cro",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Hoy está en zapatillas, mochilas y hasta en los trajes de los astronautas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎒",
+    "🧑‍🚀"
+   ],
+   "rotulo": "En todas partes",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

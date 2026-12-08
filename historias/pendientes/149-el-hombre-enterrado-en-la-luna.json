@@ -1,0 +1,172 @@
+{
+ "id": "149-el-hombre-enterrado-en-la-luna",
+ "titulo": "No le dejaron ser astronauta… y acabó siendo el único enterrado en la Luna 🌕🚀",
+ "descripcion": "Gene Shoemaker entrenó a los astronautas del Apolo, pero un problema de salud le impidió viajar. Años después, la NASA lo llevó a la Luna.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#luna",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gene shoemaker",
+  "luna",
+  "nasa",
+  "lunar prospector",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "ENTERRADO EN LA LUNA",
+  "emojis": [
+   "🌕",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el geólogo Eugene 'Gene' Shoemaker enseñó geología a los astronautas del programa Apolo y soñaba con ir a la Luna, pero la enfermedad de Addison le descartó como astronauta. Fue codescubridor del cometa Shoemaker-Levy 9. Murió en 1997 en un accidente de tráfico en Australia (se menciona sin detalles). En 1998 la sonda Lunar Prospector de la NASA llevó unos 28 gramos de sus cenizas en una cápsula, y el 31 de julio de 1999 la sonda se estrelló a propósito cerca del polo sur lunar. Es la única persona cuyos restos están en la Luna.",
+ "fuentes": [
+  "NASA (1999): 'Lunar Prospector carries ashes of Eugene Shoemaker'",
+  "USGS: 'Eugene M. Shoemaker (1928-1997)'",
+  "Carolyn Porco (1999), 'Shoemaker's ashes', Planetary Society"
+ ],
+ "claves": [
+  "astronauta",
+  "Luna",
+  "cenizas",
+  "sonda",
+  "Shoemaker"
+ ],
+ "escenas": [
+  {
+   "texto": "Su sueño era pisar la Luna. No le dejaron… pero acabó allí para siempre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "✨"
+   ],
+   "rotulo": "Su sueño",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Gene Shoemaker era un geólogo estadounidense obsesionado con los cráteres.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "🔍"
+   ],
+   "rotulo": "Gene Shoemaker",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En los años sesenta, enseñó a los astronautas del Apolo a estudiar las rocas lunares.",
+   "tipo": "fecha",
+   "anio": "1965",
+   "emojis": [
+    "🧑‍🚀"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico",
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Él quería ir también. Pero un problema de salud lo dejó fuera.",
+   "tipo": "sello",
+   "emojis": [
+    "🚫"
+   ],
+   "sello": "NO APTO",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Vio por la tele cómo sus alumnos caminaban por la Luna sin él.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "🌕"
+   ],
+   "rotulo": "Desde casa",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Siguió mirando al cielo, y hasta descubrió un cometa famoso que lleva su nombre.",
+   "tipo": "emoji",
+   "emojis": [
+    "☄️",
+    "🔭"
+   ],
+   "rotulo": "Su cometa",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Cuando murió, en mil novecientos noventa y siete, una antigua alumna tuvo una idea.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🕯️"
+   ],
+   "rotulo": "Una idea",
+   "fondo": "laboratorio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "La NASA metió una cápsula con sus cenizas en una sonda rumbo a la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🌕"
+   ],
+   "rotulo": "Rumbo a la Luna",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En mil novecientos noventa y nueve, la sonda aterrizó a propósito junto al polo sur lunar.",
+   "tipo": "fecha",
+   "anio": "1999",
+   "emojis": [
+    "🌑"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Así, Gene Shoemaker es la única persona que descansa en la Luna.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "persona en la Luna",
+   "emojis": [
+    "🌕"
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

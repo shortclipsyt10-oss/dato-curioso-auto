@@ -1,0 +1,190 @@
+{
+ "id": "146-darwin-se-comio-su-descubrimiento",
+ "titulo": "Darwin buscó un ave rara durante meses… y cuando la encontró, ya se la había comido 🍗🦤",
+ "descripcion": "En Patagonia, Charles Darwin buscaba un ñandú desconocido. Lo tuvo delante en la cena y se dio cuenta a mitad del plato.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#darwin",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "darwin",
+  "ñandú",
+  "patagonia",
+  "beagle",
+  "ciencia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SE COMIÓ SU DESCUBRIMIENTO",
+  "emojis": [
+   "🦤",
+   "🍽️"
+  ]
+ },
+ "nota_veracidad": "Comprobado por el propio Darwin en su 'Diario del viaje del Beagle': en Patagonia oyó hablar de un ñandú más pequeño ('avestruz petise'); en enero de 1834, en Puerto Deseado, el pintor Conrad Martens cazó uno, lo cocinaron y Darwin se dio cuenta a mitad de la comida. Guardó la cabeza, el cuello, las patas, alas y gran parte de la piel. John Gould lo describió en 1837 como Rhea darwinii (hoy ñandú petiso). En Cambridge Darwin perteneció al 'Glutton Club', que probaba animales raros. El emoji 🦤 (dodo) se usa solo como ave parecida.",
+ "fuentes": [
+  "Charles Darwin (1839), 'Journal of Researches' (Viaje del Beagle), capítulo sobre Patagonia",
+  "John Gould (1837), Proceedings of the Zoological Society of London",
+  "Natural History Museum (Londres): 'Darwin's rhea'"
+ ],
+ "claves": [
+  "Darwin",
+  "ave",
+  "comido",
+  "cena",
+  "huesos"
+ ],
+ "escenas": [
+  {
+   "texto": "Charles Darwin buscó un ave rarísima durante meses… y acabó comiéndosela.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦤",
+    "🍽️"
+   ],
+   "rotulo": "¡Ups!",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Fue en mil ochocientos treinta y cuatro, en la Patagonia, durante su famoso viaje en barco.",
+   "tipo": "fecha",
+   "anio": "1834",
+   "emojis": [
+    "⛵"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Los gauchos le hablaban de un ñandú más pequeño, que ningún científico había descrito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦤",
+    "❓"
+   ],
+   "rotulo": "Un ave nueva",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador",
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Darwin lo buscó y lo buscó. Nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔭",
+    "🌵"
+   ],
+   "rotulo": "Ni rastro",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Un día, un compañero cazó un ñandú y lo cocinaron para la cena.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍗",
+    "🔥"
+   ],
+   "rotulo": "La cena",
+   "fondo": "noche",
+   "personajes": [
+    "explorador",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Darwin ya estaba comiendo cuando miró los huesos… y se quedó helado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "😳"
+   ],
+   "rotulo": "Un momento…",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era el ñandú que llevaba meses buscando.",
+   "tipo": "sello",
+   "emojis": [
+    "🦤"
+   ],
+   "sello": "¡ERA ÉL!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Rápido, salvó lo que quedaba: la cabeza, el cuello, las patas y las plumas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦴",
+     "Cabeza y cuello"
+    ],
+    [
+     "🦵",
+     "Patas"
+    ],
+    [
+     "🪶",
+     "Plumas"
+    ]
+   ],
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Lo envió a Londres, y allí lo bautizaron con su nombre: el ñandú de Darwin.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇬🇧",
+    "🏷️"
+   ],
+   "rotulo": "Rhea darwinii",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y no era la primera vez: en la universidad, Darwin estaba en un club que probaba animales raros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍴",
+    "😋"
+   ],
+   "rotulo": "El club glotón",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "142-el-perro-que-mordio-a-napoleon",
+ "titulo": "Napoleón se casó con Josefina… y su perro le mordió en la noche de bodas 🐶💍",
+ "descripcion": "Josefina no dormía sin su carlino Fortuné. Napoleón quiso echarlo de la cama y acabó con un mordisco en la pierna.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#napoleon",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "napoleón",
+  "josefina",
+  "fortuné",
+  "carlino",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "MORDIÓ A NAPOLEÓN",
+  "emojis": [
+   "🐶",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Napoleón y Josefina se casaron el 9 de marzo de 1796 en París. Josefina tenía un carlino llamado Fortuné que, según contó el propio Napoleón al escritor Antoine-Vincent Arnault (recogido en sus 'Souvenirs d'un sexagénaire'), dormía en la cama y le mordió en la pierna la noche de bodas. Es un relato del propio Napoleón, no un documento oficial; por eso hay una escena de duda. El perro también llevó mensajes en su collar a Josefina cuando estuvo presa en el Terror (1794), según las memorias de la época.",
+ "fuentes": [
+  "Antoine-Vincent Arnault, 'Souvenirs d'un sexagénaire' (1833)",
+  "Andrew Roberts (2014), 'Napoleon: A Life'",
+  "Smithsonian Magazine: 'Napoleon's wife's dog bit him on their wedding night'"
+ ],
+ "claves": [
+  "Napoleón",
+  "Josefina",
+  "perro",
+  "mordió",
+  "cama"
+ ],
+ "escenas": [
+  {
+   "texto": "El hombre que conquistó media Europa perdió su primera batalla de casado… contra un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "⚔️"
+   ],
+   "rotulo": "Napoleón vs perro",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Fue en París, en mil setecientos noventa y seis.",
+   "tipo": "fecha",
+   "anio": "1796",
+   "emojis": [
+    "🇫🇷"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "general",
+    "reina"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Napoleón, un joven general, se casó con Josefina, una viuda elegante y muy querida.",
+   "tipo": "emoji",
+   "emojis": [
+    "💍",
+    "❤️"
+   ],
+   "rotulo": "La boda",
+   "fondo": "palacio",
+   "personajes": [
+    "general",
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero Josefina tenía un carlino llamado Fortuné, y no pensaba separarse de él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🎀"
+   ],
+   "rotulo": "Fortuné",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Años antes, cuando ella estuvo presa, el perro le llevaba mensajes escondidos en el collar.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🐶"
+   ],
+   "rotulo": "El mensajero",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "reina"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que la noche de bodas, Fortuné dormía en la cama. Igual que siempre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛏️",
+    "🐶"
+   ],
+   "rotulo": "Su sitio",
+   "fondo": "noche",
+   "personajes": [
+    "reina"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Napoleón intentó echarlo.",
+   "tipo": "versus",
+   "emojis": [
+    "👑",
+    "🐶"
+   ],
+   "rotulos": [
+    "Napoleón",
+    "Fortuné"
+   ],
+   "rotulo": "¿Quién duerme aquí?",
+   "fondo": "noche",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Y el perro le clavó los dientes en la pierna.",
+   "tipo": "sello",
+   "emojis": [
+    "🦵"
+   ],
+   "sello": "¡ÑAM!",
+   "fondo": "noche",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Según contó el propio Napoleón años después, le dejó claro quién mandaba en esa cama.",
+   "tipo": "duda",
+   "emojis": [
+    "🐶"
+   ],
+   "sello": "¿LO EXAGERÓ?",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El futuro emperador aceptó compartir la cama con su rival de cuatro patas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🐶"
+   ],
+   "rotulo": "Tregua",
+   "fondo": "palacio",
+   "personajes": [
+    "general",
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "148-el-nino-que-invento-el-polo",
+ "titulo": "Un niño de 11 años se olvidó su refresco fuera… e inventó el helado de palito 🍭🧊",
+ "descripcion": "En 1905, Frank Epperson dejó un vaso de refresco con una cuchara en el porche. A la mañana siguiente tenía un invento entre las manos.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#inventos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "polo",
+  "helado de palito",
+  "popsicle",
+  "frank epperson",
+  "inventos"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "LO INVENTÓ UN NIÑO",
+  "emojis": [
+   "🍭",
+   "🧊"
+  ]
+ },
+ "nota_veracidad": "La versión que contó el propio Frank Epperson: en 1905, con unos 11 años, dejó en el porche un vaso de refresco en polvo con agua y un palito para remover; esa noche heló y por la mañana el refresco estaba congelado con el palo dentro. Lo patentó en 1924 como 'Epsicle' y sus hijos lo llamaban 'Pop's sicle' (el polo de papá), de donde viene 'Popsicle'. La patente y la marca están documentadas; la anécdota de la noche helada solo la conocemos por su relato y algunos dudan de la fecha y del lugar (San Francisco u Oakland), por eso va una escena de duda.",
+ "fuentes": [
+  "Patente de EE. UU. US1505592 (1924), Frank W. Epperson",
+  "Smithsonian Magazine: 'The Popsicle was invented by an 11-year-old'",
+  "Popsicle (Unilever): historia de la marca"
+ ],
+ "claves": [
+  "niño",
+  "refresco",
+  "congelado",
+  "palito",
+  "Popsicle"
+ ],
+ "escenas": [
+  {
+   "texto": "Uno de los helados más famosos del mundo lo inventó un niño… por un descuido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍭",
+    "👦"
+   ],
+   "rotulo": "Por despiste",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos cinco, en California.",
+   "tipo": "fecha",
+   "anio": "1905",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Frank Epperson, de once años, preparó un refresco con polvos y agua, y lo removió con un palito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥤",
+    "🥄"
+   ],
+   "rotulo": "El refresco",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Luego se fue a jugar… y se lo dejó olvidado en el porche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "⚽"
+   ],
+   "rotulo": "¡Olvidado!",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Esa noche hizo muchísimo frío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🌙"
+   ],
+   "rotulo": "Noche helada",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Por la mañana, el refresco estaba congelado, con el palito clavado dentro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🥢"
+   ],
+   "rotulo": "¡Congelado!",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Frank tiró del palo, lo probó… y le encantó.",
+   "tipo": "sello",
+   "emojis": [
+    "😋"
+   ],
+   "sello": "¡RIQUÍSIMO!",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Al menos, así lo contó él muchos años después.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿ASÍ FUE?",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Ya de adulto, lo patentó y lo vendió en un parque de atracciones.",
+   "tipo": "fecha",
+   "anio": "1924",
+   "emojis": [
+    "🎡"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Sus hijos lo llamaban el polo de papá, y de ahí salió su nombre en inglés: Popsicle.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍👧‍👦",
+    "🍭"
+   ],
+   "rotulo": "Popsicle",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
