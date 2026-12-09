@@ -1,0 +1,182 @@
+{
+ "id": "151-franklin-y-el-pavo",
+ "titulo": "Benjamin Franklin dijo que el pavo era mejor símbolo que el águila 🦃🦅",
+ "descripcion": "Uno de los padres de Estados Unidos escribió que el águila calva era 'un ave de mala moral'… y que el pavo era mucho más respetable.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "benjamin franklin",
+  "pavo",
+  "águila calva",
+  "estados unidos",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿EL PAVO COMO SÍMBOLO?",
+  "emojis": [
+   "🦃",
+   "🦅"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en una carta a su hija Sarah Bache del 26 de enero de 1784, Franklin criticó al águila calva ('un ave de mal carácter moral' que roba la comida a otras aves) y dijo que el pavo era 'un ave mucho más respetable' y 'un ave de coraje'. Lo escribió a raíz de la insignia de la Sociedad de los Cincinnati, cuya águila le parecía un pavo. Nunca propuso oficialmente el pavo como emblema nacional: eso es un mito popular, y la narración lo aclara con una escena de duda.",
+ "fuentes": [
+  "Benjamin Franklin, carta a Sarah Bache, 26 de enero de 1784 (Founders Online, National Archives)",
+  "The Franklin Institute: 'Did Benjamin Franklin want the turkey as the national symbol?'"
+ ],
+ "claves": [
+  "pavo",
+  "águila",
+  "Franklin",
+  "carta",
+  "respetable"
+ ],
+ "escenas": [
+  {
+   "texto": "Uno de los padres de Estados Unidos pensaba que el águila era un pájaro sinvergüenza… y el pavo, mucho mejor.",
+   "tipo": "versus",
+   "emojis": [
+    "🦅",
+    "🦃"
+   ],
+   "rotulos": [
+    "Águila",
+    "Pavo"
+   ],
+   "rotulo": "¿Cuál?",
+   "fondo": "campo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Era Benjamin Franklin, el inventor del pararrayos.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🪁"
+   ],
+   "rotulo": "Benjamin Franklin",
+   "fondo": "campo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En mil setecientos ochenta y cuatro, el águila calva ya era el emblema del nuevo país.",
+   "tipo": "fecha",
+   "anio": "1784",
+   "emojis": [
+    "🇺🇸"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Entonces Franklin vio una medalla con un águila tan mal dibujada que parecía un pavo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "😂"
+   ],
+   "rotulo": "¿Un pavo?",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y le escribió una carta a su hija para quejarse del águila.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "✍️"
+   ],
+   "rotulo": "La carta",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Decía que era un ave de mala moral, que robaba el pescado a otros pájaros.",
+   "tipo": "sello",
+   "emojis": [
+    "🦅",
+    "🐟"
+   ],
+   "sello": "LADRONA",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En cambio, el pavo le parecía un ave mucho más respetable, valiente y nacida en América.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "💪"
+   ],
+   "rotulo": "Respetable",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Decía que un pavo no dudaría en atacar a un soldado británico que entrara en su granja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦃",
+    "💂"
+   ],
+   "rotulo": "Valiente",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Mucha gente cree que propuso el pavo como símbolo oficial, pero no: solo lo dijo en esa carta.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿LO PROPUSO?",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "El águila se quedó como emblema, y el pavo acabó en la mesa de Acción de Gracias.",
+   "tipo": "versus",
+   "emojis": [
+    "🦅",
+    "🍗"
+   ],
+   "rotulos": [
+    "Emblema",
+    "Cena"
+   ],
+   "rotulo": "Final",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

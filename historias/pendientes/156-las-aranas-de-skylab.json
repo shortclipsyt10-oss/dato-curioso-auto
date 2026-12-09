@@ -1,0 +1,176 @@
+{
+ "id": "156-las-aranas-de-skylab",
+ "titulo": "Una estudiante mandó dos arañas al espacio para ver si sabían tejer 🕷️🚀",
+ "descripcion": "En 1973, una estudiante de 17 años propuso a la NASA un experimento: ¿puede una araña tejer su tela sin gravedad? Anita y Arabella viajaron a Skylab para averiguarlo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "skylab",
+  "arañas",
+  "nasa",
+  "anita y arabella",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "ARAÑAS EN EL ESPACIO",
+  "emojis": [
+   "🕷️",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado (NASA): Judith Miles, estudiante de secundaria de Massachusetts, propuso el experimento dentro de un concurso escolar de la NASA. Dos arañas de jardín (Araneus diadematus), Anita y Arabella, volaron a la estación Skylab en julio de 1973 con la misión Skylab 3. Arabella tejió primero una tela irregular y después una casi normal, aunque con hilos más finos. Ninguna de las dos sobrevivió a la misión; Arabella se conserva en el Museo Nacional del Aire y el Espacio del Smithsonian.",
+ "fuentes": [
+  "NASA, 'Skylab Student Experiment ED-52: Web Formation'",
+  "Smithsonian National Air and Space Museum: 'Arabella the spider'"
+ ],
+ "claves": [
+  "arañas",
+  "espacio",
+  "tela",
+  "estudiante",
+  "gravedad"
+ ],
+ "escenas": [
+  {
+   "texto": "Una estudiante de diecisiete años convenció a la NASA de mandar dos arañas al espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕷️",
+    "🚀"
+   ],
+   "rotulo": "Anita y Arabella",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Se llamaba Judith Miles y ganó un concurso de experimentos para la estación Skylab.",
+   "tipo": "fecha",
+   "anio": "1973",
+   "emojis": [
+    "🛰️"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "mujer",
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Su pregunta era sencilla: ¿puede una araña tejer su tela sin gravedad?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🕸️",
+    "🪐"
+   ]
+  },
+  {
+   "texto": "Así que dos arañas de jardín, Anita y Arabella, despegaron rumbo a la estación espacial.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕷️",
+    "🕷️"
+   ],
+   "rotulo": "¡Despegue!",
+   "fondo": "noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Al principio, flotando, Arabella estaba perdida y tejió una tela hecha un lío.",
+   "tipo": "sello",
+   "emojis": [
+    "🕸️",
+    "😵"
+   ],
+   "sello": "UN LÍO",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Pero al día siguiente lo volvió a intentar… y le salió una tela casi perfecta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕸️",
+    "✨"
+   ],
+   "rotulo": "¡Casi perfecta!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los astronautas estaban asombrados: la araña había aprendido a tejer flotando.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🛰️"
+   ],
+   "rotulos": [
+    "En la Tierra",
+    "En el espacio"
+   ],
+   "rotulo": "Se adaptó",
+   "fondo": "noche",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Eso sí, los hilos eran más finos que los de una tela normal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧵",
+    "🔍"
+   ],
+   "rotulo": "Más finos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Las dos arañas no volvieron con vida del viaje, pero su experimento sorprendió a los científicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "📋"
+   ],
+   "rotulo": "Gran resultado",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Y Arabella todavía se puede ver: se conserva en el museo del aire y el espacio, en Washington.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🕷️"
+   ],
+   "rotulo": "Washington",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

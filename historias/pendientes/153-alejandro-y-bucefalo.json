@@ -1,0 +1,183 @@
+{
+ "id": "153-alejandro-y-bucefalo",
+ "titulo": "Nadie podía montar a este caballo… hasta que un niño descubrió su secreto 🐎👦",
+ "descripcion": "Un caballo salvaje tiraba a todos los jinetes del rey. Un niño de unos doce años se fijó en algo que nadie había visto. Ese niño era Alejandro Magno.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#caballos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "alejandro magno",
+  "bucéfalo",
+  "caballo",
+  "macedonia",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SU SECRETO: LA SOMBRA",
+  "emojis": [
+   "🐎",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "La escena de la doma procede de Plutarco ('Vida de Alejandro', escrita unos 400 años después), por eso la narración dice 'según Plutarco' y usa una escena de duda. Es comprobado por varios autores antiguos (Arriano, Plutarco) que Bucéfalo fue el caballo de Alejandro durante sus campañas, que murió tras la batalla del Hidaspes (326 a. C.) y que Alejandro fundó allí la ciudad de Bucéfala en su honor. La edad de Alejandro (unos 12 años) y el precio (13 talentos) son los que da Plutarco.",
+ "fuentes": [
+  "Plutarco, 'Vida de Alejandro', 6",
+  "Arriano, 'Anábasis de Alejandro', V, 19"
+ ],
+ "claves": [
+  "caballo",
+  "sombra",
+  "Alejandro",
+  "niño",
+  "ciudad"
+ ],
+ "escenas": [
+  {
+   "texto": "Un caballo tiraba al suelo a todos los jinetes de un rey… hasta que un niño descubrió su secreto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "💥"
+   ],
+   "rotulo": "Indomable",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pasó en Macedonia, hace más de dos mil trescientos años.",
+   "tipo": "fecha",
+   "anio": "344 a.C.",
+   "emojis": [
+    "🏛️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "El rey Filipo quería comprar un caballo enorme y negro, pero nadie conseguía montarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "😤"
+   ],
+   "rotulo": "Bucéfalo",
+   "fondo": "campo",
+   "personajes": [
+    "rey",
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Cuando iban a devolverlo, su hijo de unos doce años dijo que él podía domarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👦",
+    "✋"
+   ],
+   "rotulo": "Alejandro",
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "rey"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Todos se rieron. Pero el niño se había fijado en algo: el caballo se asustaba de su propia sombra.",
+   "tipo": "sello",
+   "emojis": [
+    "🐎",
+    "👤"
+   ],
+   "sello": "SU SOMBRA",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Así que lo giró hacia el sol, para que la sombra quedara detrás y no la viera.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🐎"
+   ],
+   "rotulo": "Hacia el sol",
+   "fondo": "desierto",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El caballo se calmó, y el niño subió y galopó delante de todos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "💨"
+   ],
+   "rotulo": "¡Lo logró!",
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Según Plutarco, su padre le dijo: busca otro reino, porque Macedonia se te queda pequeña.",
+   "tipo": "duda",
+   "emojis": [
+    "👑"
+   ],
+   "sello": "¿LO DIJO?",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Ese niño era Alejandro Magno, y con aquel caballo conquistó medio mundo conocido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "⚔️"
+   ],
+   "rotulo": "Alejandro Magno",
+   "fondo": "desierto",
+   "personajes": [
+    "general",
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Cuando el caballo murió en la India, Alejandro fundó una ciudad con su nombre: Bucéfala.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏙️",
+    "🐎"
+   ],
+   "rotulo": "Bucéfala",
+   "fondo": "ciudad",
+   "personajes": [
+    "general",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

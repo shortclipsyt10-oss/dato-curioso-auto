@@ -1,0 +1,183 @@
+{
+ "id": "152-bummer-y-lazarus-los-perros-de-san-francisco",
+ "titulo": "Dos perros callejeros eran tan famosos que la ciudad los libró de la perrera 🐕🐕",
+ "descripcion": "En el San Francisco de 1860, Bummer y Lazarus cazaban ratas, comían gratis en los bares y salían en los periódicos. Cuando llegó la ley contra los perros sueltos…",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "bummer y lazarus",
+  "san francisco",
+  "perros",
+  "mark twain",
+  "historia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "LIBRES DE LA PERRERA",
+  "emojis": [
+   "🐕",
+   "🐕"
+  ]
+ },
+ "nota_veracidad": "Comprobado por la prensa de San Francisco de 1861-1865: Bummer y Lazarus fueron dos perros callejeros famosos por cazar ratas; se cuenta que Bummer salvó a Lazarus en una pelea y desde entonces iban juntos. Cuando Lazarus fue atrapado por el perrero, la protesta ciudadana hizo que lo soltaran, y la prensa informó de que las autoridades los eximieron de la norma sobre perros sueltos (los detalles exactos de esa exención varían según la fuente). Lazarus murió en 1863 y Bummer en 1865; Mark Twain escribió la nota sobre la muerte de Bummer. La relación con el Emperador Norton es leyenda y no se menciona.",
+ "fuentes": [
+  "Malcolm E. Barker (2001), 'Bummer & Lazarus: San Francisco's Famous Dogs'",
+  "Mark Twain, Territorial Enterprise / Californian (1865)",
+  "Daily Alta California, 1861-1863"
+ ],
+ "claves": [
+  "perros",
+  "ratas",
+  "famosos",
+  "perrera",
+  "Twain"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos perros callejeros se hicieron tan famosos que una ciudad entera los protegió de la perrera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐕"
+   ],
+   "rotulo": "Bummer y Lazarus",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pasó en San Francisco, en plena fiebre del oro.",
+   "tipo": "fecha",
+   "anio": "1861",
+   "emojis": [
+    "🌉"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Un perro llamado Bummer vio a otro perro herido en una pelea… y lo defendió.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🩹"
+   ],
+   "rotulo": "Rescate",
+   "fondo": "pueblo_noche",
+   "accion": "correr"
+  },
+  {
+   "texto": "Desde ese día, Bummer y Lazarus fueron inseparables.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "❤️"
+   ],
+   "rotulo": "Inseparables",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Eran los mejores cazadores de ratas de la ciudad: dicen que una vez cazaron ochenta en veinte minutos.",
+   "tipo": "numero",
+   "valor": "80",
+   "unidad": "ratas",
+   "emojis": [
+    "🐀"
+   ],
+   "rotulo": "En minutos",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Los bares les daban comida gratis y los periódicos contaban sus aventuras.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍖",
+     "Comida gratis"
+    ],
+    [
+     "📰",
+     "En la prensa"
+    ],
+    [
+     "🎭",
+     "Al teatro"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pero la ciudad aprobó una norma para recoger a todos los perros sueltos, y atraparon a Lazarus.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕",
+    "🚓"
+   ],
+   "sello": "¡ATRAPADO!",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "La gente protestó tanto que lo soltaron, y según la prensa, los dos quedaron libres de esa ley.",
+   "tipo": "emoji",
+   "emojis": [
+    "📢",
+    "🙌"
+   ],
+   "rotulo": "¡Libres!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Siguieron paseando por la ciudad como dos vecinos más, durante años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏙️"
+   ],
+   "rotulo": "Vecinos",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y cuando Bummer murió, nada menos que Mark Twain escribió la noticia en el periódico.",
+   "tipo": "emoji",
+   "emojis": [
+    "✍️",
+    "📰"
+   ],
+   "rotulo": "Mark Twain",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

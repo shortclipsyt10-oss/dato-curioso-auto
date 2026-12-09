@@ -1,0 +1,184 @@
+{
+ "id": "157-el-rey-de-las-patatas",
+ "titulo": "Un rey obligó a su país a comer patatas… y todavía le dejan patatas en la tumba 🥔👑",
+ "descripcion": "En 1756, Federico el Grande de Prusia ordenó cultivar patatas. Nadie las quería. Lo que pasó después lo convirtió en 'el rey de las patatas'.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#comida",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "federico el grande",
+  "patatas",
+  "prusia",
+  "historia",
+  "comida"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "EL REY DE LAS PATATAS",
+  "emojis": [
+   "🥔",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 24 de marzo de 1756 Federico II de Prusia firmó el 'Kartoffelbefehl', una circular que ordenaba a los funcionarios fomentar el cultivo de la patata, y la impulsó durante años para combatir las hambrunas. La historia del campo real vigilado para que la gente robara patatas es una leyenda popular sin documento que la respalde (también se cuenta de Parmentier en Francia), por eso va con 'se cuenta' y escena de duda. También es cierto que hoy los visitantes dejan patatas sobre su tumba en Sanssouci, Potsdam.",
+ "fuentes": [
+  "Kartoffelbefehl de Federico II, 24 de marzo de 1756 (Geheimes Staatsarchiv Preußischer Kulturbesitz)",
+  "Stiftung Preußische Schlösser und Gärten: tumba de Federico el Grande en Sanssouci"
+ ],
+ "claves": [
+  "patatas",
+  "rey",
+  "Federico",
+  "tumba",
+  "guardias"
+ ],
+ "escenas": [
+  {
+   "texto": "Un rey obligó a su país a cultivar patatas… y hoy la gente todavía le deja patatas en su tumba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "👑"
+   ],
+   "rotulo": "El rey de las patatas",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Era Federico el Grande, rey de Prusia, y en mil setecientos cincuenta y seis firmó una orden muy rara.",
+   "tipo": "fecha",
+   "anio": "1756",
+   "emojis": [
+    "📜"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Todo el mundo debía plantar patatas, para que nunca más faltara comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🥔"
+   ],
+   "rotulo": "La orden",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Pero los campesinos no querían: decían que no sabían a nada y que ni los perros se las comían.",
+   "tipo": "sello",
+   "emojis": [
+    "🥔",
+    "🐕"
+   ],
+   "sello": "¡PUAJ!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Se cuenta que el rey tuvo una idea astuta: plantó un campo de patatas reales y lo puso bajo vigilancia.",
+   "tipo": "duda",
+   "emojis": [
+    "💂"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Los guardias tenían orden de vigilar… pero no demasiado.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "😴"
+   ],
+   "rotulo": "Vigilancia floja",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Si el rey las protegía tanto, pensaron los campesinos, debían de ser valiosas. Y empezaron a robarlas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "🤫"
+   ],
+   "rotulo": "¡A robarlas!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Leyenda o no, la orden funcionó: las patatas salvaron a Prusia de muchas hambrunas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "😋"
+   ],
+   "rotulo": "Salvados",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy su tumba está en el palacio de Sanssouci, en Alemania.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇩🇪",
+    "🏰"
+   ],
+   "rotulo": "Sanssouci",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y los visitantes no le dejan flores: le dejan patatas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "🥔",
+    "🥔"
+   ],
+   "rotulo": "Patatas, no flores",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

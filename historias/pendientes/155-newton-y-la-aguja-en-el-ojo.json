@@ -1,0 +1,172 @@
+{
+ "id": "155-newton-y-la-aguja-en-el-ojo",
+ "titulo": "Isaac Newton se metió una aguja en el ojo… para entender los colores 🪡👁️",
+ "descripcion": "Antes de explicar la luz y los colores, el joven Newton hizo un experimento que hoy nadie repetiría: consigo mismo, y en su propio ojo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "isaac newton",
+  "óptica",
+  "experimento",
+  "ojo",
+  "ciencia"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "UNA AGUJA EN EL OJO",
+  "emojis": [
+   "🪡",
+   "👁️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en un cuaderno de hacia 1666 (Cambridge University Library, MS Add. 3975) Newton describe que se introdujo un 'bodkin' (aguja gruesa de punta roma) entre el ojo y el hueso, lo más cerca posible de la parte posterior, y al presionar vio círculos de colores. También cuenta que miró al sol con un ojo en un espejo y tardó días en recuperarse. No sufrió daños permanentes. Sus estudios de óptica culminaron en 'Opticks' (1704). La narración advierte de que no debe imitarse.",
+ "fuentes": [
+  "Isaac Newton, cuaderno 'Of Colours', c. 1666, Cambridge University Library MS Add. 3975",
+  "Cambridge Digital Library: Newton Papers"
+ ],
+ "claves": [
+  "aguja",
+  "ojo",
+  "Newton",
+  "colores",
+  "luz"
+ ],
+ "escenas": [
+  {
+   "texto": "Isaac Newton se metió una aguja en el ojo, a propósito, para entender los colores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪡",
+    "👁️"
+   ],
+   "rotulo": "Newton",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Fue en Inglaterra, cuando Newton tenía solo veintitrés años.",
+   "tipo": "fecha",
+   "anio": "1666",
+   "emojis": [
+    "🇬🇧"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Estaba obsesionado con una pregunta: ¿los colores están en la luz o dentro de nuestros ojos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌈",
+    "👁️"
+   ]
+  },
+  {
+   "texto": "Y decidió comprobarlo de la forma más directa posible: con su propio ojo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "👁️"
+   ],
+   "rotulo": "Él mismo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cogió una aguja gruesa, sin punta, y la deslizó entre el ojo y el hueso.",
+   "tipo": "sello",
+   "emojis": [
+    "🪡"
+   ],
+   "sello": "NO LO INTENTES",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Al apretar, vio aparecer círculos de colores, y lo apuntó todo en su cuaderno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌈",
+    "📓"
+   ],
+   "rotulo": "Círculos de colores",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Otro día miró al sol en un espejo tanto rato que tuvo que pasar días encerrado a oscuras.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🪞"
+   ],
+   "rotulo": "Días a oscuras",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Por suerte, sus ojos se recuperaron del todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "👀"
+   ],
+   "rotulo": "Ileso",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Y con prismas demostró algo enorme: la luz blanca es la mezcla de todos los colores del arcoíris.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔺",
+    "🌈"
+   ],
+   "rotulo": "La luz blanca",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ese cuaderno con su experimento todavía se guarda en la Universidad de Cambridge.",
+   "tipo": "emoji",
+   "emojis": [
+    "📓",
+    "🏛️"
+   ],
+   "rotulo": "Cambridge",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

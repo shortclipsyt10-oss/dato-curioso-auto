@@ -1,0 +1,185 @@
+{
+ "id": "154-el-robo-de-la-mona-lisa",
+ "titulo": "Robaron la Mona Lisa… y Picasso acabó siendo sospechoso 🖼️🕵️",
+ "descripcion": "En 1911 la Mona Lisa desapareció del Louvre y nadie se dio cuenta en un día entero. La policía llegó a interrogar a Picasso. Y el robo la hizo el cuadro más famoso del mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#arte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "mona lisa",
+  "louvre",
+  "picasso",
+  "robo",
+  "1911"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "PICASSO, ¿SOSPECHOSO?",
+  "emojis": [
+   "🖼️",
+   "🕵️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 21 de agosto de 1911 Vincenzo Peruggia, un italiano que había trabajado en el Louvre, sacó la Mona Lisa escondida bajo su bata. Nadie notó la ausencia hasta el día siguiente; el museo cerró una semana. El poeta Guillaume Apollinaire fue detenido varios días y Pablo Picasso fue interrogado por su relación con un ladrón de estatuillas del Louvre; ambos fueron liberados. Peruggia guardó el cuadro en su piso de París más de dos años y fue detenido en Florencia en diciembre de 1913 al intentar venderlo. Los historiadores coinciden en que el robo disparó la fama del cuadro.",
+ "fuentes": [
+  "Noah Charney (2011), 'The Thefts of the Mona Lisa'",
+  "Smithsonian Magazine (2011): 'Why the Mona Lisa became so famous'",
+  "Musée du Louvre, historia de la Joconde"
+ ],
+ "claves": [
+  "robo",
+  "Mona Lisa",
+  "Picasso",
+  "sospechoso",
+  "famosa"
+ ],
+ "escenas": [
+  {
+   "texto": "Un día robaron la Mona Lisa… y la policía acabó interrogando a Pablo Picasso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "🕵️"
+   ],
+   "rotulo": "¡Robada!",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Fue un lunes de agosto en el museo del Louvre, en París.",
+   "tipo": "fecha",
+   "anio": "1911",
+   "emojis": [
+    "🇫🇷"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un trabajador del museo descolgó el cuadro, lo escondió bajo su bata y salió por la puerta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥼",
+    "🚪"
+   ],
+   "rotulo": "Bajo la bata",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Lo increíble es que nadie se dio cuenta hasta el día siguiente.",
+   "tipo": "numero",
+   "valor": "24",
+   "unidad": "horas",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "Sin notarlo",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "El museo cerró una semana y la policía buscó por todo París.",
+   "tipo": "sello",
+   "emojis": [
+    "🚓",
+    "🔍"
+   ],
+   "sello": "CERRADO",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "oficial"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Detuvieron al poeta Apollinaire, y llamaron a declarar a su amigo, un joven pintor llamado Picasso.",
+   "tipo": "versus",
+   "emojis": [
+    "✍️",
+    "🎨"
+   ],
+   "rotulos": [
+    "Apollinaire",
+    "Picasso"
+   ],
+   "rotulo": "Sospechosos",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Los dos eran inocentes, y los soltaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "✅"
+   ],
+   "rotulo": "Inocentes",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Mientras tanto, miles de personas hacían cola para ver… el hueco vacío en la pared.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "👀"
+   ],
+   "rotulo": "El hueco",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Dos años después, el ladrón intentó venderla en Florencia y lo atraparon.",
+   "tipo": "fecha",
+   "anio": "1913",
+   "emojis": [
+    "🇮🇹"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "La Mona Lisa volvió al Louvre convertida en el cuadro más famoso del mundo, gracias a su robo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "⭐"
+   ],
+   "rotulo": "La más famosa",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

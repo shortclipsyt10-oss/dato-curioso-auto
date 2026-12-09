@@ -1,0 +1,188 @@
+{
+ "id": "150-la-lechuza-de-florence-nightingale",
+ "titulo": "La enfermera más famosa de la historia llevaba una lechuza en el bolsillo 🦉👩‍⚕️",
+ "descripcion": "Florence Nightingale rescató a una cría de lechuza en Atenas. La llamó Atenea y la llevó a todas partes… en el bolsillo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "florence nightingale",
+  "lechuza",
+  "atenea",
+  "enfermería",
+  "historia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "UNA LECHUZA EN EL BOLSILLO",
+  "emojis": [
+   "🦉",
+   "👩‍⚕️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1850 Florence Nightingale rescató en Atenas a una cría de mochuelo (Athene noctua) que unos niños estaban maltratando. La llamó Atenea, la llevaba en el bolsillo y la tuvo hasta 1854. Murió poco antes de que Nightingale partiera a la guerra de Crimea; la hizo disecar y hoy se exhibe en el Florence Nightingale Museum de Londres. Su hermana Parthenope escribió un librito sobre ella. Que la muerte del ave retrasara su viaje lo cuentan algunas biografías, por eso no se afirma.",
+ "fuentes": [
+  "Florence Nightingale Museum, Londres: 'Athena the owl'",
+  "Mark Bostridge (2008), 'Florence Nightingale: The Woman and Her Legend'"
+ ],
+ "claves": [
+  "lechuza",
+  "bolsillo",
+  "Atenea",
+  "Florence",
+  "enfermera"
+ ],
+ "escenas": [
+  {
+   "texto": "La enfermera más famosa de la historia iba a todas partes con una lechuza en el bolsillo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦉",
+    "👜"
+   ],
+   "rotulo": "Atenea",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Se llamaba Florence Nightingale y en mil ochocientos cincuenta viajó a Grecia.",
+   "tipo": "fecha",
+   "anio": "1850",
+   "emojis": [
+    "🇬🇷"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En Atenas vio a unos niños molestando a una cría de lechuza caída del nido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐣",
+    "😟"
+   ],
+   "rotulo": "En peligro",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "nino",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Florence se la compró por unas monedas y se la llevó con ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "🦉"
+   ],
+   "rotulo": "Rescatada",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La llamó Atenea, como la diosa griega de la sabiduría, cuyo símbolo era justo una lechuza.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🦉"
+   ],
+   "rotulo": "Atenea",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Atenea viajaba en su bolsillo, comía de su mano y hacía reverencias a las visitas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "👜",
+     "En el bolsillo"
+    ],
+    [
+     "🖐️",
+     "Comía de su mano"
+    ],
+    [
+     "🙇",
+     "Saludaba"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Eso sí, tenía mal genio: picaba a casi todo el mundo menos a Florence.",
+   "tipo": "sello",
+   "emojis": [
+    "😠"
+   ],
+   "sello": "¡CUIDADO!",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Cuatro años después, Florence se preparaba para ir a cuidar soldados heridos en la guerra de Crimea.",
+   "tipo": "fecha",
+   "anio": "1854",
+   "emojis": [
+    "🩺"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Atenea murió justo antes del viaje, y algunos biógrafos cuentan que Florence lloró y retrasó la partida.",
+   "tipo": "duda",
+   "emojis": [
+    "😢"
+   ],
+   "sello": "¿RETRASÓ EL VIAJE?",
+   "fondo": "noche",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y Atenea sigue con ella: está conservada en su museo de Londres, donde la visita la gente.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🦉"
+   ],
+   "rotulo": "Londres",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
