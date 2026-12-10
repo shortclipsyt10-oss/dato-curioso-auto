@@ -1,0 +1,170 @@
+{
+ "id": "158-los-sapos-de-australia",
+ "titulo": "Trajeron 102 sapos para salvar las cosechas… y hoy hay más de 200 millones 🐸",
+ "descripcion": "En 1935, Australia soltó sapos para acabar con una plaga de escarabajos. Los sapos tenían otros planes.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#australia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sapo de caña",
+  "australia",
+  "plaga",
+  "animales",
+  "historia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "102 SAPOS → 200 MILLONES",
+  "emojis": [
+   "🐸",
+   "🇦🇺"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en junio de 1935 llegaron a Gordonvale (Queensland) 102 sapos de caña traídos de Hawái para controlar el escarabajo de la caña; se criaron y se soltaron unos 2.400 ese mismo año. No controlaron la plaga (el escarabajo vive en la parte alta de la caña) y hoy se estiman más de 200 millones repartidos por el norte de Australia. Son tóxicos para muchos depredadores nativos.",
+ "fuentes": [
+  "National Museum of Australia, 'Defining Moments: Introduction of cane toads'",
+  "Queensland Government, Business Queensland: Cane toad",
+  "WWF Australia, '10 facts about cane toads'"
+ ],
+ "claves": [
+  "sapos",
+  "102",
+  "200 millones",
+  "escarabajos",
+  "Australia"
+ ],
+ "escenas": [
+  {
+   "texto": "En Australia soltaron ciento dos sapos para salvar una cosecha… y hoy hay más de doscientos millones.",
+   "tipo": "numero",
+   "valor": "200.000.000",
+   "unidad": "sapos",
+   "emojis": [
+    "🐸"
+   ],
+   "rotulo": "De 102 a 200 millones",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pasó en mil novecientos treinta y cinco, en los campos de caña de azúcar de Queensland.",
+   "tipo": "fecha",
+   "anio": "1935",
+   "emojis": [
+    "🌾"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Un escarabajo se estaba comiendo las raíces de la caña y los granjeros no sabían cómo pararlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪲",
+    "🌾"
+   ],
+   "rotulo": "La plaga",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los científicos tuvieron una idea: traer desde Hawái unos sapos enormes que comían insectos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐸",
+    "✈️"
+   ],
+   "rotulo": "El plan",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Llegaron ciento dos sapos. Los criaron, y ese mismo año soltaron unos dos mil cuatrocientos.",
+   "tipo": "numero",
+   "valor": "2.400",
+   "unidad": "sapos sueltos",
+   "emojis": [
+    "🐸"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "cientifico",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Pero había un problema: el escarabajo vivía en lo alto de la caña… y los sapos no sabían trepar.",
+   "tipo": "sello",
+   "emojis": [
+    "🐸",
+    "🪲"
+   ],
+   "sello": "¡FALLO!",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Así que los sapos ignoraron la plaga y se dedicaron a comer todo lo demás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐸",
+    "😋"
+   ],
+   "rotulo": "Cambio de menú",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y empezaron a tener crías. Muchísimas: una hembra puede poner miles de huevos de una vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "🐸",
+    "🐸"
+   ],
+   "rotulo": "Miles de huevos",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Hoy ocupan casi todo el norte de Australia y siguen avanzando cada año.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🐸"
+   ],
+   "rotulo": "Imparables",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Y los escarabajos de la caña? Siguen ahí, tan tranquilos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪲",
+    "😎"
+   ],
+   "rotulo": "Ganaron ellos",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

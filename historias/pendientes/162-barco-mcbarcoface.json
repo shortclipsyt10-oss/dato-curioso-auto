@@ -1,0 +1,169 @@
+{
+ "id": "162-barco-mcbarcoface",
+ "titulo": "Dejaron que internet eligiera el nombre de un barco… y ganó «Boaty McBoatface» 🚢🗳️",
+ "descripcion": "En 2016, el Reino Unido pidió ideas para bautizar su nuevo barco polar. Internet respondió como era de esperar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#internet",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "boaty mcboatface",
+  "votación",
+  "barco polar",
+  "reino unido",
+  "ciencia"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "BOATY McBOATFACE",
+  "emojis": [
+   "🚢",
+   "🗳️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 2016 el Natural Environment Research Council (NERC) abrió la votación #NameOurShip para su nuevo buque polar; ganó 'Boaty McBoatface' con más de 124.000 votos. El barco se llamó RRS Sir David Attenborough y el nombre ganador pasó a un submarino robot, que en su primera misión (2017) recogió datos sobre corrientes profundas cerca de la Antártida.",
+ "fuentes": [
+  "NERC / British Antarctic Survey (2016), anuncio del nombre RRS Sir David Attenborough",
+  "BBC News (2016), 'Boaty McBoatface: Polar ship named after Attenborough'",
+  "PNAS (2019), Garabato et al., resultados de la misión de Boaty McBoatface"
+ ],
+ "claves": [
+  "barco",
+  "internet",
+  "votos",
+  "submarino",
+  "Boaty"
+ ],
+ "escenas": [
+  {
+   "texto": "El gobierno británico dejó que internet eligiera el nombre de un barco… y ganó Boaty McBoatface.",
+   "tipo": "sello",
+   "emojis": [
+    "🚢",
+    "🗳️"
+   ],
+   "sello": "¡GANADOR!",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Fue en dos mil dieciséis. Iban a estrenar un barco polar de casi doscientos millones de libras.",
+   "tipo": "fecha",
+   "anio": "2016",
+   "emojis": [
+    "🚢"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Para que la gente se ilusionara, abrieron una votación en internet: proponed nombres.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "🗳️"
+   ],
+   "rotulo": "Votación abierta",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Alguien propuso, de broma, Boaty McBoatface. Algo así como Barquito Cara de Barco.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "🚢"
+   ],
+   "rotulo": "Una broma",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ganó por goleada, con más de ciento veinticuatro mil votos.",
+   "tipo": "numero",
+   "valor": "124.109",
+   "unidad": "votos",
+   "emojis": [
+    "🗳️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los responsables entraron en pánico: ¿un barco científico serio con ese nombre?",
+   "tipo": "emoji",
+   "emojis": [
+    "😱",
+    "🚢"
+   ],
+   "rotulo": "Pánico",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "oficial"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Al final, el barco se llamó Sir David Attenborough, como el famoso naturalista.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🐧"
+   ],
+   "rotulo": "Nombre serio",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pero buscaron un premio de consolación: un pequeño submarino robot sí se llamaría Boaty McBoatface.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤖",
+    "🌊"
+   ],
+   "rotulo": "Boaty existe",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Y Boaty no se quedó en broma: bajó a las aguas heladas de la Antártida y trajo datos nuevos sobre el océano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤖",
+    "🧊"
+   ],
+   "rotulo": "Misión cumplida",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Internet ganó, y la ciencia también.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏆",
+    "🔬"
+   ],
+   "rotulo": "Todos ganan",
+   "fondo": "mar",
+   "personajes": [
+    "cientifico",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "164-los-arboles-de-la-luna",
+ "titulo": "Un astronauta llevó semillas a la Luna… y luego nadie sabía dónde las plantaron 🌱🌕",
+ "descripcion": "En 1971, cientos de semillas dieron vueltas a la Luna. Se convirtieron en árboles… y se perdió su pista.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#naturaleza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "árboles lunares",
+  "apolo 14",
+  "stuart roosa",
+  "nasa",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "ÁRBOLES DE LA LUNA",
+  "emojis": [
+   "🌳",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en el Apolo 14 (1971) Stuart Roosa, antiguo bombero forestal, llevó unas 500 semillas de cinco especies de árbol en la órbita de la Luna (no bajaron a la superficie). El bote se abrió en la descontaminación y las semillas se mezclaron, pero muchas germinaron. Se plantaron por EE. UU. hacia 1976 y nadie llevó registro; desde 1996 la NASA intenta localizarlos tras la pregunta de una maestra.",
+ "fuentes": [
+  "NASA, National Space Science Data Center: 'The Moon Trees'",
+  "US Forest Service: Apollo 14 Moon Trees",
+  "NASA (2016), 'Moon Trees' 45th anniversary"
+ ],
+ "claves": [
+  "semillas",
+  "Luna",
+  "árboles",
+  "quinientas",
+  "perdidos"
+ ],
+ "escenas": [
+  {
+   "texto": "Un astronauta llevó semillas hasta la Luna… y después nadie sabía dónde se habían plantado los árboles.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🌕"
+   ],
+   "rotulo": "Árboles lunares",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Fue en mil novecientos setenta y uno, en la misión Apolo catorce.",
+   "tipo": "fecha",
+   "anio": "1971",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "El astronauta Stuart Roosa había sido bombero forestal, y quería hacer algo por los bosques.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "🌲"
+   ],
+   "rotulo": "Stuart Roosa",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Así que se llevó unas quinientas semillas de árbol, que dieron vueltas alrededor de la Luna.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "semillas",
+   "emojis": [
+    "🌰"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Al volver, el bote se abrió y las semillas se mezclaron. Pensaron que se habían estropeado.",
+   "tipo": "sello",
+   "emojis": [
+    "🌰",
+    "😱"
+   ],
+   "sello": "¡UPS!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero muchas brotaron, y los arbolitos se repartieron por todo el país.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🌳"
+   ],
+   "rotulo": "¡Brotaron!",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se plantaron en parques, colegios y jardines… y nadie apuntó dónde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏫",
+    "❓"
+   ],
+   "rotulo": "Sin apuntar",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Veinte años después, una maestra escribió a la NASA preguntando por el árbol de su colegio.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🌳"
+   ],
+   "rotulo": "Una pregunta",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así empezó la búsqueda, y la NASA ha ido encontrando muchos de esos árboles lunares.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🌳"
+   ],
+   "rotulo": "Buscando árboles",
+   "fondo": "campo",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Quizá pasas junto a uno sin saber que dio vueltas a la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🌕"
+   ],
+   "rotulo": "¿Cerca de ti?",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

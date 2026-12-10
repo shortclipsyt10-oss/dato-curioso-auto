@@ -1,0 +1,177 @@
+{
+ "id": "161-darwin-y-las-tortugas",
+ "titulo": "Darwin se subía a tortugas gigantes… y le costaba no caerse 🐢🎩",
+ "descripcion": "En las Galápagos, el joven Charles Darwin no solo estudió tortugas gigantes: también intentó montarlas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#darwin",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "darwin",
+  "tortugas gigantes",
+  "galápagos",
+  "harriet",
+  "ciencia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "DARWIN MONTABA TORTUGAS",
+  "emojis": [
+   "🐢",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 'El viaje del Beagle' Darwin cuenta que en las Galápagos (1835) se subía con frecuencia al caparazón de las tortugas gigantes, les daba unos golpecitos y echaban a andar, pero le costaba mantener el equilibrio. La tripulación se llevó tortugas a bordo como comida. Harriet murió en 2006 en el zoo de Australia con unos 175 años; la idea de que la recogiera Darwin es dudosa (análisis genéticos la sitúan en una isla que él no visitó), por eso va con 'dicen' y escena de duda.",
+ "fuentes": [
+  "Darwin, C. (1839), El viaje del Beagle, capítulo XVII",
+  "Darwin Correspondence Project, Universidad de Cambridge",
+  "BBC News (2006), 'Darwin's tortoise dies aged 175'"
+ ],
+ "claves": [
+  "Darwin",
+  "tortugas",
+  "Galápagos",
+  "equilibrio",
+  "Harriet"
+ ],
+ "escenas": [
+  {
+   "texto": "Charles Darwin, el científico más famoso de la evolución, se subía a tortugas gigantes como si fueran caballos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🎩"
+   ],
+   "rotulo": "Darwin, jinete",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Fue en mil ochocientos treinta y cinco, en las islas Galápagos.",
+   "tipo": "fecha",
+   "anio": "1835",
+   "emojis": [
+    "🏝️"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Darwin tenía veintiséis años y viajaba en un barco llamado Beagle.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛵",
+    "🧭"
+   ],
+   "rotulo": "El Beagle",
+   "fondo": "mar",
+   "personajes": [
+    "cientifico",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "En las islas encontró tortugas enormes, que pesaban más que un hombre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "⚖️"
+   ],
+   "rotulo": "Gigantes",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y él mismo lo dejó escrito: se subía a su caparazón y les daba unos golpecitos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "✋"
+   ],
+   "rotulo": "Toc, toc",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las tortugas se levantaban y echaban a andar… con Darwin encima.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🚶"
+   ],
+   "rotulo": "¡Arre!",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Eso sí, confesó que le costaba muchísimo no caerse.",
+   "tipo": "sello",
+   "emojis": [
+    "🐢",
+    "😅"
+   ],
+   "sello": "¡CUIDADO!",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero aquellas tortugas le ayudaron a pensar en cómo cambian los animales con el tiempo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🐢"
+   ],
+   "rotulo": "Una gran idea",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Y dicen que una tortuga de ese viaje, Harriet, vivió hasta dos mil seis, con unos ciento setenta y cinco años.",
+   "tipo": "duda",
+   "emojis": [
+    "🐢",
+    "🎂"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Lo de Darwin es dudoso… pero sus ciento setenta y cinco años, no.",
+   "tipo": "numero",
+   "valor": "175",
+   "unidad": "años",
+   "emojis": [
+    "🐢"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

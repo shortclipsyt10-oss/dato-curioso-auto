@@ -1,0 +1,193 @@
+{
+ "id": "163-el-cientifico-que-queria-comerse-todo",
+ "titulo": "Describió el primer dinosaurio… y quería probar todos los animales del mundo 🦖🍽️",
+ "descripcion": "William Buckland fue un gran geólogo del siglo XIX. Y también el comensal más raro de Inglaterra.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "william buckland",
+  "megalosaurio",
+  "dinosaurios",
+  "comida rara",
+  "ciencia"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "QUERÍA COMERSE TODO",
+  "emojis": [
+   "🦖",
+   "🍽️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: William Buckland (1784-1856), geólogo de Oxford, describió en 1824 el Megalosaurus, el primer dinosaurio con nombre científico. Varios contemporáneos y su hijo Frank cuentan que quería probar todo el reino animal (ratones, cocodrilo, pantera…) y que decía que lo peor eran el topo y la mosca azul. Lo del corazón de Luis XIV viene de las memorias de Augustus Hare y no se puede comprobar, por eso va con 'según se cuenta' y escena de duda.",
+ "fuentes": [
+  "Buckland, W. (1824), 'Notice on the Megalosaurus or great Fossil Lizard of Stonesfield', Transactions of the Geological Society",
+  "Museum of the History of Science, Oxford: 'Eccentric Eating'",
+  "Hare, A. (1896), The Story of My Life"
+ ],
+ "claves": [
+  "dinosaurio",
+  "Buckland",
+  "ratones",
+  "corazón",
+  "rey"
+ ],
+ "escenas": [
+  {
+   "texto": "El hombre que describió el primer dinosaurio tenía otra obsesión: probar todos los animales del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦖",
+    "🍽️"
+   ],
+   "rotulo": "Un sabio muy raro",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Se llamaba William Buckland, y en mil ochocientos veinticuatro le puso nombre al Megalosaurio.",
+   "tipo": "fecha",
+   "anio": "1824",
+   "emojis": [
+    "🦴"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era profesor en Oxford. Pero sus cenas eran famosas por otra cosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎓",
+    "🍴"
+   ],
+   "rotulo": "Oxford",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico",
+    "gente"
+   ]
+  },
+  {
+   "texto": "En su mesa se servían ratones en tostada, cocodrilo, y hasta pantera.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐭",
+     "Ratón en tostada"
+    ],
+    [
+     "🐊",
+     "Cocodrilo"
+    ],
+    [
+     "🐆",
+     "Pantera"
+    ]
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Sus invitados no sabían nunca qué iban a comer.",
+   "tipo": "emoji",
+   "emojis": [
+    "😬",
+    "🍽️"
+   ],
+   "rotulo": "¿Qué es esto?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Él mismo decía que lo peor que había probado era el topo… y la mosca azul.",
+   "tipo": "versus",
+   "emojis": [
+    "🐀",
+    "🪰"
+   ],
+   "rotulos": [
+    "Topo",
+    "Mosca"
+   ],
+   "rotulo": "Lo peor",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y según se cuenta, un día le enseñaron el corazón de un rey de Francia, guardado en una cajita.",
+   "tipo": "duda",
+   "emojis": [
+    "👑",
+    "📦"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Dicen que dijo: he comido cosas raras, pero nunca el corazón de un rey. Y se lo comió.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "👑"
+   ],
+   "rotulo": "¡Glup!",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Nadie sabe si pasó de verdad. Pero lo de sus cenas sí está documentado.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "✅"
+   ],
+   "rotulo": "Esto sí es real",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Un gran científico… con el estómago más valiente de Inglaterra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦖",
+    "😋"
+   ],
+   "rotulo": "Valiente",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

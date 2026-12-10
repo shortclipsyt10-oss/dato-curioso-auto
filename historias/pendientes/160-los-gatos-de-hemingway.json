@@ -1,0 +1,173 @@
+{
+ "id": "160-los-gatos-de-hemingway",
+ "titulo": "Los gatos de Hemingway acabaron en un juicio… contra el gobierno de EE. UU. 🐈⚖️",
+ "descripcion": "Un capitán le regaló a Hemingway un gato con seis dedos. Décadas después, sus descendientes llegaron a los tribunales.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#gatos",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hemingway",
+  "gatos polidáctilos",
+  "key west",
+  "juicio",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "GATOS EN JUICIO",
+  "emojis": [
+   "🐈",
+   "⚖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en la casa-museo de Hemingway en Key West viven unos 60 gatos, muchos polidáctilos (con dedos de más). Desde 2003 el Departamento de Agricultura de EE. UU. exigió al museo una licencia de exhibidor de animales; el museo recurrió y en 2012 un tribunal federal de apelaciones dio la razón al gobierno, así que el museo cumplió las normas y los gatos siguieron allí. Que la gata original, Snow White, fuera un regalo de un capitán de barco es la versión que cuenta el museo; por eso se dice 'según el museo'.",
+ "fuentes": [
+  "Hemingway Home & Museum v. USDA, Tribunal de Apelaciones del 11.º Circuito (2012)",
+  "NBC News (2012), 'Cat fight pits government against Hemingway museum'",
+  "ABA Journal (2012), 'Hemingway cat descendants are regulated by federal law'"
+ ],
+ "claves": [
+  "gatos",
+  "Hemingway",
+  "seis dedos",
+  "juicio",
+  "gobierno"
+ ],
+ "escenas": [
+  {
+   "texto": "Los gatos del escritor Ernest Hemingway acabaron en un juicio contra el gobierno de Estados Unidos.",
+   "tipo": "versus",
+   "emojis": [
+    "🐈",
+    "🏛️"
+   ],
+   "rotulos": [
+    "Gatos",
+    "Gobierno"
+   ],
+   "rotulo": "El juicio más raro",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Según su museo, todo empezó en los años treinta, cuando un capitán de barco le regaló una gata blanca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "⚓"
+   ],
+   "rotulo": "Un regalo",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La gata tenía algo especial: seis dedos en las patas.",
+   "tipo": "numero",
+   "valor": "6",
+   "unidad": "dedos",
+   "emojis": [
+    "🐾"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Hemingway vivía en Key West, en Florida, y su casa se llenó de gatos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🐈",
+    "🐈"
+   ],
+   "rotulo": "Key West",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Hoy esa casa es un museo, y allí viven unos sesenta gatos, muchos con dedos de más.",
+   "tipo": "numero",
+   "valor": "60",
+   "unidad": "gatos",
+   "emojis": [
+    "🐈"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero en dos mil tres, el gobierno dijo que eso era exhibir animales y que necesitaban una licencia.",
+   "tipo": "emoji",
+   "emojis": [
+    "📋",
+    "🐈"
+   ],
+   "rotulo": "¿Licencia para gatos?",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El museo se negó, y el caso llegó a un tribunal federal.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "🐈"
+   ],
+   "rotulo": "A juicio",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "En dos mil doce, los jueces le dieron la razón al gobierno.",
+   "tipo": "fecha",
+   "anio": "2012",
+   "emojis": [
+    "⚖️"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Pero los gatos ganaron igual: el museo cumplió las normas, y ellos siguen paseando por la casa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "😺"
+   ],
+   "rotulo": "Siguen en casa",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y cada uno tiene nombre de famoso, como Marilyn o Charles Chaplin.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "⭐"
+   ],
+   "rotulo": "Gatos famosos",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

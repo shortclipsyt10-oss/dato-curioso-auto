@@ -1,0 +1,184 @@
+{
+ "id": "165-el-helado-de-mpemba",
+ "titulo": "Se rieron de él por decir que el agua caliente se congela antes… y acabó publicado 🍦🧊",
+ "descripcion": "En 1963, un estudiante de Tanzania hizo helado con prisas y vio algo que nadie le creyó.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "efecto mpemba",
+  "erasto mpemba",
+  "helado",
+  "física",
+  "ciencia"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿CALIENTE SE CONGELA ANTES?",
+  "emojis": [
+   "🍦",
+   "🧊"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Erasto Mpemba, estudiante en Tanganica (hoy Tanzania), observó en 1963 que su mezcla de helado caliente se congelaba antes que la fría; su profesor lo descartó y años después el físico Denis Osborne lo probó con él y publicaron juntos en Physics Education (1969). Aristóteles, Bacon y Descartes ya mencionaron algo parecido. Hoy el 'efecto Mpemba' sigue discutido: depende de las condiciones y algunos experimentos no lo reproducen, por eso va con escena de duda.",
+ "fuentes": [
+  "Mpemba, E. B. y Osborne, D. G. (1969), 'Cool?', Physics Education 4, 172",
+  "Burridge, H. C. y Linden, P. F. (2016), Scientific Reports 6, 37665",
+  "Aristóteles, Meteorológica, libro I"
+ ],
+ "claves": [
+  "helado",
+  "caliente",
+  "congela",
+  "Mpemba",
+  "se rieron"
+ ],
+ "escenas": [
+  {
+   "texto": "Un estudiante dijo que el agua caliente se congela antes que la fría. Se rieron de él… y acabó publicado.",
+   "tipo": "versus",
+   "emojis": [
+    "🔥",
+    "🧊"
+   ],
+   "rotulos": [
+    "Caliente",
+    "Fría"
+   ],
+   "rotulo": "¿Cuál gana?",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Se llamaba Erasto Mpemba, y en mil novecientos sesenta y tres estudiaba en Tanzania.",
+   "tipo": "fecha",
+   "anio": "1963",
+   "emojis": [
+    "🏫"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "En clase de cocina hacían helado. Había que dejar enfriar la leche antes de meterla al congelador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "🍦"
+   ],
+   "rotulo": "Clase de helado",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Él tenía prisa, y metió su mezcla todavía caliente.",
+   "tipo": "emoji",
+   "emojis": [
+    "♨️",
+    "🥛"
+   ],
+   "rotulo": "Con prisa",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Para su sorpresa, su helado se congeló antes que el de los demás.",
+   "tipo": "sello",
+   "emojis": [
+    "🍦",
+    "😮"
+   ],
+   "sello": "¡PRIMERO!",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se lo contó al profesor, y este le dijo que eso era la física de Mpemba, no la de verdad. Todos se rieron.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "👨‍🏫"
+   ],
+   "rotulo": "Risas en clase",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano",
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero años después, un físico visitó su escuela, le escuchó, y lo probó en el laboratorio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🧊"
+   ],
+   "rotulo": "A probarlo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Funcionó. En mil novecientos sesenta y nueve publicaron juntos un artículo científico.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "🏆"
+   ],
+   "rotulo": "¡Publicado!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy se llama efecto Mpemba. Eso sí, los científicos todavía discuten cuándo pasa y por qué.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔",
+    "🧊"
+   ],
+   "sello": "¿DISCUTIDO?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Lo curioso es que Aristóteles ya había escrito algo parecido hace más de dos mil años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "📜"
+   ],
+   "rotulo": "Aristóteles ya lo dijo",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

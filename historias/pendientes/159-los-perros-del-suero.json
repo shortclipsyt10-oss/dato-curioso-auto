@@ -1,0 +1,173 @@
+{
+ "id": "159-los-perros-del-suero",
+ "titulo": "Unos perros cruzaron 1.000 km de hielo en 5 días… para salvar a un pueblo entero 🐕❄️",
+ "descripcion": "En 1925, un pueblo de Alaska se quedó sin medicina en pleno invierno. Solo podían salvarlo los perros de trineo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "balto",
+  "togo",
+  "alaska",
+  "perros de trineo",
+  "historia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "1.000 KM EN 5 DÍAS",
+  "emojis": [
+   "🐕",
+   "🛷"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en enero de 1925 un brote de difteria amenazó a Nome (Alaska). El suero llegó en tren a Nenana y desde allí 20 conductores y unos 150 perros lo llevaron en relevos 674 millas (unos 1.085 km) en cinco días y medio, con temperaturas cercanas a -40 °C. Togo, con Leonhard Seppala, hizo el tramo más largo; Balto, con Gunnar Kaasen, el último. La estatua de Balto se inauguró en Central Park en diciembre de 1925.",
+ "fuentes": [
+  "National Park Service, 'The Serum Run of 1925'",
+  "Salisbury, G. y L. (2003), The Cruelest Miles",
+  "Central Park Conservancy: Balto statue"
+ ],
+ "claves": [
+  "perros",
+  "mil kilómetros",
+  "Balto",
+  "Togo",
+  "medicina"
+ ],
+ "escenas": [
+  {
+   "texto": "Unos perros de trineo cruzaron más de mil kilómetros de hielo en cinco días para salvar a un pueblo entero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🛷"
+   ],
+   "rotulo": "La carrera del suero",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Fue en mil novecientos veinticinco, en Nome, un pueblo de Alaska rodeado de nieve.",
+   "tipo": "fecha",
+   "anio": "1925",
+   "emojis": [
+    "❄️"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Los niños empezaron a enfermar de difteria, y en el pueblo no quedaba medicina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤒",
+    "💉"
+   ],
+   "rotulo": "Sin medicina",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "medico",
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "La medicina más cercana estaba a más de mil kilómetros. Los aviones no podían volar con ese frío.",
+   "tipo": "numero",
+   "valor": "1.085",
+   "unidad": "km",
+   "emojis": [
+    "🧊"
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Así que organizaron un relevo: veinte conductores y unos ciento cincuenta perros.",
+   "tipo": "numero",
+   "valor": "150",
+   "unidad": "perros",
+   "emojis": [
+    "🐕"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Corrieron de día y de noche, a casi cuarenta grados bajo cero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🌙"
+   ],
+   "rotulo": "-40 °C",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El tramo más largo lo hizo Togo, un perro pequeño que cruzó un mar helado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🧊"
+   ],
+   "rotulo": "Togo",
+   "fondo": "nieve",
+   "accion": "correr"
+  },
+  {
+   "texto": "Y Balto llevó la medicina en el último tramo, entre una ventisca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🌨️"
+   ],
+   "rotulo": "Balto",
+   "fondo": "nieve",
+   "accion": "correr"
+  },
+  {
+   "texto": "Llegaron en solo cinco días y medio. El pueblo se salvó.",
+   "tipo": "emoji",
+   "emojis": [
+    "💉",
+    "🎉"
+   ],
+   "rotulo": "¡Salvados!",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente",
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ese mismo año, Nueva York le puso a Balto una estatua en Central Park. Todavía sigue allí.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗽",
+    "🐕"
+   ],
+   "rotulo": "Una estatua",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
