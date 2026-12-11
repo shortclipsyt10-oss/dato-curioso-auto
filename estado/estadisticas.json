@@ -1,17 +1,29 @@
 {
- "actualizado": "2026-12-11T17:02+00:00",
+ "actualizado": "2026-12-11T20:01+00:00",
  "videos": [
+  {
+   "id": "044-la-mentira-de-las-zanahorias",
+   "youtube_id": "MZwqGGa7acQ",
+   "titulo": "La mentira de las zanahorias que escondía un arma secreta 🥕✈️ #shorts",
+   "paleta": "comida",
+   "publicado": "2026-12-11T18:00:09Z",
+   "horas": 2.0,
+   "visitas": 723,
+   "likes": 21,
+   "comentarios": 1,
+   "visitas_por_hora": 357.72
+  },
   {
    "id": "041-cher-ami-la-paloma-heroe",
    "youtube_id": "XlwO0mP8EsY",
    "titulo": "La paloma herida que salvó a 194 soldados 🕊️ #shorts",
    "paleta": "animales",
    "publicado": "2026-12-08T18:00:35Z",
-   "horas": 71.0,
+   "horas": 74.0,
    "visitas": 1015,
    "likes": 9,
    "comentarios": 0,
-   "visitas_por_hora": 14.29
+   "visitas_por_hora": 13.71
   },
   {
    "id": "039-hachiko-el-perro-que-esperaba",
@@ -19,11 +31,11 @@
    "titulo": "El perro que esperó a su dueño casi 10 años en la estación 🐕🚉 #shorts",
    "paleta": "animales",
    "publicado": "2026-12-06T18:00:00Z",
-   "horas": 119.0,
+   "horas": 122.0,
    "visitas": 1210,
    "likes": 11,
    "comentarios": 0,
-   "visitas_por_hora": 10.16
+   "visitas_por_hora": 9.92
   },
   {
    "id": "037-phineas-gage-la-barra-de-hierro",
@@ -31,11 +43,11 @@
    "titulo": "Una barra de hierro le atravesó la cabeza… y sobrevivió 😮 #shorts",
    "paleta": "cuerpo",
    "publicado": "2026-12-04T18:00:15Z",
-   "horas": 167.0,
+   "horas": 170.0,
    "visitas": 1195,
    "likes": 36,
    "comentarios": 0,
-   "visitas_por_hora": 7.15
+   "visitas_por_hora": 7.03
   },
   {
    "id": "038-sam-el-gato-insumergible",
@@ -43,11 +55,11 @@
    "titulo": "El gato que sobrevivió a tres naufragios… o eso dicen 🐱🚢 #shorts",
    "paleta": "animales",
    "publicado": "2026-12-05T18:00:11Z",
-   "horas": 143.0,
+   "horas": 146.0,
    "visitas": 936,
    "likes": 15,
    "comentarios": 0,
-   "visitas_por_hora": 6.54
+   "visitas_por_hora": 6.41
   },
   {
    "id": "036-el-oso-de-lord-byron",
@@ -55,11 +67,11 @@
    "titulo": "Le prohibieron tener perro… así que se llevó un oso a la universidad 🐻🎓 #shorts",
    "paleta": "historia",
    "publicado": "2026-12-03T18:00:14Z",
-   "horas": 191.0,
+   "horas": 194.0,
    "visitas": 1116,
    "likes": 25,
    "comentarios": 0,
-   "visitas_por_hora": 5.84
+   "visitas_por_hora": 5.75
   },
   {
    "id": "043-los-sobres-del-apolo-11",
@@ -67,11 +79,11 @@
    "titulo": "Los astronautas del Apolo 11 no podían pagar un seguro de vida 🚀✉️ #shorts",
    "paleta": "espacio",
    "publicado": "2026-12-10T18:00:22Z",
-   "horas": 23.0,
-   "visitas": 129,
-   "likes": 0,
+   "horas": 26.0,
+   "visitas": 130,
+   "likes": 1,
    "comentarios": 0,
-   "visitas_por_hora": 5.6
+   "visitas_por_hora": 5.0
   },
   {
    "id": "034-el-gran-hedor-de-londres",
@@ -79,11 +91,11 @@
    "titulo": "El verano en que Londres olía tan mal que paró el Parlamento 🤢🏛️ #shorts",
    "paleta": "historia",
    "publicado": "2026-12-01T18:00:18Z",
-   "horas": 239.0,
+   "horas": 242.0,
    "visitas": 1142,
    "likes": 43,
    "comentarios": 0,
-   "visitas_por_hora": 4.78
+   "visitas_por_hora": 4.72
   },
   {
    "id": "035-la-epidemia-de-risa-de-tanganica",
@@ -91,23 +103,11 @@
    "titulo": "La epidemia de risa que cerró colegios 😂🏫 #shorts",
    "paleta": "rareza",
    "publicado": "2026-12-02T18:00:17Z",
-   "horas": 215.0,
+   "horas": 218.0,
    "visitas": 1017,
    "likes": 8,
    "comentarios": 0,
-   "visitas_por_hora": 4.73
-  },
-  {
-   "id": "033-la-lluvia-de-carne-de-kentucky",
-   "youtube_id": "UWK9bIFf4LA",
-   "titulo": "El día que llovió carne en Kentucky 🥩🌧️ #shorts",
-   "paleta": "rareza",
-   "publicado": "2026-11-30T18:00:20Z",
-   "horas": 263.0,
-   "visitas": 1036,
-   "likes": 11,
-   "comentarios": 0,
-   "visitas_por_hora": 3.94
+   "visitas_por_hora": 4.66
   },
   {
    "id": "030-mike-el-pollo-sin-cabeza",
@@ -115,11 +115,23 @@
    "titulo": "Mike, el pollo que vivió 18 meses sin cabeza 🐔 #shorts",
    "paleta": "rareza",
    "publicado": "2026-11-27T18:00:16Z",
-   "horas": 335.0,
+   "horas": 338.0,
    "visitas": 1317,
    "likes": 9,
    "comentarios": 0,
-   "visitas_por_hora": 3.93
+   "visitas_por_hora": 3.9
+  },
+  {
+   "id": "033-la-lluvia-de-carne-de-kentucky",
+   "youtube_id": "UWK9bIFf4LA",
+   "titulo": "El día que llovió carne en Kentucky 🥩🌧️ #shorts",
+   "paleta": "rareza",
+   "publicado": "2026-11-30T18:00:20Z",
+   "horas": 266.0,
+   "visitas": 1036,
+   "likes": 11,
+   "comentarios": 0,
+   "visitas_por_hora": 3.89
   },
   {
    "id": "005-pulpo-tres-corazones",
@@ -127,11 +139,11 @@
    "titulo": "El pulpo tiene 3 corazones y sangre azul 🐙 #shorts",
    "paleta": "oceano",
    "publicado": "2026-11-25T20:00:32Z",
-   "horas": 381.0,
+   "horas": 384.0,
    "visitas": 1430,
    "likes": 43,
    "comentarios": 1,
-   "visitas_por_hora": 3.75
+   "visitas_por_hora": 3.72
   },
   {
    "id": "040-la-guerra-del-cerdo",
@@ -139,11 +151,11 @@
    "titulo": "Estados Unidos y Reino Unido casi van a la guerra… por un cerdo 🐷 #shorts",
    "paleta": "historia",
    "publicado": "2026-12-07T18:00:36Z",
-   "horas": 95.0,
+   "horas": 98.0,
    "visitas": 343,
    "likes": 6,
    "comentarios": 0,
-   "visitas_por_hora": 3.61
+   "visitas_por_hora": 3.5
   },
   {
    "id": "002-wojtek-oso-soldado",
@@ -151,11 +163,11 @@
    "titulo": "El oso que fue soldado en la Segunda Guerra Mundial 🐻 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T23:00:02Z",
-   "horas": 402.0,
+   "horas": 405.0,
    "visitas": 1409,
    "likes": 51,
    "comentarios": 0,
-   "visitas_por_hora": 3.5
+   "visitas_por_hora": 3.48
   },
   {
    "id": "004-epidemia-de-baile-1518",
@@ -163,11 +175,11 @@
    "titulo": "La epidemia de baile de 1518 💃 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T17:00:35Z",
-   "horas": 384.0,
+   "horas": 387.0,
    "visitas": 1344,
    "likes": 36,
    "comentarios": 0,
-   "visitas_por_hora": 3.5
+   "visitas_por_hora": 3.47
   },
   {
    "id": "015-ketchup-medicina",
@@ -175,11 +187,11 @@
    "titulo": "El ketchup se vendía como medicina 🍅💊 #shorts",
    "paleta": null,
    "publicado": "2026-11-26T08:00:02Z",
-   "horas": 369.0,
+   "horas": 372.0,
    "visitas": 1254,
    "likes": 10,
    "comentarios": 0,
-   "visitas_por_hora": 3.4
+   "visitas_por_hora": 3.37
   },
   {
    "id": "031-jack-el-babuino-ferroviario",
@@ -187,23 +199,11 @@
    "titulo": "El babuino que trabajó 9 años en el tren 🐒🚂 #shorts",
    "paleta": "animales",
    "publicado": "2026-11-28T18:00:28Z",
-   "horas": 311.0,
+   "horas": 314.0,
    "visitas": 1053,
    "likes": 15,
    "comentarios": 0,
-   "visitas_por_hora": 3.39
-  },
-  {
-   "id": "028-el-hombre-que-vendio-la-torre-eiffel",
-   "youtube_id": "qeMMqphjTK4",
-   "titulo": "El estafador que vendió la Torre Eiffel… dos veces 🗼💰 #shorts",
-   "paleta": "historia",
-   "publicado": "2026-11-26T14:00:28Z",
-   "horas": 363.0,
-   "visitas": 1218,
-   "likes": 28,
-   "comentarios": 0,
-   "visitas_por_hora": 3.36
+   "visitas_por_hora": 3.35
   },
   {
    "id": "007-tardigrados",
@@ -211,11 +211,23 @@
    "titulo": "El animal que sobrevive al espacio 🐻🚀 #shorts",
    "paleta": null,
    "publicado": "2026-11-24T12:57:55Z",
-   "horas": 412.1,
+   "horas": 415.1,
    "visitas": 1382,
    "likes": 32,
    "comentarios": 0,
-   "visitas_por_hora": 3.35
+   "visitas_por_hora": 3.33
+  },
+  {
+   "id": "028-el-hombre-que-vendio-la-torre-eiffel",
+   "youtube_id": "qeMMqphjTK4",
+   "titulo": "El estafador que vendió la Torre Eiffel… dos veces 🗼💰 #shorts",
+   "paleta": "historia",
+   "publicado": "2026-11-26T14:00:28Z",
+   "horas": 366.0,
+   "visitas": 1218,
+   "likes": 28,
+   "comentarios": 0,
+   "visitas_por_hora": 3.33
   },
   {
    "id": "001-guerra-del-emu",
@@ -223,11 +235,11 @@
    "titulo": "Australia le declaró la guerra a los emús… y perdió 🐦 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T20:00:00Z",
-   "horas": 405.0,
+   "horas": 408.0,
    "visitas": 1318,
    "likes": 25,
    "comentarios": 1,
-   "visitas_por_hora": 3.25
+   "visitas_por_hora": 3.23
   },
   {
    "id": "003-napoleon-conejos",
@@ -235,11 +247,11 @@
    "titulo": "Napoleón fue derrotado… por conejos 🐰 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T14:00:34Z",
-   "horas": 387.0,
+   "horas": 390.0,
    "visitas": 1221,
    "likes": 54,
    "comentarios": 1,
-   "visitas_por_hora": 3.15
+   "visitas_por_hora": 3.13
   },
   {
    "id": "026-isla-de-los-faisanes",
@@ -247,11 +259,11 @@
    "titulo": "La isla que cambia de país cada seis meses 🇪🇸🇫🇷 #shorts",
    "paleta": "rareza",
    "publicado": "2026-11-26T11:00:25Z",
-   "horas": 366.0,
+   "horas": 369.0,
    "visitas": 1052,
    "likes": 34,
    "comentarios": 1,
-   "visitas_por_hora": 2.87
+   "visitas_por_hora": 2.85
   },
   {
    "id": "029-el-maraton-mas-loco-de-la-historia",
@@ -259,23 +271,11 @@
    "titulo": "El maratón olímpico más disparatado de la historia 🏃‍♂️🚗 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-26T17:00:22Z",
-   "horas": 360.0,
+   "horas": 363.0,
    "visitas": 1009,
    "likes": 26,
    "comentarios": 0,
-   "visitas_por_hora": 2.8
-  },
-  {
-   "id": "042-la-guerra-del-cubo",
-   "youtube_id": "IRdzq7IrJro",
-   "titulo": "La batalla que acabó con un cubo robado… que siguen guardando 🪣⚔️ #shorts",
-   "paleta": "historia",
-   "publicado": "2026-12-09T18:00:27Z",
-   "horas": 47.0,
-   "visitas": 125,
-   "likes": 4,
-   "comentarios": 0,
-   "visitas_por_hora": 2.66
+   "visitas_por_hora": 2.78
   },
   {
    "id": "032-el-hombre-que-vivio-en-un-aeropuerto",
@@ -283,11 +283,23 @@
    "titulo": "Vivió 18 años dentro de un aeropuerto ✈️🛋️ #shorts",
    "paleta": "rareza",
    "publicado": "2026-11-29T18:00:11Z",
-   "horas": 287.0,
+   "horas": 290.0,
    "visitas": 760,
    "likes": 18,
    "comentarios": 1,
-   "visitas_por_hora": 2.65
+   "visitas_por_hora": 2.62
+  },
+  {
+   "id": "042-la-guerra-del-cubo",
+   "youtube_id": "IRdzq7IrJro",
+   "titulo": "La batalla que acabó con un cubo robado… que siguen guardando 🪣⚔️ #shorts",
+   "paleta": "historia",
+   "publicado": "2026-12-09T18:00:27Z",
+   "horas": 50.0,
+   "visitas": 125,
+   "likes": 4,
+   "comentarios": 0,
+   "visitas_por_hora": 2.5
   },
   {
    "id": "012-guerra-de-los-pasteles",
@@ -295,11 +307,11 @@
    "titulo": "La guerra que empezó por unos pasteles 🥐⚔️ #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T08:00:20Z",
-   "horas": 393.0,
+   "horas": 396.0,
    "visitas": 951,
    "likes": 27,
    "comentarios": 0,
-   "visitas_por_hora": 2.42
+   "visitas_por_hora": 2.4
   },
   {
    "id": "013-tsutomu-yamaguchi",
@@ -307,11 +319,11 @@
    "titulo": "El hombre que sobrevivió a dos bombas atómicas #shorts",
    "paleta": "historia",
    "publicado": "2026-11-25T11:00:19Z",
-   "horas": 390.0,
+   "horas": 393.0,
    "visitas": 652,
    "likes": 19,
    "comentarios": 1,
-   "visitas_por_hora": 1.67
+   "visitas_por_hora": 1.66
   },
   {
    "id": "008-cleopatra-iphone",
@@ -319,11 +331,11 @@
    "titulo": "Cleopatra vivió más cerca del iPhone que de las pirámides 🤯 #shorts",
    "paleta": "historia",
    "publicado": "2026-11-24T14:00:28Z",
-   "horas": 411.0,
+   "horas": 414.0,
    "visitas": 378,
    "likes": 7,
    "comentarios": 0,
-   "visitas_por_hora": 0.92
+   "visitas_por_hora": 0.91
   },
   {
    "id": "006-miel-que-nunca-caduca",
@@ -331,19 +343,19 @@
    "titulo": "La miel que nunca caduca 🍯 #shorts",
    "paleta": "comida",
    "publicado": "2026-11-25T23:00:10Z",
-   "horas": 378.0,
+   "horas": 381.0,
    "visitas": 1,
    "likes": 0,
    "comentarios": 0,
    "visitas_por_hora": 0.0
   },
   {
-   "id": "044-la-mentira-de-las-zanahorias",
-   "youtube_id": "MZwqGGa7acQ",
-   "titulo": "La mentira de las zanahorias que escondía un arma secreta 🥕✈️ #shorts",
-   "paleta": "comida",
-   "publicado": "2026-12-10T20:04:04Z",
-   "horas": 21.0,
+   "id": "045-el-medico-que-se-bebio-bacterias",
+   "youtube_id": "5CWhb3U8n5Q",
+   "titulo": "¿Te beberías bacterias para demostrar que tienes razón? Él lo hizo 🦠 #shorts",
+   "paleta": "cuerpo",
+   "publicado": "2026-12-11T20:01:20Z",
+   "horas": 1.0,
    "visitas": 0,
    "likes": 0,
    "comentarios": 0,
