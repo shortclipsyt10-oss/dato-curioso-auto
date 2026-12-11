@@ -1,0 +1,193 @@
+{
+ "id": "168-los-camellos-del-ejercito-de-eeuu",
+ "titulo": "El ejército de Estados Unidos trajo camellos para cruzar el desierto… y funcionó 🐪🤠",
+ "descripcion": "En 1856 llegaron a Texas 33 camellos para el ejército. Los caballos se asustaban, pero ellos cumplieron.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "camel corps",
+  "camellos",
+  "texas",
+  "ejército",
+  "hi jolly"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "CAMELLOS EN TEXAS",
+  "emojis": [
+   "🐪",
+   "🤠"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1855 el Congreso aprobó 30.000 dólares a propuesta del secretario de Guerra Jefferson Davis. En mayo de 1856 desembarcaron en Indianola (Texas) 33 camellos traídos en el USS Supply; en 1857 llegaron 41 más. La expedición de Edward Beale de 1857 hacia California los usó con buenos resultados. La Guerra Civil frenó el proyecto, los camellos se vendieron en subastas y algunos escaparon; hubo avistamientos de camellos salvajes en el suroeste durante décadas. El arriero Hadji Ali ('Hi Jolly') tiene una tumba con forma de pirámide en Quartzsite, Arizona.",
+ "fuentes": [
+  "Smithsonian Magazine (2016), 'The Short-Lived U.S. Camel Corps'",
+  "Texas State Historical Association, 'Camels'",
+  "National Park Service, 'Camels in the Southwest'"
+ ],
+ "claves": [
+  "camellos",
+  "ejército",
+  "desierto",
+  "Texas",
+  "pirámide"
+ ],
+ "escenas": [
+  {
+   "texto": "El ejército de Estados Unidos tuvo una unidad de camellos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "🪖"
+   ],
+   "rotulo": "Cuerpo de camellos",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En mil ochocientos cincuenta y cinco, el país quería explorar los desiertos del oeste.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🌵"
+   ],
+   "rotulo": "El salvaje oeste",
+   "fondo": "desierto",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y un ministro tuvo una idea: si los camellos cruzan el Sahara, también pueden cruzar Texas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🐪"
+   ],
+   "rotulo": "La idea",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En mil ochocientos cincuenta y seis llegó un barco con treinta y tres camellos.",
+   "tipo": "numero",
+   "valor": "33",
+   "unidad": "camellos",
+   "emojis": [
+    "🐪"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Los caballos y las mulas se espantaban al verlos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐴",
+    "😱"
+   ],
+   "rotulo": "¡Pánico!",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Pero los camellos cargaban más peso y aguantaban días sin beber.",
+   "tipo": "versus",
+   "emojis": [
+    "🐪",
+    "🐴"
+   ],
+   "rotulos": [
+    "Camello",
+    "Mula"
+   ],
+   "rotulo": "Sin rival",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "En una expedición hasta California, el jefe escribió que los camellos rendían más que las mulas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "📜"
+   ],
+   "rotulo": "Funcionó",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero llegó la guerra civil, y el proyecto se olvidó.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚔️",
+    "🐪"
+   ],
+   "rotulo": "Olvidados",
+   "fondo": "desierto",
+   "accion": "triste"
+  },
+  {
+   "texto": "Los camellos se vendieron, y algunos escaparon al desierto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "🌵"
+   ],
+   "rotulo": "Libres",
+   "fondo": "desierto",
+   "accion": "correr"
+  },
+  {
+   "texto": "Durante décadas, los vaqueros juraban haber visto camellos salvajes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤠",
+    "🐪"
+   ],
+   "rotulo": "¿Lo vi?",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y uno de sus arrieros, al que llamaban Hi Jolly, tiene una tumba con forma de pirámide en Arizona.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔺",
+    "🐪"
+   ],
+   "rotulo": "Hi Jolly",
+   "fondo": "desierto",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

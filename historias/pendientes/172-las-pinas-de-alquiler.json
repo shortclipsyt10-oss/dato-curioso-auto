@@ -1,0 +1,176 @@
+{
+ "id": "172-las-pinas-de-alquiler",
+ "titulo": "En el siglo XVIII una piña era tan cara que se alquilaba… para presumir en fiestas 🍍🎩",
+ "descripcion": "Un retrato del rey Carlos II desató la locura por la piña en Gran Bretaña. Quien no podía comprar una, la alquilaba.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "piña",
+  "siglo xviii",
+  "carlos ii",
+  "dunmore pineapple",
+  "alquiler"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "PIÑAS DE ALQUILER",
+  "emojis": [
+   "🍍",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en la Gran Bretaña de los siglos XVII y XVIII la piña era un símbolo de lujo; para cultivarla se construyeron invernaderos calientes, y la historiadora Fran Beauman documenta que se alquilaban piñas para lucirlas en fiestas antes de venderlas o comerlas. Hay un cuadro (atribuido a Hendrick Danckerts, hacia 1675) en el que el jardinero John Rose ofrece una piña a Carlos II; se discute si esa piña se cultivó en Inglaterra o se importó, por eso se usa una escena de duda. El Dunmore Pineapple, edificio con forma de piña en Escocia, data de 1761.",
+ "fuentes": [
+  "Fran Beauman (2005), 'The Pineapple: King of Fruits'",
+  "Royal Collection Trust, 'Charles II presented with a pineapple'",
+  "National Trust for Scotland, 'The Dunmore Pineapple'"
+ ],
+ "claves": [
+  "piña",
+  "alquilaba",
+  "rey",
+  "fiestas",
+  "lujo"
+ ],
+ "escenas": [
+  {
+   "texto": "Hace trescientos años, una piña era tan cara que la gente la alquilaba para ir a las fiestas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "💰"
+   ],
+   "rotulo": "Piña de alquiler",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En Europa nadie había visto una piña hasta que Colón la trajo de América.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "⛵"
+   ],
+   "rotulo": "Fruta exótica",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Llegaba casi siempre podrida tras meses de barco, así que era rarísima.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "🤢"
+   ],
+   "rotulo": "Casi imposible",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Hacia mil seiscientos setenta y cinco, un cuadro mostró al rey Carlos II recibiendo una piña de su jardinero.",
+   "tipo": "fecha",
+   "anio": "1675",
+   "emojis": [
+    "👑"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dicen que esa piña se cultivó en Inglaterra, pero muchos historiadores creen que se compró fuera.",
+   "tipo": "duda",
+   "emojis": [
+    "🍍"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Desde entonces, los ricos construyeron invernaderos con estufas solo para cultivarlas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🍍"
+   ],
+   "rotulo": "Invernaderos",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "noble"
+   ]
+  },
+  {
+   "texto": "Una sola piña podía costar una fortuna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "💎"
+   ],
+   "rotulo": "Lujo total",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Por eso nació un negocio raro: alquilar una piña por una noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "🧾"
+   ],
+   "rotulo": "Se alquila",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La llevabas a la fiesta, la ponías en la mesa, y la devolvías sin comerla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "🍽️"
+   ],
+   "rotulo": "Solo para mirar",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En Escocia, un noble llegó a construir un edificio con forma de piña gigante, que todavía existe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍍",
+    "🏛️"
+   ],
+   "rotulo": "La piña de Dunmore",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

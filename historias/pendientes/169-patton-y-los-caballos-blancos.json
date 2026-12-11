@@ -1,0 +1,191 @@
+{
+ "id": "169-patton-y-los-caballos-blancos",
+ "titulo": "Un general en plena guerra vio bailar a unos caballos… y decidió salvarlos 🐎🎖️",
+ "descripcion": "En 1945, la Escuela Española de Equitación de Viena estaba a punto de perder sus caballos. Entonces apareció el general Patton.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#caballos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "patton",
+  "lipizzanos",
+  "escuela española de equitación",
+  "viena",
+  "1945"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SALVÓ A LOS CABALLOS",
+  "emojis": [
+   "🐎",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en mayo de 1945 el director de la Escuela Española de Equitación de Viena, Alois Podhajsky, ofreció una exhibición de los caballos lipizanos al general George S. Patton en St. Martin (Austria) y le pidió protección; Patton, que había sido jinete olímpico en 1912, los puso bajo protección del ejército de EE. UU. En paralelo, la 'Operación Cowboy' (abril de 1945) rescató a cientos de yeguas y potros lipizanos en Hostau con aprobación de Patton. La escuela sigue actuando en Viena. Los lipizanos nacen oscuros y se vuelven blancos con los años.",
+ "fuentes": [
+  "Alois Podhajsky (1965), 'My Dancing White Horses'",
+  "Elizabeth Letts (2016), 'The Perfect Horse'",
+  "Smithsonian Magazine (2016), 'The Daring WWII Rescue of the Lipizzaner Horses'"
+ ],
+ "claves": [
+  "general",
+  "caballos",
+  "bailar",
+  "salvarlos",
+  "Viena"
+ ],
+ "escenas": [
+  {
+   "texto": "En plena guerra, un general se paró a ver bailar a unos caballos, y decidió salvarlos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🎖️"
+   ],
+   "rotulo": "Caballos que bailan",
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era mil novecientos cuarenta y cinco, y la Segunda Guerra Mundial estaba terminando.",
+   "tipo": "fecha",
+   "anio": "1945",
+   "emojis": [
+    "🪖"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "En Viena había una escuela famosa por sus caballos blancos, que saltan y bailan.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🎻"
+   ],
+   "rotulo": "Escuela de Viena",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Curiosidad: esos caballos nacen oscuros y se vuelven blancos con los años.",
+   "tipo": "versus",
+   "emojis": [
+    "🐴",
+    "🐎"
+   ],
+   "rotulos": [
+    "Al nacer",
+    "De adulto"
+   ],
+   "rotulo": "Cambian de color",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pero con la guerra, los caballos corrían peligro de perderse para siempre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "⚠️"
+   ],
+   "rotulo": "En peligro",
+   "fondo": "pueblo_noche",
+   "accion": "triste"
+  },
+  {
+   "texto": "Su director, Alois Podhajsky, tuvo una idea: hacer una exhibición para el general Patton.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "🐎"
+   ],
+   "rotulo": "El plan",
+   "fondo": "campo",
+   "personajes": [
+    "noble",
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Patton no era un general cualquiera: había competido como jinete en los Juegos Olímpicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "🐎"
+   ],
+   "rotulo": "Jinete olímpico",
+   "fondo": "campo",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Vio el espectáculo, y quedó impresionado.",
+   "tipo": "emoji",
+   "emojis": [
+    "👏",
+    "🐎"
+   ],
+   "rotulo": "¡Bravo!",
+   "fondo": "campo",
+   "personajes": [
+    "general",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Puso a los caballos bajo la protección del ejército de Estados Unidos.",
+   "tipo": "sello",
+   "emojis": [
+    "🐎"
+   ],
+   "sello": "PROTEGIDOS",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Y sus soldados ayudaron a rescatar a cientos de yeguas y potros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🐎"
+   ],
+   "rotulo": "Rescate",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Gracias a eso, esos caballos siguen bailando en Viena hoy.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "✨"
+   ],
+   "rotulo": "Siguen bailando",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

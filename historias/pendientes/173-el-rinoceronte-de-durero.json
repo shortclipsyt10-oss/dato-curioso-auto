@@ -1,0 +1,181 @@
+{
+ "id": "173-el-rinoceronte-de-durero",
+ "titulo": "Dibujó un rinoceronte sin verlo nunca… y Europa lo copió durante 200 años 🦏🎨",
+ "descripcion": "En 1515 llegó a Lisboa el primer rinoceronte que Europa veía en siglos. Durero lo dibujó desde Alemania, sin haberlo visto.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#arte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "durero",
+  "rinoceronte",
+  "1515",
+  "lisboa",
+  "grabado"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "NUNCA LO VIO",
+  "emojis": [
+   "🦏",
+   "🎨"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en mayo de 1515 llegó a Lisboa un rinoceronte indio, regalo del sultán de Guyarat al rey Manuel I de Portugal; fue el primero vivo en Europa desde la época romana. Manuel organizó un enfrentamiento con un elefante, que huyó. Se envió como regalo al papa León X, pero el barco naufragó frente a Italia a comienzos de 1516. Alberto Durero hizo su famoso grabado en 1515 a partir de una carta y un boceto, sin ver al animal, y le añadió placas como de armadura y un cuernecillo en la espalda. El grabado se copió durante siglos y se tuvo por fiel hasta finales del siglo XVIII.",
+ "fuentes": [
+  "British Museum, 'The Rhinoceros' de Alberto Durero (1515)",
+  "T. H. Clarke (1986), 'The Rhinoceros from Dürer to Stubbs'",
+  "Silvio Bedini (1997), 'The Pope's Elephant'"
+ ],
+ "claves": [
+  "rinoceronte",
+  "Durero",
+  "nunca",
+  "armadura",
+  "copió"
+ ],
+ "escenas": [
+  {
+   "texto": "Un artista dibujó un rinoceronte sin haberlo visto nunca, y Europa copió ese dibujo durante doscientos años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦏",
+    "🎨"
+   ],
+   "rotulo": "El rinoceronte de Durero",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil quinientos quince, un rinoceronte llegó en barco a Lisboa, regalo de un sultán de la India.",
+   "tipo": "fecha",
+   "anio": "1515",
+   "emojis": [
+    "🦏"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Era el primero que se veía vivo en Europa desde los tiempos de Roma.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦏",
+    "😮"
+   ],
+   "rotulo": "¡Un monstruo!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El rey de Portugal quiso comprobar si era cierto que el rinoceronte era enemigo del elefante.",
+   "tipo": "versus",
+   "emojis": [
+    "🦏",
+    "🐘"
+   ],
+   "rotulos": [
+    "Rinoceronte",
+    "Elefante"
+   ],
+   "rotulo": "El duelo",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Pero el elefante, al verlo, salió corriendo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "💨"
+   ],
+   "rotulo": "¡Huyó!",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Mientras, en Alemania, el pintor Alberto Durero recibió una carta con un boceto del animal.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🖌️"
+   ],
+   "rotulo": "Alberto Durero",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Nunca lo vio en persona, así que se lo imaginó.",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦏",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Le puso placas como una armadura y hasta un cuernecito extra en la espalda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛡️",
+    "🦏"
+   ],
+   "rotulo": "Armadura inventada",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "El rinoceronte real nunca llegó a su destino: el barco que lo llevaba al Papa naufragó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🌊"
+   ],
+   "rotulo": "Naufragio",
+   "fondo": "mar",
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero el grabado de Durero se copió en libros de toda Europa.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🦏"
+   ],
+   "rotulo": "Copiado por todos",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y durante más de doscientos años, la gente creyó que los rinocerontes eran así.",
+   "tipo": "numero",
+   "valor": "200",
+   "unidad": "años",
+   "emojis": [
+    "🦏"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

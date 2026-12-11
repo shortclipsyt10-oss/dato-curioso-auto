@@ -1,0 +1,185 @@
+{
+ "id": "167-la-cabra-degradada",
+ "titulo": "Una cabra del ejército británico perdió su rango… por portarse mal en un desfile 🐐🎖️",
+ "descripcion": "Era cabo y mascota de un regimiento. Pero en un desfile real se le acabó la paciencia.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "william windsor",
+  "cabra",
+  "royal welsh",
+  "ejército británico",
+  "mascota"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "CABRA DEGRADADA",
+  "emojis": [
+   "🐐",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: William Windsor, cabra de Cachemira mascota del 1.er Batallón del Royal Welsh, fue degradado de cabo a fusilero en junio de 2006 por su conducta en el desfile por el cumpleaños de la reina en Chipre (no se quedaba en la fila e intentó embestir a los tamborileros). Recuperó el rango unos meses después y se retiró en 2009 al zoo de Whipsnade. La reina no estaba presente en Chipre: el desfile era en su honor, por eso se dice 'en el desfile por su cumpleaños'.",
+ "fuentes": [
+  "BBC News (2006), 'Goat mascot demoted for bad behaviour'",
+  "BBC News (2009), 'Army goat retires to zoo'",
+  "Ministerio de Defensa británico, Royal Welsh regimental mascot"
+ ],
+ "claves": [
+  "cabra",
+  "cabo",
+  "desfile",
+  "degradado",
+  "zoo"
+ ],
+ "escenas": [
+  {
+   "texto": "Una cabra del ejército británico fue degradada por portarse mal en un desfile.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🎖️"
+   ],
+   "rotulo": "Degradada",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llamaba William Windsor y era la mascota oficial de un regimiento galés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐"
+   ],
+   "rotulo": "William Windsor",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Tenía rango de cabo, uniforme propio y hasta un soldado encargado de cuidarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🪖"
+   ],
+   "rotulo": "Cabo cabra",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En dos mil seis, el regimiento desfilaba en Chipre por el cumpleaños de la reina.",
+   "tipo": "fecha",
+   "anio": "2006",
+   "emojis": [
+    "👑"
+   ],
+   "fondo": "desierto",
+   "personajes": [
+    "soldado",
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero William no quiso quedarse en la fila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "💨"
+   ],
+   "rotulo": "Se sale de la fila",
+   "fondo": "desierto",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Se puso a dar saltos e intentó embestir a los tamborileros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🥁"
+   ],
+   "rotulo": "¡Caos!",
+   "fondo": "desierto",
+   "personajes": [
+    "musico",
+    "musico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El castigo fue oficial: perdió el rango de cabo y pasó a ser soldado raso.",
+   "tipo": "sello",
+   "emojis": [
+    "🐐"
+   ],
+   "sello": "DEGRADADO",
+   "fondo": "desierto",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los soldados ya no tenían que saludarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫡",
+    "🚫"
+   ],
+   "rotulo": "Sin saludo",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Pero se portó bien, y unos meses después recuperó sus galones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🎖️"
+   ],
+   "rotulo": "¡Ascendido otra vez!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En dos mil nueve se jubiló con honores en un zoo, y otra cabra tomó su puesto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🌳"
+   ],
+   "rotulo": "Jubilado",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

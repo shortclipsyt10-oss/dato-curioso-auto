@@ -1,0 +1,173 @@
+{
+ "id": "170-dewey-el-gato-de-la-biblioteca",
+ "titulo": "Lo dejaron en el buzón de una biblioteca… y vivió allí 19 años 🐈📚",
+ "descripcion": "En la noche más fría del año, una bibliotecaria encontró un gatito helado. Se quedó a vivir allí y se hizo famoso en medio mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#gatos",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "dewey",
+  "gato",
+  "biblioteca",
+  "spencer",
+  "iowa"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "19 AÑOS EN LA BIBLIOTECA",
+  "emojis": [
+   "🐈",
+   "📚"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 18 de enero de 1988 la bibliotecaria Vicki Myron encontró un gatito en el buzón de devolución de libros de la Biblioteca Pública de Spencer (Iowa). Lo llamaron Dewey Readmore Books, nombre elegido en una votación del pueblo. Vivió en la biblioteca hasta su muerte en 2006, con 19 años; recibió visitas de todo el mundo, incluido un equipo de televisión japonés. El libro de Myron 'Dewey' (2008) fue un éxito de ventas.",
+ "fuentes": [
+  "Vicki Myron (2008), 'Dewey: The Small-Town Library Cat Who Touched the World'",
+  "The New York Times (2006), obituario de Dewey",
+  "Spencer Public Library (Iowa), historia de Dewey"
+ ],
+ "claves": [
+  "buzón",
+  "biblioteca",
+  "gatito",
+  "diecinueve años",
+  "famoso"
+ ],
+ "escenas": [
+  {
+   "texto": "Alguien dejó un gatito dentro del buzón de una biblioteca, y vivió allí diecinueve años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "📚"
+   ],
+   "rotulo": "El gato bibliotecario",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Fue en Spencer, un pueblo de Iowa, en la noche más fría de mil novecientos ochenta y ocho.",
+   "tipo": "fecha",
+   "anio": "1988",
+   "emojis": [
+    "🥶"
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Por la mañana, la bibliotecaria Vicki Myron abrió el buzón de devolver libros.",
+   "tipo": "emoji",
+   "emojis": [
+    "📬",
+    "📚"
+   ],
+   "rotulo": "Vicki Myron",
+   "fondo": "nieve",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Entre los libros había un gatito helado, casi congelado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "❄️"
+   ],
+   "rotulo": "¡Un gatito!",
+   "fondo": "nieve",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo bañaron, lo calentaron, y decidieron que se quedaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "🐈"
+   ],
+   "rotulo": "Se queda",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El pueblo votó su nombre: Dewey Readmore Books, algo así como Dewey Lee Máslibros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗳️",
+    "🐈"
+   ],
+   "rotulo": "Dewey Readmore Books",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Recibía a los niños, se dormía en las cajas y se subía a los hombros de los lectores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "📦"
+   ],
+   "rotulo": "Su trabajo",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "anciano"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se hizo tan famoso que vino a grabarlo hasta una televisión de Japón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎥",
+    "🇯🇵"
+   ],
+   "rotulo": "Famoso",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Vivió en la biblioteca diecinueve años.",
+   "tipo": "numero",
+   "valor": "19",
+   "unidad": "años",
+   "emojis": [
+    "🐈"
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Y Vicki escribió un libro sobre él que se vendió en todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "🌍"
+   ],
+   "rotulo": "Un libro",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

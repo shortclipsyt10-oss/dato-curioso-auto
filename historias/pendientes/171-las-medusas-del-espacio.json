@@ -1,0 +1,155 @@
+{
+ "id": "171-las-medusas-del-espacio",
+ "titulo": "Mandaron 2.478 medusas al espacio… y volvieron 60.000 🪼🚀",
+ "descripcion": "En 1991 la NASA llevó medusas a bordo del transbordador Columbia. Se multiplicaron, pero al volver les pasaba algo raro.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "medusas",
+  "espacio",
+  "nasa",
+  "columbia",
+  "gravedad"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "60.000 MEDUSAS",
+  "emojis": [
+   "🪼",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en la misión STS-40 del transbordador Columbia (junio de 1991, Spacelab Life Sciences 1), la bióloga Dorothy Spangenberg envió unos 2.478 pólipos de medusa luna (Aurelia aurita); en el espacio se reprodujeron hasta unos 60.000. Las medusas nacidas en el espacio mostraron problemas en el pulso y la orientación al volver a la gravedad terrestre. Las cifras son las que dan la NASA y los artículos de Spangenberg.",
+ "fuentes": [
+  "NASA Life Sciences Data Archive, STS-40 'Jellyfish' experiment",
+  "Spangenberg et al. (1994), Advances in Space Research",
+  "Smithsonian Magazine (2014), 'In 1991, NASA sent jellyfish to space'"
+ ],
+ "claves": [
+  "medusas",
+  "espacio",
+  "sesenta mil",
+  "gravedad",
+  "nadar"
+ ],
+ "escenas": [
+  {
+   "texto": "Mandaron unas dos mil quinientas medusas al espacio, y volvieron sesenta mil.",
+   "tipo": "numero",
+   "valor": "2.478",
+   "unidad": "medusas",
+   "emojis": [
+    "🪼"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Fue en mil novecientos noventa y uno, en el transbordador espacial Columbia.",
+   "tipo": "fecha",
+   "anio": "1991",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "La científica Dorothy Spangenberg quería saber algo muy concreto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🪼"
+   ],
+   "rotulo": "Dorothy Spangenberg",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las medusas usan unos cristalitos para saber dónde está arriba y dónde está abajo, igual que nuestro oído.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪼",
+    "👂"
+   ],
+   "rotulo": "Su brújula",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "¿Qué pasa si nacen donde no hay ni arriba ni abajo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪼",
+    "❓"
+   ]
+  },
+  {
+   "texto": "En el espacio, las medusas se pusieron a reproducirse sin parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪼",
+    "🪼",
+    "🪼"
+   ],
+   "rotulo": "¡Se multiplican!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Cuando el Columbia aterrizó, ya había unas sesenta mil.",
+   "tipo": "numero",
+   "valor": "60.000",
+   "unidad": "medusas",
+   "emojis": [
+    "🪼"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero las que habían nacido en el espacio tenían un problema.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪼",
+    "⚠️"
+   ],
+   "rotulo": "Algo falla",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En la Tierra no sabían nadar bien: no entendían la gravedad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪼",
+    "🌀"
+   ],
+   "rotulo": "Mareadas",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "El experimento enseñó algo útil: crecer sin gravedad cambia el cuerpo, y eso importa para los futuros viajes espaciales.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "🪐"
+   ],
+   "rotulo": "La lección",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
