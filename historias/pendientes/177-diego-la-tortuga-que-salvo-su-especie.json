@@ -1,0 +1,163 @@
+{
+ "id": "177-diego-la-tortuga-que-salvo-su-especie",
+ "titulo": "Una tortuga de 100 años salvó a su especie… siendo padre de 800 crías 🐢👶",
+ "descripcion": "Quedaban solo catorce tortugas de su especie en el mundo. Entonces llegó Diego desde un zoo de California, y se puso a trabajar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#naturaleza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "diego",
+  "tortuga gigante",
+  "galápagos",
+  "española",
+  "conservación"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "800 CRÍAS",
+  "emojis": [
+   "🐢",
+   "👶"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en los años 60 solo quedaban 14 tortugas gigantes de la isla Española (Galápagos): 12 hembras y 2 machos. Diego, un macho que vivía en el zoo de San Diego, se unió al programa de cría de la Dirección del Parque Nacional Galápagos en los años 70. El programa crió unas 2.000 tortuguitas y los estudios genéticos atribuyen a Diego cerca del 40 % (unas 800). En junio de 2020, con unos 100 años, fue devuelto a la isla Española. Su edad es aproximada.",
+ "fuentes": [
+  "Parque Nacional Galápagos (2020), comunicado sobre el fin del programa de cría de la Española",
+  "Milinkovitch et al. (2007), PNAS, genética de Chelonoidis hoodensis",
+  "BBC News (2020), 'Diego the tortoise returns home'"
+ ],
+ "claves": [
+  "catorce",
+  "Diego",
+  "ochocientas",
+  "salvó",
+  "Galápagos"
+ ],
+ "escenas": [
+  {
+   "texto": "Una tortuga de cien años salvó a su especie de desaparecer… teniendo cientos de hijos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "👶"
+   ],
+   "rotulo": "Diego",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En la isla Española, en las Galápagos, casi no quedaban tortugas gigantes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🐐"
+   ],
+   "rotulo": "Galápagos",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Solo quedaban catorce: doce hembras y dos machos.",
+   "tipo": "numero",
+   "emojis": [
+    "🐢"
+   ],
+   "rotulo": "Casi extinguidas",
+   "valor": "14",
+   "unidad": "tortugas",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Los científicos las llevaron a un centro de cría para salvarlas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🐢"
+   ],
+   "rotulo": "Plan de rescate",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y descubrieron que en un zoo de California vivía otro macho de su especie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇺🇸",
+    "🐢"
+   ],
+   "rotulo": "¡Un tercero!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llamaba Diego, y lo mandaron de vuelta a las Galápagos.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🐢"
+   ],
+   "rotulo": "Vuelve Diego",
+   "fondo": "mar",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Diego se tomó su trabajo muy en serio.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🐢"
+   ],
+   "rotulo": "Muy ocupado",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Los análisis dicen que es padre de unas ochocientas tortugas.",
+   "tipo": "numero",
+   "emojis": [
+    "👶"
+   ],
+   "rotulo": "Supertortuga",
+   "valor": "800",
+   "unidad": "crías",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Hoy hay más de dos mil tortugas de su especie en la isla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🐢"
+   ],
+   "rotulo": "Más de 2.000",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y en dos mil veinte, Diego volvió a su isla a descansar, con unos cien años.",
+   "tipo": "fecha",
+   "emojis": [
+    "🏝️"
+   ],
+   "rotulo": "Jubilado",
+   "anio": "2020",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "174-el-ejercito-fantasma",
+ "titulo": "Un ejército de tanques hinchables engañó a los alemanes… y casi todos eran artistas 🎈🪖",
+ "descripcion": "En 1944, mil cien soldados americanos fueron a la guerra con tanques de goma, altavoces y pintura. Su misión: hacer creer al enemigo que eran un ejército entero.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#segundaguerramundial",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "ejército fantasma",
+  "ghost army",
+  "tanques hinchables",
+  "segunda guerra mundial",
+  "engaño"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "TANQUES DE GOMA",
+  "emojis": [
+   "🎈",
+   "🪖"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la 23.ª Unidad de Tropas Especiales del Ejército de EE. UU. (Ghost Army), unos 1.100 hombres, usó tanques, camiones y aviones hinchables, grabaciones de sonido y radio falsa en más de veinte operaciones entre Normandía (1944) y el Rin (1945). Muchos reclutas venían de escuelas de arte y publicidad (entre ellos Bill Blass y Ellsworth Kelly). Fue secreto hasta 1996 y en 2022 se les concedió la Medalla de Oro del Congreso. La anécdota de los ciclistas franceses que vieron a cuatro soldados levantar un tanque la recogen veteranos en entrevistas (Rick Beyer); se cuenta como anécdota.",
+ "fuentes": [
+  "Rick Beyer y Elizabeth Sayles (2015), 'The Ghost Army of World War II'",
+  "Smithsonian Magazine (2013), 'The Ghost Army'",
+  "Ghost Army Legacy Project; Ley pública 117-114 (2022), Medalla de Oro del Congreso"
+ ],
+ "claves": [
+  "tanques",
+  "hinchables",
+  "artistas",
+  "engañar",
+  "secreto"
+ ],
+ "escenas": [
+  {
+   "texto": "En plena guerra, un ejército americano atacó con tanques… de goma hinchable.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🪖"
+   ],
+   "rotulo": "Tanques de goma",
+   "fondo": "campo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era mil novecientos cuarenta y cuatro, en Francia.",
+   "tipo": "fecha",
+   "emojis": [
+    "🇫🇷"
+   ],
+   "anio": "1944",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Eran unos mil cien soldados, y muchos venían de escuelas de arte.",
+   "tipo": "numero",
+   "emojis": [
+    "🎨"
+   ],
+   "rotulo": "Pintores y diseñadores",
+   "valor": "1.100",
+   "unidad": "soldados",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Su misión: hacer creer al enemigo que allí había una división entera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🎭"
+   ],
+   "rotulo": "Un ejército falso",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Inflaban tanques, camiones y hasta aviones en pocos minutos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🚚"
+   ],
+   "rotulo": "¡A inflar!",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Con altavoces enormes ponían ruido grabado de motores y de obras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔊",
+    "🎶"
+   ],
+   "rotulo": "Ruido falso",
+   "fondo": "noche",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Y por radio mandaban mensajes inventados para que el enemigo los escuchara.",
+   "tipo": "emoji",
+   "emojis": [
+    "📻",
+    "🕵️"
+   ],
+   "rotulo": "Radio falsa",
+   "fondo": "noche",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Se cuenta que dos franceses vieron a cuatro soldados levantar un tanque con las manos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚲",
+    "😳"
+   ],
+   "rotulo": "¿Qué fuerza?",
+   "fondo": "campo",
+   "personajes": [
+    "hombre",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Montaron más de veinte engaños desde Normandía hasta el río Rin.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎭",
+    "✅"
+   ],
+   "rotulo": "Más de 20 engaños",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Fue secreto durante cincuenta años, y algunos se hicieron artistas famosos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤫",
+    "🖼️"
+   ],
+   "rotulo": "Secreto hasta 1996",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

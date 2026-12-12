@@ -1,0 +1,181 @@
+{
+ "id": "181-los-diez-dias-que-desaparecieron",
+ "titulo": "En 1582 la gente se fue a dormir un jueves 4… y se despertó el viernes 15 📅😴",
+ "descripcion": "Un papa decidió arreglar el calendario de un plumazo. Para hacerlo, borró diez días enteros del año.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#calendario",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "calendario gregoriano",
+  "1582",
+  "gregorio xiii",
+  "santa teresa",
+  "diez días"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "10 DÍAS BORRADOS",
+  "emojis": [
+   "📅",
+   "😴"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la bula Inter gravissimas del papa Gregorio XIII (1582) corrigió el desfase del calendario juliano, que acumulaba unos diez días de error respecto a las estaciones. En España, Portugal, los estados italianos y Polonia-Lituania al jueves 4 de octubre de 1582 le siguió el viernes 15 de octubre. Santa Teresa de Jesús murió en Alba de Tormes la noche del 4 de octubre y fue enterrada al día siguiente, ya 15 de octubre, que es su festividad. Gran Bretaña y sus colonias no cambiaron hasta 1752.",
+ "fuentes": [
+  "Gregorio XIII (1582), bula 'Inter gravissimas'",
+  "Real Academia de la Historia, 'La reforma gregoriana del calendario'",
+  "Orden del Carmelo Descalzo, cronología de santa Teresa de Jesús"
+ ],
+ "claves": [
+  "jueves",
+  "viernes",
+  "diez días",
+  "calendario",
+  "santa Teresa"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil quinientos ochenta y dos, la gente se acostó un jueves cuatro y se despertó el viernes quince.",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "😴"
+   ],
+   "rotulo": "¿Qué día es hoy?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Diez días desaparecieron de golpe. Y no fue magia: fue una orden.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪄",
+    "📜"
+   ],
+   "rotulo": "Diez días borrados",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El calendario antiguo contaba el año un poco más largo de lo que es.",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "🌍"
+   ],
+   "rotulo": "Un pequeño error",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En siglos, ese error se había convertido en diez días de retraso.",
+   "tipo": "numero",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Desfase",
+   "valor": "10",
+   "unidad": "días",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "La primavera llegaba antes de lo que decía el calendario, y la Pascua se descuadraba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌸",
+    "🥚"
+   ],
+   "rotulo": "Todo descuadrado",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que el papa Gregorio trece decidió borrar diez días de un plumazo.",
+   "tipo": "emoji",
+   "emojis": [
+    "✍️",
+    "📜"
+   ],
+   "rotulo": "Gregorio XIII",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En España, Italia, Portugal y Polonia, al jueves cuatro le siguió el viernes quince de octubre.",
+   "tipo": "emoji",
+   "emojis": [
+    "📆",
+    "➡️"
+   ],
+   "rotulo": "Del 4 al 15",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Santa Teresa de Jesús murió esa noche del día cuatro… y la enterraron al día siguiente, día quince.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕯️",
+    "📅"
+   ],
+   "rotulo": "Santa Teresa",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Inglaterra no cambió hasta casi doscientos años después.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇬🇧",
+    "⏳"
+   ],
+   "rotulo": "Ellos más tarde",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y ese calendario es el que usamos hoy en casi todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "📅"
+   ],
+   "rotulo": "Nuestro calendario",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

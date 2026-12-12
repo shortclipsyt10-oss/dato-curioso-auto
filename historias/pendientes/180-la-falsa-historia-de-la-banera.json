@@ -1,0 +1,174 @@
+{
+ "id": "180-la-falsa-historia-de-la-banera",
+ "titulo": "Se inventó la historia de la bañera como broma… y la publicaron como verdad 70 años 🛁📰",
+ "descripcion": "Un periodista escribió un artículo lleno de mentiras sobre la bañera solo para reírse. Confesó la broma… y aun así nadie dejó de creerla.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#bulos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "mencken",
+  "bañera",
+  "bulo",
+  "periodismo",
+  "1917"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "BROMA DE 70 AÑOS",
+  "emojis": [
+   "🛁",
+   "📰"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el periodista H. L. Mencken publicó 'A Neglected Anniversary' el 28 de diciembre de 1917 en el New York Evening Mail, una falsa historia de la bañera en EE. UU. (primera bañera en Cincinnati en 1842, médicos que la declaraban peligrosa, Boston prohibiendo bañarse, el presidente Millard Fillmore poniendo la primera en la Casa Blanca). En 1926 confesó que todo era inventado, pero los datos falsos siguieron apareciendo en periódicos, libros y obras de consulta durante décadas. 'Setenta años' es aproximado: se citaron al menos hasta finales de los 80.",
+ "fuentes": [
+  "H. L. Mencken (28/12/1917), 'A Neglected Anniversary', New York Evening Mail",
+  "H. L. Mencken (1926), 'Melancholy Reflections', Chicago Tribune",
+  "Curtis D. MacDougall (1940), 'Hoaxes'"
+ ],
+ "claves": [
+  "broma",
+  "bañera",
+  "inventado",
+  "confesó",
+  "presidente"
+ ],
+ "escenas": [
+  {
+   "texto": "Un periodista se inventó la historia de la bañera, y la publicaron como verdad durante décadas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "📰"
+   ],
+   "rotulo": "Un bulo con espuma",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llamaba Henry Mencken, y lo escribió en mil novecientos diecisiete.",
+   "tipo": "fecha",
+   "emojis": [
+    "✍️"
+   ],
+   "rotulo": "H. L. Mencken",
+   "anio": "1917",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Estaba aburrido por la guerra y quiso escribir algo absurdo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥱",
+    "🖋️"
+   ],
+   "rotulo": "Algo absurdo",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Contó que los médicos decían que la bañera era peligrosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "⚠️"
+   ],
+   "rotulo": "¡Peligro, bañera!",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Que una ciudad prohibió bañarse sin permiso del médico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚫",
+    "🛁"
+   ],
+   "rotulo": "Prohibido bañarse",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y que un presidente puso la primera bañera en la Casa Blanca. Nada era verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🛁"
+   ],
+   "rotulo": "Todo inventado",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero la gente lo creyó, y otros periódicos empezaron a copiarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "📰",
+    "📰"
+   ],
+   "rotulo": "Copia y pega",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Nueve años después, Mencken confesó que era una broma.",
+   "tipo": "numero",
+   "emojis": [
+    "🙋"
+   ],
+   "rotulo": "¡Era mentira!",
+   "valor": "9",
+   "unidad": "años",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y aun así, sus datos falsos siguieron saliendo en libros y periódicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🤦"
+   ],
+   "rotulo": "Nadie hizo caso",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Se repitieron como ciertos durante unos setenta años.",
+   "tipo": "numero",
+   "emojis": [
+    "📰"
+   ],
+   "valor": "70",
+   "unidad": "años",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "178-moko-el-delfin-que-rescato-ballenas",
+ "titulo": "Dos ballenas iban a morir en la playa… y un delfín llegó a rescatarlas 🐬🐋",
+ "descripcion": "En una playa de Nueva Zelanda, los rescatistas llevaban horas sin poder salvar a dos ballenas. Entonces apareció Moko.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "moko",
+  "delfín",
+  "ballenas",
+  "nueva zelanda",
+  "rescate"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "UN DELFÍN AL RESCATE",
+  "emojis": [
+   "🐬",
+   "🐋"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 10 de marzo de 2008, en la playa de Mahia (Nueva Zelanda), dos cachalotes pigmeos (una madre y su cría) quedaron varados. El agente de conservación Malcolm Smith y varios voluntarios intentaron durante cerca de hora y media devolverlos al mar, pero volvían a encallar en un banco de arena. Un delfín mular conocido por los bañistas como Moko se acercó y las ballenas le siguieron unos 200 metros hasta un canal y salieron a mar abierto. Lo recogieron Reuters, BBC y The Guardian con declaraciones de Smith.",
+ "fuentes": [
+  "BBC News (12/03/2008), 'Dolphin rescues stranded whales'",
+  "The Guardian (13/03/2008), 'Dolphin leads stranded whales back to sea'",
+  "Reuters (12/03/2008), entrevista a Malcolm Smith (Departamento de Conservación de NZ)"
+ ],
+ "claves": [
+  "ballenas",
+  "playa",
+  "delfín",
+  "Moko",
+  "mar abierto"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos ballenas iban a morir en una playa, y un delfín apareció para rescatarlas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🐬"
+   ],
+   "rotulo": "Al rescate",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pasó en Nueva Zelanda, en dos mil ocho.",
+   "tipo": "fecha",
+   "emojis": [
+    "🇳🇿"
+   ],
+   "anio": "2008",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Una ballena madre y su cría se quedaron atrapadas en la arena.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🐋"
+   ],
+   "rotulo": "Varadas",
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Un rescatista y varios voluntarios las empujaban hacia el mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🌊"
+   ],
+   "rotulo": "¡Empujen!",
+   "fondo": "mar",
+   "personajes": [
+    "hombre",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pero un banco de arena las desorientaba, y volvían a encallar una y otra vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔁",
+    "😟"
+   ],
+   "rotulo": "Otra vez no",
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo intentaron durante casi hora y media.",
+   "tipo": "numero",
+   "emojis": [
+    "⏱️"
+   ],
+   "valor": "90",
+   "unidad": "minutos",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Entonces llegó Moko, un delfín juguetón famoso entre los bañistas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐬",
+    "😄"
+   ],
+   "rotulo": "Moko",
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se acercó a las ballenas, y ellas le siguieron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐬",
+    "🐋"
+   ],
+   "rotulo": "Síganme",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Las guió por un canal estrecho hasta mar abierto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧭",
+    "🌊"
+   ],
+   "rotulo": "Por aquí",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Las ballenas no volvieron. Y Moko regresó a la playa a jugar con la gente.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐬",
+    "🎉"
+   ],
+   "rotulo": "¡Salvadas!",
+   "fondo": "mar",
+   "personajes": [
+    "gente",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

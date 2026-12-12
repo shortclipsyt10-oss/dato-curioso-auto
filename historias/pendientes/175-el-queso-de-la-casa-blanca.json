@@ -1,0 +1,174 @@
+{
+ "id": "175-el-queso-de-la-casa-blanca",
+ "titulo": "Un presidente recibió un queso de 600 kilos… y abrió la Casa Blanca para comérselo 🧀🏛️",
+ "descripcion": "Un granjero regaló al presidente Andrew Jackson un queso gigante. No sabía qué hacer con él… así que invitó a todo el que quisiera venir.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#comida",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "queso gigante",
+  "andrew jackson",
+  "casa blanca",
+  "1837",
+  "historia"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "QUESO DE 600 KILOS",
+  "emojis": [
+   "🧀",
+   "🏛️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el coronel Thomas S. Meacham, quesero de Sandy Creek (Nueva York), regaló a Andrew Jackson un queso cheddar de unas 1.400 libras (unos 635 kg). Jackson lo guardó cerca de un año y lo ofreció al público en la recepción abierta del 22 de febrero de 1837; los relatos de la época cuentan que la multitud se lo comió en unas dos horas. Que el olor durase semanas y que su sucesor Van Buren tuviera que ventilar la sala aparece en crónicas posteriores; se narra con 'dicen'.",
+ "fuentes": [
+  "Archivo de la White House Historical Association, 'The Big Block of Cheese'",
+  "Biblioteca del Congreso, crónicas de la recepción del 22/02/1837",
+  "Smithsonian Magazine (2014), 'The White House's Big Cheese'"
+ ],
+ "claves": [
+  "queso",
+  "seiscientos kilos",
+  "Casa Blanca",
+  "dos horas",
+  "olor"
+ ],
+ "escenas": [
+  {
+   "texto": "Un presidente de Estados Unidos recibió de regalo un queso de más de seiscientos kilos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧀",
+    "🏛️"
+   ],
+   "rotulo": "Un queso gigante",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se lo mandó un granjero de Nueva York para el presidente Andrew Jackson.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🎁"
+   ],
+   "rotulo": "Un regalo",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pesaba más de seiscientos kilos y era más alto que una mesa.",
+   "tipo": "numero",
+   "emojis": [
+    "🧀"
+   ],
+   "valor": "635",
+   "unidad": "kilos",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Jackson no sabía qué hacer con él, y lo dejó guardado casi un año.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "🧀"
+   ],
+   "rotulo": "¿Y ahora qué?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Hasta que en mil ochocientos treinta y siete tuvo una idea.",
+   "tipo": "fecha",
+   "emojis": [
+    "💡"
+   ],
+   "anio": "1837",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Abrió la Casa Blanca a todo el que quisiera venir a probarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "🧀"
+   ],
+   "rotulo": "¡Pasen y coman!",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Llegaron miles de personas con cuchillos, empujándose por un trozo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔪",
+    "👥"
+   ],
+   "rotulo": "La gran cola",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En unas dos horas se lo comieron entero.",
+   "tipo": "numero",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Ni las migas",
+   "valor": "2",
+   "unidad": "horas",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Dicen que la Casa Blanca olió a queso durante semanas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤢",
+    "🧀"
+   ],
+   "rotulo": "Olor a queso",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y su sucesor tuvo que abrir todas las ventanas para airearla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪟",
+    "💨"
+   ],
+   "rotulo": "¡Ventilen!",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

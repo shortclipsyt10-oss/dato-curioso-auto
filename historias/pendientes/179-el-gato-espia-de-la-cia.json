@@ -1,0 +1,175 @@
+{
+ "id": "179-el-gato-espia-de-la-cia",
+ "titulo": "La CIA convirtió a un gato en espía… y el gato tenía otros planes 🐈🎧",
+ "descripcion": "En los años sesenta, la CIA metió un micrófono dentro de un gato para espiar conversaciones. El problema fue el propio gato.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#gatos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "acoustic kitty",
+  "cia",
+  "gato espía",
+  "guerra fría",
+  "espionaje"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "GATO ESPÍA",
+  "emojis": [
+   "🐈",
+   "🎧"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el proyecto 'Acoustic Kitty' de la CIA (años 60) implantó un micrófono, un transmisor y una antena (por la cola) en un gato. Un memorando de 1967 desclasificado en 2001 ('Views on Trained Cats') concluyó que no era práctico. Discutido: el exagente Victor Marchetti contó que en la primera prueba un taxi atropelló al gato y que costó millones; Robert Wallace, exdirector de la Oficina de Servicios Técnicos de la CIA, dijo que al gato le quitaron el equipo y vivió. Por eso va con escena 'duda'.",
+ "fuentes": [
+  "CIA (1967), memorando 'Views on Trained Cats', desclasificado en 2001 (National Security Archive)",
+  "Robert Wallace y H. Keith Melton (2008), 'Spycraft'",
+  "The Telegraph (2001), 'CIA's cat spies'"
+ ],
+ "claves": [
+  "CIA",
+  "gato",
+  "micrófono",
+  "espiar",
+  "hambre"
+ ],
+ "escenas": [
+  {
+   "texto": "La CIA intentó convertir a un gato en espía, pero el gato tenía otros planes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🕵️"
+   ],
+   "rotulo": "Agente gato",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Fue en los años sesenta, en plena Guerra Fría.",
+   "tipo": "fecha",
+   "emojis": [
+    "🕵️"
+   ],
+   "anio": "1960",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "La idea: un gato puede pasear junto a cualquiera sin que nadie sospeche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🤫"
+   ],
+   "rotulo": "Nadie sospecha",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Le pusieron un micrófono en la oreja y una antena escondida en la cola.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎧",
+    "📡"
+   ],
+   "rotulo": "Gato con antena",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Lo entrenaron para que fuera a escuchar conversaciones.",
+   "tipo": "emoji",
+   "emojis": [
+    "👂",
+    "🗣️"
+   ],
+   "rotulo": "Misión: escuchar",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero había un problema: cuando tenía hambre, se iba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🐈"
+   ],
+   "rotulo": "¿Comida?",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y si veía algo interesante, se olvidaba de la misión.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦋",
+    "😼"
+   ],
+   "rotulo": "Misión olvidada",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Un exagente contó que en su primera misión lo atropelló un taxi. Otros dicen que vivió tranquilo.",
+   "tipo": "duda",
+   "emojis": [
+    "🚕",
+    "🐈"
+   ],
+   "sello": "¿VERDAD?",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Un informe secreto concluyó que entrenar gatos espía no era práctico.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "❌"
+   ],
+   "rotulo": "Proyecto cancelado",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cualquiera que tenga gato podía habérselo dicho.",
+   "tipo": "emoji",
+   "emojis": [
+    "😹",
+    "🐈"
+   ],
+   "rotulo": "Los gatos no obedecen",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

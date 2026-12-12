@@ -1,0 +1,175 @@
+{
+ "id": "176-el-verdadero-robinson-crusoe",
+ "titulo": "Pidió que lo dejaran en una isla desierta… y vivió allí 4 años solo 🏝️🐐",
+ "descripcion": "Un marinero escocés se peleó con su capitán y prefirió quedarse en una isla del Pacífico. Su historia acabó dando la vuelta al mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#aventura",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "alexander selkirk",
+  "robinson crusoe",
+  "isla",
+  "juan fernández",
+  "náufrago"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "4 AÑOS SOLO",
+  "emojis": [
+   "🏝️",
+   "🐐"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1704 el marinero escocés Alexander Selkirk, en desacuerdo con el capitán del Cinque Ports, pidió quedarse en la isla Más a Tierra (archipiélago Juan Fernández, Chile). El barco se hundió poco después. Vivió allí 4 años y 4 meses: cazaba cabras, domesticó gatos asilvestrados contra las ratas y leía la Biblia. Lo rescató Woodes Rogers en febrero de 1709. Se considera la principal inspiración de 'Robinson Crusoe' (Daniel Defoe, 1719), aunque Defoe nunca lo confirmó; por eso se dice 'se cree'. En 1966 Chile rebautizó la isla como Isla Robinson Crusoe.",
+ "fuentes": [
+  "Woodes Rogers (1712), 'A Cruising Voyage Round the World'",
+  "Richard Steele (1713), 'The Englishman', n.º 26",
+  "Diana Souhami (2001), 'Selkirk's Island'"
+ ],
+ "claves": [
+  "isla",
+  "solo",
+  "cabras",
+  "gatos",
+  "Robinson Crusoe"
+ ],
+ "escenas": [
+  {
+   "texto": "Un marinero pidió que lo abandonaran en una isla desierta, y vivió allí cuatro años solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🧔"
+   ],
+   "rotulo": "Solo en una isla",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llamaba Alexander Selkirk, y fue en mil setecientos cuatro.",
+   "tipo": "fecha",
+   "emojis": [
+    "⛵"
+   ],
+   "rotulo": "Alexander Selkirk",
+   "anio": "1704",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pensaba que su barco estaba podrido, y discutió con el capitán.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛵",
+    "😡"
+   ],
+   "rotulo": "¡Este barco se hunde!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Prefirió quedarse en una isla frente a Chile, y el barco se fue sin él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "👋"
+   ],
+   "rotulo": "Se quedó",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Tenía razón: poco después, aquel barco se hundió.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "⛵"
+   ],
+   "rotulo": "¡Se hundió!",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En la isla cazaba cabras corriendo descalzo, y se hizo ropa con su piel.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🦶"
+   ],
+   "rotulo": "Ropa de cabra",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Domesticó gatos para que las ratas no le mordieran los pies por la noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🐀"
+   ],
+   "rotulo": "Gatos guardianes",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pasó allí cuatro años y cuatro meses.",
+   "tipo": "numero",
+   "emojis": [
+    "🏝️"
+   ],
+   "valor": "4",
+   "unidad": "años",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Cuando lo rescataron, se le había olvidado hablar con fluidez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "😶"
+   ],
+   "rotulo": "¡Rescatado!",
+   "fondo": "mar",
+   "personajes": [
+    "explorador",
+    "marinero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se cree que su historia inspiró la novela Robinson Crusoe, y hoy esa isla se llama así.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "🏝️"
+   ],
+   "rotulo": "Isla Robinson Crusoe",
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
