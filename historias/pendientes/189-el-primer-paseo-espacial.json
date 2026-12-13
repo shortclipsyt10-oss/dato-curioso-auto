@@ -1,0 +1,181 @@
+{
+ "id": "189-el-primer-paseo-espacial",
+ "titulo": "El primer hombre que salió al espacio… no cabía para volver a entrar 🧑‍🚀🎈",
+ "descripcion": "En 1965 Alexéi Leónov flotó doce minutos fuera de su nave. El problema llegó al intentar regresar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#astronautas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "leonov",
+  "voskhod 2",
+  "paseo espacial",
+  "1965",
+  "cosmonauta"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "NO CABÍA",
+  "emojis": [
+   "🧑‍🚀",
+   "🎈"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 18 de marzo de 1965 el cosmonauta soviético Alexéi Leónov, en la misión Vosjod 2, hizo el primer paseo espacial (unos 12 minutos fuera). Su traje se infló en el vacío y no cabía por la esclusa; él mismo bajó la presión del traje soltando aire por una válvula y entró de cabeza, al revés de lo previsto. Después, la nave aterrizó lejos del punto previsto, en los bosques nevados de los Urales, y los dos cosmonautas pasaron la noche en el bosque antes de ser rescatados. Leónov lo contó en sus memorias.",
+ "fuentes": [
+  "Alexei Leonov y David Scott (2004), 'Two Sides of the Moon'",
+  "NASA History, 'Voskhod 2'",
+  "Agencia Espacial Europea (2015), 50 aniversario del primer paseo espacial"
+ ],
+ "claves": [
+  "Leónov",
+  "traje",
+  "esclusa",
+  "doce minutos",
+  "nieve"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos sesenta y cinco, el primer hombre que salió al espacio casi no pudo volver a entrar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "🌌"
+   ],
+   "rotulo": "18 de marzo de 1965",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Se llamaba Alexéi Leónov y salió de su nave atado con una cuerda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️",
+    "🪢"
+   ],
+   "rotulo": "Alexéi Leónov",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Flotó doce minutos sobre la Tierra. Nadie lo había hecho nunca.",
+   "tipo": "numero",
+   "valor": "12",
+   "unidad": "minutos",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Fuera de la nave",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Pero en el vacío, su traje se infló como un globo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "😳"
+   ],
+   "rotulo": "Como un globo",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Ya no le cabía por la puerta de la nave.",
+   "tipo": "versus",
+   "emojis": [
+    "🧑‍🚀",
+    "🚪"
+   ],
+   "rotulos": [
+    "Traje",
+    "Puerta"
+   ],
+   "rotulo": "No cabe",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Sin avisar a nadie, abrió una válvula y soltó aire de su propio traje.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🔧"
+   ],
+   "rotulo": "Plan arriesgado",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "El traje se encogió un poco, y entró… de cabeza, al revés de lo previsto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙃",
+    "🛰️"
+   ],
+   "rotulo": "¡Dentro!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y el viaje de vuelta tampoco fue tranquilo: aterrizaron lejísimos, en un bosque nevado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌲",
+    "❄️"
+   ],
+   "rotulo": "Perdidos",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasaron la noche en la nieve, junto a la cápsula, hasta que llegaron a rescatarlos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🚁"
+   ],
+   "rotulo": "Rescate",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Volvieron como héroes. Y Leónov, que además pintaba, dibujó lo que había visto ahí fuera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "🏅"
+   ],
+   "rotulo": "Héroe y pintor",
+   "fondo": "ciudad",
+   "personajes": [
+    "explorador",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

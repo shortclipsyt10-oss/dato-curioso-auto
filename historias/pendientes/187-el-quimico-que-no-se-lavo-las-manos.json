@@ -1,0 +1,176 @@
+{
+ "id": "187-el-quimico-que-no-se-lavo-las-manos",
+ "titulo": "Un químico no se lavó las manos antes de cenar… y descubrió la sacarina 🍞🧪",
+ "descripcion": "En 1879 un pan sabía demasiado dulce. El culpable estaba en los dedos de Constantin Fahlberg.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#inventos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sacarina",
+  "fahlberg",
+  "1879",
+  "johns hopkins",
+  "inventos por accidente"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "NO SE LAVÓ LAS MANOS",
+  "emojis": [
+   "🍞",
+   "🧪"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Constantin Fahlberg descubrió la sacarina en 1879 en el laboratorio de Ira Remsen en la Universidad Johns Hopkins (Baltimore); él mismo contó que notó el sabor dulce en el pan durante la cena porque no se había lavado bien las manos, y volvió al laboratorio a probar sus compuestos. Publicaron juntos el hallazgo en 1879, pero en 1884-1886 Fahlberg lo patentó solo y se hizo rico, lo que enfureció a Remsen. Probar sustancias de laboratorio es peligroso: no se recomienda.",
+ "fuentes": [
+  "Fahlberg y Remsen (1879), Berichte der deutschen chemischen Gesellschaft",
+  "Science History Institute, 'The Pursuit of Sweet: A History of Saccharin'",
+  "American Chemical Society, historia de la sacarina"
+ ],
+ "claves": [
+  "sacarina",
+  "manos",
+  "pan",
+  "dulce",
+  "patentó"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil ochocientos setenta y nueve, un químico se sentó a cenar sin lavarse las manos… y cambió la historia del azúcar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🤲"
+   ],
+   "rotulo": "Baltimore, 1879",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Se llamaba Constantin Fahlberg y trabajaba todo el día con productos del alquitrán.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "⚗️"
+   ],
+   "rotulo": "Constantin Fahlberg",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Esa noche, el pan le supo extrañamente dulce.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🍬"
+   ],
+   "rotulo": "¿Pan dulce?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se chupó los dedos. Dulces también. El sabor venía de sus manos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👆",
+    "😲"
+   ],
+   "rotulo": "Sus dedos",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Volvió corriendo al laboratorio y se puso a probar sus frascos uno a uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "🧪"
+   ],
+   "rotulo": "¡Al laboratorio!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Una locura peligrosa, por cierto. No lo hagas nunca.",
+   "tipo": "sello",
+   "emojis": [
+    "⚠️"
+   ],
+   "sello": "PELIGRO",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Al final lo encontró: una sustancia cientos de veces más dulce que el azúcar.",
+   "tipo": "numero",
+   "valor": "300",
+   "unidad": "veces más dulce",
+   "emojis": [
+    "🍬"
+   ],
+   "rotulo": "Sacarina",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "La publicó junto a su jefe, el profesor Remsen. Pero años después la patentó él solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "💰"
+   ],
+   "rotulo": "La patente",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Fahlberg se hizo rico con fábricas de sacarina. Remsen, dicen, nunca se lo perdonó.",
+   "tipo": "versus",
+   "emojis": [
+    "🤑",
+    "😠"
+   ],
+   "rotulos": [
+    "Fahlberg",
+    "Remsen"
+   ],
+   "rotulo": "Amigos… o no",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y así, un descuido en la cena nos dio uno de los primeros edulcorantes del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "🍬"
+   ],
+   "rotulo": "Gracias, manos sucias",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

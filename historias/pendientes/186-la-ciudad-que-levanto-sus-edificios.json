@@ -1,0 +1,182 @@
+{
+ "id": "186-la-ciudad-que-levanto-sus-edificios",
+ "titulo": "Chicago levantó sus edificios con gatos… con la gente todavía dentro 🏨🔧",
+ "descripcion": "Para construir alcantarillas, Chicago decidió subir la ciudad entera. Hasta los hoteles, con los clientes dentro.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#ingenieria",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "chicago",
+  "1860",
+  "pullman",
+  "tremont house",
+  "alcantarillado"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SUBIERON LA CIUDAD",
+  "emojis": [
+   "🏨",
+   "🔧"
+  ]
+ },
+ "nota_veracidad": "Comprobado: entre 1855 y la década de 1860 Chicago elevó el nivel de sus calles varios pies para instalar un alcantarillado (plan del ingeniero Ellis Chesbrough), y muchos edificios se levantaron con gatos de tornillo. En 1861 George Pullman y sus socios elevaron el hotel Tremont House, de ladrillo, con cientos de obreros girando gatos a la vez mientras el hotel seguía abierto. Que los clientes no notaran nada procede de relatos de la época y probablemente esté exagerado, por eso va como 'dicen que'.",
+ "fuentes": [
+  "Chicago History Museum / Encyclopedia of Chicago, 'Raising Chicago's Streets'",
+  "WTTW Chicago, 'The Raising of Chicago'",
+  "David Garrard Lowe, 'Lost Chicago'"
+ ],
+ "claves": [
+  "Chicago",
+  "barro",
+  "gatos",
+  "hotel",
+  "dentro"
+ ],
+ "escenas": [
+  {
+   "texto": "A mediados del siglo diecinueve, Chicago se hundía en el barro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🟫"
+   ],
+   "rotulo": "Chicago, 1855",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "La ciudad estaba construida casi a ras del lago y el agua sucia no tenía por dónde salir.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🦠"
+   ],
+   "rotulo": "Sin alcantarillas",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Un ingeniero tuvo una idea loca: poner las alcantarillas encima del suelo… y subir las calles.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🛣️"
+   ],
+   "rotulo": "¡Subamos la ciudad!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero si subían las calles, los edificios se quedaban como en un sótano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏚️",
+    "⬇️"
+   ],
+   "rotulo": "Problema",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Así que decidieron levantar también los edificios.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏢",
+    "⬆️"
+   ],
+   "rotulo": "Todo hacia arriba",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En mil ochocientos sesenta y uno, un joven llamado George Pullman levantó el gran hotel Tremont House.",
+   "tipo": "fecha",
+   "anio": 1861,
+   "emojis": [
+    "🏨"
+   ],
+   "rotulo": "Tremont House",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Colocó cientos de gatos de tornillo bajo el edificio, con un obrero en cada uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔧",
+    "👷"
+   ],
+   "rotulo": "Cientos de gatos",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente",
+    "multitud"
+   ]
+  },
+  {
+   "texto": "A una señal, todos giraban un poquito a la vez, y el hotel subía centímetro a centímetro.",
+   "tipo": "emoji",
+   "emojis": [
+    "⬆️",
+    "🏨"
+   ],
+   "rotulo": "¡Todos a la vez!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y el hotel nunca cerró. Dicen que los clientes ni se enteraron de que estaban subiendo.",
+   "tipo": "duda",
+   "emojis": [
+    "🛏️",
+    "☕"
+   ],
+   "sello": "¿EXAGERADO?",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Gracias a esa locura, Chicago tuvo una de las primeras grandes redes de alcantarillado de Estados Unidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏙️",
+    "✅"
+   ],
+   "rotulo": "Funcionó",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

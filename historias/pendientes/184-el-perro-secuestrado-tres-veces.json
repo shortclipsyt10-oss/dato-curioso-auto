@@ -1,0 +1,181 @@
+{
+ "id": "184-el-perro-secuestrado-tres-veces",
+ "titulo": "Secuestraron al perro de una poeta tres veces… y ella fue a rescatarlo en persona 🐶💰",
+ "descripcion": "En el Londres de 1840 había bandas que robaban perros para pedir rescate. Elizabeth Barrett pagó tres veces por Flush.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "flush",
+  "elizabeth barrett browning",
+  "londres",
+  "secuestro de perros",
+  "virginia woolf"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SECUESTRADO 3 VECES",
+  "emojis": [
+   "🐶",
+   "💰"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Flush, cocker spaniel de la poeta Elizabeth Barrett (luego Browning), fue robado tres veces por ladrones de perros de Londres (1843, 1844 y 1846), que cobraban rescates. La tercera vez, en septiembre de 1846, ella fue en persona a Shoreditch para negociar y pagó seis guineas, contra la opinión de su familia. Ese mismo mes (12 de septiembre) se casó en secreto con Robert Browning y, una semana después, huyó con él a Italia llevándose a Flush. Virginia Woolf publicó 'Flush: una biografía' en 1933.",
+ "fuentes": [
+  "Elizabeth Barrett Browning, cartas a Robert Browning (septiembre de 1846)",
+  "Virginia Woolf (1933), 'Flush: A Biography'",
+  "History Today, 'Who's Afraid of the Dog-Banditti?'"
+ ],
+ "claves": [
+  "Flush",
+  "rescate",
+  "tres veces",
+  "Londres",
+  "biografía"
+ ],
+ "escenas": [
+  {
+   "texto": "En el Londres de mil ochocientos cuarenta, una banda secuestraba perros de ricos… y pedía rescate.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "💰"
+   ],
+   "rotulo": "Ladrones de perros",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Su víctima favorita era Flush, el perro de la poeta Elizabeth Barrett.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "📖"
+   ],
+   "rotulo": "Flush",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La primera vez se lo robaron en plena calle. Ella pagó y Flush volvió.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "secuestro",
+   "emojis": [
+    "🐶"
+   ],
+   "rotulo": "Primera vez",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Tiempo después, otra vez. Y ella volvió a pagar.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "secuestros",
+   "emojis": [
+    "🐶"
+   ],
+   "rotulo": "Otra vez",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "La tercera vez, los ladrones pidieron más dinero. Su familia le dijo que no pagara.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙅",
+    "💷"
+   ],
+   "rotulo": "¡Ni un penique!",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que Elizabeth, que casi nunca salía de casa, subió a un carruaje y fue ella misma al barrio de los ladrones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🏚️"
+   ],
+   "rotulo": "Al rescate",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pagó seis guineas, y Flush volvió a casa sano y salvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏠"
+   ],
+   "rotulo": "¡Libre!",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ese mismo mes, Elizabeth se casó en secreto con el poeta Robert Browning.",
+   "tipo": "emoji",
+   "emojis": [
+    "💍",
+    "🤫"
+   ],
+   "rotulo": "Boda secreta",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Y huyeron juntos a Italia… con Flush, claro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇮🇹",
+    "🐕"
+   ],
+   "rotulo": "Rumbo a Italia",
+   "fondo": "campo",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Casi un siglo después, la escritora Virginia Woolf escribió un libro entero sobre él: la biografía de un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🐶"
+   ],
+   "rotulo": "Su propia biografía",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

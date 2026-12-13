@@ -1,0 +1,176 @@
+{
+ "id": "185-el-discurso-del-perro-del-presidente",
+ "titulo": "Acusaron a Roosevelt de gastar millones para buscar a su perro… y respondió así 🐕🇺🇸",
+ "descripcion": "En 1944 circuló el rumor de que un barco de guerra había vuelto a buscar a Fala. Roosevelt contestó con el discurso más gracioso de su carrera.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "fala",
+  "roosevelt",
+  "discurso",
+  "1944",
+  "perro"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "EL DISCURSO DEL PERRO",
+  "emojis": [
+   "🐕",
+   "🎤"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 23 de septiembre de 1944, en una cena del sindicato Teamsters en Washington, Franklin D. Roosevelt pronunció el llamado 'discurso de Fala', respondiendo con ironía al rumor republicano de que había mandado un destructor a recoger a su perro olvidado en las islas Aleutianas. Roosevelt dijo que no le importaban los ataques contra él o su familia, pero que Fala sí estaba molesto. El rumor nunca se probó. Fala tiene una estatua junto a Roosevelt en su memorial de Washington.",
+ "fuentes": [
+  "Franklin D. Roosevelt Presidential Library, 'Address at a Union Dinner' (23/09/1944)",
+  "National Park Service, Franklin Delano Roosevelt Memorial: Fala"
+ ],
+ "claves": [
+  "Fala",
+  "rumor",
+  "millones",
+  "discurso",
+  "estatua"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos cuarenta y cuatro, el presidente de Estados Unidos fue acusado de algo muy raro: gastar millones… en su perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "💵"
+   ],
+   "rotulo": "Un escándalo",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El perro se llamaba Fala, y Franklin Roosevelt lo llevaba a todas partes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Fala",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Tras un viaje a unas islas de Alaska, empezó a correr un rumor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🗣️"
+   ],
+   "rotulo": "El rumor",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Decían que se habían olvidado a Fala allí… y que el presidente mandó un barco de guerra a buscarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🐕"
+   ],
+   "rotulo": "¿Un barco por un perro?",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Y que el viaje había costado millones de dólares a los contribuyentes.",
+   "tipo": "emoji",
+   "emojis": [
+    "💵",
+    "💸"
+   ],
+   "rotulo": "Según el rumor",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Nunca se demostró. Y Roosevelt respondió en un discurso que todos recuerdan.",
+   "tipo": "duda",
+   "emojis": [
+    "🚢"
+   ],
+   "sello": "SIN PRUEBAS",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Dijo que a él no le importaba que lo atacaran a él, a su esposa o a sus hijos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎤"
+   ],
+   "rotulo": "Muy serio…",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "multitud"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero que Fala sí estaba muy ofendido, y que no había vuelto a ser el mismo perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "😤"
+   ],
+   "rotulo": "Fala, ofendido",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El público estalló en carcajadas. El rumor quedó en ridículo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "👏"
+   ],
+   "rotulo": "Carcajadas",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy, en Washington, hay una estatua de Roosevelt… y a su lado, de bronce, está Fala.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗽",
+    "🐕"
+   ],
+   "rotulo": "Juntos para siempre",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

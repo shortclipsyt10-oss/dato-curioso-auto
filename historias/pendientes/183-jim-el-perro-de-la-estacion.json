@@ -1,0 +1,192 @@
+{
+ "id": "183-jim-el-perro-de-la-estacion",
+ "titulo": "El perro que pedía dinero en una estación… para ayudar a huérfanos 🐕🪙",
+ "descripcion": "Jim llevaba una hucha a la espalda y ladraba por cada moneda. Hoy sigue en la estación de Slough, dentro de una vitrina.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "station jim",
+  "slough",
+  "perro",
+  "tren",
+  "1894"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PERRO RECAUDADOR",
+  "emojis": [
+   "🐕",
+   "🪙"
+  ]
+ },
+ "nota_veracidad": "Comprobado: 'Station Jim' fue un perro de la estación de Slough (Inglaterra) que entre 1894 y 1896 recogió donativos con una hucha atada al lomo para el fondo de viudas y huérfanos de los trabajadores del Great Western Railway. Murió en 1896 y fue disecado; sigue expuesto en una vitrina en la estación. Se le atribuye haber recaudado unas 40 libras, cifra de la época que no hemos verificado con documento original, por eso no se usa en el título.",
+ "fuentes": [
+  "Slough Observer (2021), 'The meaning behind the stuffed dog at Slough train station'",
+  "Ian Visits (2017), 'A glass case, a dead dog, and Slough train station'",
+  "Atlas Obscura, 'Station Jim'"
+ ],
+ "claves": [
+  "Jim",
+  "hucha",
+  "estación",
+  "huérfanos",
+  "ladraba"
+ ],
+ "escenas": [
+  {
+   "texto": "En una estación de tren de Inglaterra trabajaba un recaudador muy especial: un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚂"
+   ],
+   "rotulo": "Slough, 1894",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Se llamaba Jim, y llegó a la estación de Slough siendo un cachorro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶"
+   ],
+   "rotulo": "Jim",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los ferroviarios le enseñaron trucos: sentarse, saludar, hacerse el muerto… y algo más útil.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "✨"
+   ],
+   "rotulo": "Muy listo",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Le ataron una hucha al lomo para pedir dinero a los viajeros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🪙"
+   ],
+   "rotulo": "Una hucha",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Era para ayudar a las viudas y los huérfanos de los trabajadores del tren.",
+   "tipo": "emoji",
+   "emojis": [
+    "👩",
+    "👧"
+   ],
+   "rotulo": "Para las familias",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Cada vez que alguien echaba una moneda, Jim ladraba para dar las gracias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "🗣️"
+   ],
+   "rotulo": "¡Guau!",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se paseaba por los andenes e incluso se subía a los trenes buscando donantes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "🐕"
+   ],
+   "rotulo": "De vagón en vagón",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Trabajó así unos dos años, hasta su muerte en mil ochocientos noventa y seis.",
+   "tipo": "fecha",
+   "anio": 1896,
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Fin del servicio",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Pero sus compañeros no quisieron despedirse de él del todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💐"
+   ],
+   "rotulo": "Un último homenaje",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo disecaron y lo pusieron en una vitrina… con su hucha, para que siguiera recaudando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪟",
+    "🪙"
+   ],
+   "rotulo": "Sigue trabajando",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y más de un siglo después, Jim sigue en la estación de Slough saludando a los viajeros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "❤️"
+   ],
+   "rotulo": "Todavía allí",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

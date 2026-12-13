@@ -1,0 +1,186 @@
+{
+ "id": "182-el-cadaver-que-engano-a-hitler",
+ "titulo": "El cadáver con una maleta falsa que engañó a Hitler 🕵️📜",
+ "descripcion": "En 1943 los británicos dejaron un cuerpo con cartas falsas en una playa de España. Hitler se lo creyó todo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#segundaguerramundial",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "operación mincemeat",
+  "huelva",
+  "1943",
+  "engaño",
+  "segunda guerra mundial"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "ENGAÑÓ A HITLER",
+  "emojis": [
+   "🕵️",
+   "📜"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la Operación Mincemeat (abril de 1943). El submarino británico HMS Seraph dejó frente a Huelva el cuerpo de Glyndwr Michael, un galés sin hogar fallecido, vestido como el falso 'mayor William Martin' de los Royal Marines, con cartas que situaban el desembarco aliado en Grecia y Cerdeña. Los documentos llegaron a los alemanes y Hitler ordenó reforzar Grecia y Cerdeña; el desembarco real fue en Sicilia en julio de 1943. La identidad real se confirmó públicamente en 1996-1998 y su tumba en Huelva lleva hoy su nombre.",
+ "fuentes": [
+  "Ewen Montagu (1953), 'The Man Who Never Was'",
+  "Ben Macintyre (2010), 'Operation Mincemeat'",
+  "The National Archives (Reino Unido), expedientes CAB 154 y ADM 223"
+ ],
+ "claves": [
+  "Hitler",
+  "cartas falsas",
+  "Huelva",
+  "Sicilia",
+  "Grecia"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos cuarenta y tres, un cuerpo apareció flotando en una playa de Huelva. Llevaba una maleta llena de secretos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "💼"
+   ],
+   "rotulo": "Huelva, 1943",
+   "fondo": "mar",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los papeles decían que era el mayor William Martin, un oficial británico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪪"
+   ],
+   "rotulo": "¿Mayor Martin?",
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Y en la maleta había cartas secretas: los aliados iban a invadir Grecia y Cerdeña.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🗺️"
+   ],
+   "rotulo": "Planes secretos",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero todo era mentira. El mayor Martin nunca existió.",
+   "tipo": "sello",
+   "emojis": [
+    "🪪"
+   ],
+   "sello": "FALSO",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Dos agentes británicos le inventaron una vida entera: entradas de teatro, cartas de amor de una novia y hasta una factura sin pagar.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🎟️",
+     "Entradas de teatro"
+    ],
+    [
+     "💌",
+     "Cartas de amor"
+    ],
+    [
+     "🧾",
+     "Una factura"
+    ]
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Un submarino dejó el cuerpo frente a la costa para que el mar lo llevara a la orilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🌙"
+   ],
+   "rotulo": "Sin que nadie lo viera",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Las cartas llegaron a manos alemanas… y Hitler se lo creyó.",
+   "tipo": "emoji",
+   "emojis": [
+    "📨",
+    "😤"
+   ],
+   "rotulo": "Se lo tragó",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Mandó tropas y barcos a vigilar Grecia y Cerdeña.",
+   "tipo": "versus",
+   "emojis": [
+    "🇬🇷",
+    "🇮🇹"
+   ],
+   "rotulos": [
+    "Grecia",
+    "Sicilia"
+   ],
+   "rotulo": "¿Dónde atacarán?",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pero en julio, los aliados desembarcaron en Sicilia, mucho menos vigilada.",
+   "tipo": "fecha",
+   "anio": 1943,
+   "emojis": [
+    "⚓"
+   ],
+   "rotulo": "Sicilia",
+   "fondo": "mar",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El hombre de la maleta era en realidad Glyndwr Michael, un galés sin hogar. Hoy su tumba en Huelva lleva por fin su verdadero nombre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪦",
+    "💐"
+   ],
+   "rotulo": "Glyndwr Michael",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
