@@ -1,0 +1,171 @@
+{
+ "id": "196-el-falso-panico-de-los-marcianos",
+ "titulo": "Una radio anunció una invasión marciana… y el pánico lo exageraron los periódicos 📻👽",
+ "descripcion": "En 1938 Orson Welles contó por radio un ataque marciano. Lo que pasó después no fue lo que dijeron los periódicos.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#radio",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "orson welles",
+  "la guerra de los mundos",
+  "1938",
+  "radio",
+  "pánico"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿INVASIÓN MARCIANA?",
+  "emojis": [
+   "📻",
+   "👽"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 30 de octubre de 1938 el Mercury Theatre de Orson Welles emitió en CBS una adaptación de 'La guerra de los mundos' en forma de noticiario. Al día siguiente muchos periódicos hablaron de pánico masivo. Investigaciones posteriores (Pooley y Socolow, 2013; A. Brad Schwartz, 2015) muestran que la audiencia era pequeña y que hubo personas asustadas y llamadas a policía y periódicos, pero no un pánico nacional; la prensa, que competía con la radio, exageró. El alcance real del susto sigue discutido, por eso hay escena de duda.",
+ "fuentes": [
+  "Jefferson Pooley y Michael J. Socolow (2013), 'The Myth of the War of the Worlds Panic', Slate",
+  "A. Brad Schwartz (2015), 'Broadcast Hysteria', Hill and Wang",
+  "The New York Times, 31 de octubre de 1938"
+ ],
+ "claves": [
+  "marcianos",
+  "radio",
+  "periódicos",
+  "pánico",
+  "Welles"
+ ],
+ "escenas": [
+  {
+   "texto": "La noche en que los marcianos invadieron Estados Unidos… al menos, según la radio.",
+   "tipo": "emoji",
+   "emojis": [
+    "📻",
+    "👽"
+   ],
+   "rotulo": "1938",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "El treinta de octubre de mil novecientos treinta y ocho, un joven Orson Welles hizo un programa de radio muy especial.",
+   "tipo": "fecha",
+   "anio": 1938,
+   "emojis": [
+    "🎙️"
+   ],
+   "rotulo": "Orson Welles",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Contó La guerra de los mundos como si fuera un noticiario en directo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "👽"
+   ],
+   "rotulo": "Noticias falsas",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Reporteros inventados describían máquinas marcianas atacando Nueva Jersey.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛸",
+    "🔥"
+   ],
+   "rotulo": "¡Ataque!",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Al día siguiente, los periódicos dijeron que todo el país había entrado en pánico.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😱"
+   ],
+   "rotulo": "¡Pánico!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Pero los historiadores revisaron los datos, y la historia era otra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "📊"
+   ],
+   "rotulo": "Los datos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Muy poca gente escuchaba ese programa. Y casi todos sabían que era ficción.",
+   "tipo": "emoji",
+   "emojis": [
+    "👂",
+    "📻"
+   ],
+   "rotulo": "Poca audiencia",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Algunos sí se asustaron y llamaron a la policía. Pero no hubo un pánico nacional.",
+   "tipo": "duda",
+   "emojis": [
+    "📞",
+    "😨"
+   ],
+   "sello": "¿PÁNICO?",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Los periódicos competían con la radio, y les venía bien decir que era peligrosa.",
+   "tipo": "versus",
+   "emojis": [
+    "📰",
+    "📻"
+   ],
+   "rotulos": [
+    "Periódicos",
+    "Radio"
+   ],
+   "rotulo": "Rivales",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "El que salió ganando fue Welles: el escándalo lo hizo famoso y acabó en Hollywood.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "⭐"
+   ],
+   "rotulo": "Orson Welles",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

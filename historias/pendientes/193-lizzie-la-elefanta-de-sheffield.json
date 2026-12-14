@@ -1,0 +1,169 @@
+{
+ "id": "193-lizzie-la-elefanta-de-sheffield",
+ "titulo": "Faltaban caballos por la guerra… así que una fábrica contrató a una elefanta 🐘🏭",
+ "descripcion": "En la Primera Guerra Mundial, Sheffield se quedó sin caballos. La solución llegó de un circo: Lizzie.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "lizzie",
+  "elefanta",
+  "sheffield",
+  "primera guerra mundial",
+  "thomas ward"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "UNA ELEFANTA EN LA FÁBRICA",
+  "emojis": [
+   "🐘",
+   "🏭"
+  ]
+ },
+ "nota_veracidad": "Comprobado: durante la Primera Guerra Mundial, con los caballos requisados por el ejército, la elefanta Lizzie de la casa de fieras ambulante de William Sedgwick trabajó en Sheffield acarreando cargas para la empresa de Thomas W. Ward, y se hizo muy popular. La anécdota de la trompa por la ventana y la merienda es un relato local no comprobado (escena de duda). No hay cifras fiables de cuánto arrastraba, por eso no se dan.",
+ "fuentes": [
+  "Wikipedia, 'Lizzie (elephant)'",
+  "The Star (Sheffield), 'Remarkable story of circus animal Lizzie the Elephant'",
+  "National Railway Museum blog, 'Lizzie the elephant's war work'"
+ ],
+ "claves": [
+  "elefanta",
+  "caballos",
+  "Lizzie",
+  "fábrica",
+  "Sheffield"
+ ],
+ "escenas": [
+  {
+   "texto": "En plena guerra, por las calles de una ciudad inglesa se paseaba una elefanta… cargando hierro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "⚙️"
+   ],
+   "rotulo": "Sheffield",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Durante la Primera Guerra Mundial, el ejército se llevó casi todos los caballos de Sheffield.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🪖"
+   ],
+   "rotulo": "Sin caballos",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Las fábricas no tenían con qué mover sus cargas.",
+   "tipo": "emoji",
+   "emojis": [
+    "😩",
+    "⚙️"
+   ],
+   "rotulo": "Todo parado",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero en la ciudad había una casa de fieras ambulante… con elefantes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎪",
+    "💡"
+   ],
+   "rotulo": "¡Idea!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Una elefanta llamada Lizzie empezó a trabajar para la empresa de chatarra de Thomas Ward.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🏭"
+   ],
+   "rotulo": "Lizzie",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Arrastraba cargas que antes necesitaban varios caballos.",
+   "tipo": "versus",
+   "emojis": [
+    "🐘",
+    "🐎"
+   ],
+   "rotulos": [
+    "Una elefanta",
+    "Varios caballos"
+   ],
+   "rotulo": "Fuerza bruta",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Los niños la seguían por la calle y se convirtió en la estrella de la ciudad.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "🐘"
+   ],
+   "rotulo": "Famosa",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dicen que un día metió la trompa por una ventana… y se comió la merienda de un niño.",
+   "tipo": "duda",
+   "emojis": [
+    "🥪",
+    "🐘"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Cuando acabó la guerra, Lizzie volvió con su casa de fieras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎪",
+    "🐘"
+   ],
+   "rotulo": "De vuelta",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Más de cien años después, Sheffield todavía la recuerda como una heroína.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "🐘"
+   ],
+   "rotulo": "Heroína",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "190-barry-el-perro-de-los-alpes",
+ "titulo": "Un perro de los Alpes salvó a más de 40 personas… y nunca llevó el famoso barril 🐕🏔️",
+ "descripcion": "Barry, el perro del hospicio del Gran San Bernardo, rescató a decenas de viajeros en la nieve. Y el barrilito de licor es puro mito.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#perros",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "barry",
+  "san bernardo",
+  "perro rescatista",
+  "alpes",
+  "suiza",
+  "museo de berna"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SALVÓ A 40 PERSONAS",
+  "emojis": [
+   "🐕",
+   "🏔️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Barry (1800-1814) vivió en el hospicio del Gran San Bernardo y se le atribuye haber salvado a más de 40 personas; en 1812 lo llevaron a Berna, murió en 1814 y está expuesto en el Museo de Historia Natural de Berna; el hospicio siempre tiene un perro llamado Barry. El barril de licor al cuello es un mito popular (el museo lo desmiente). La historia del niño que llevó a lomos es una leyenda sin comprobar, por eso va con escena de duda.",
+ "fuentes": [
+  "Naturhistorisches Museum Bern, 'Barry – der legendäre Bernhardinerhund'",
+  "Swissinfo, 'Barry the St Bernard: from farm dog to national hero'",
+  "Smithsonian Magazine, 'A Brief History of the St. Bernard Rescue Dog'"
+ ],
+ "claves": [
+  "Barry",
+  "nieve",
+  "cuarenta",
+  "mito",
+  "Berna"
+ ],
+ "escenas": [
+  {
+   "texto": "Un perro salvó a más de cuarenta personas en la nieve… y todavía hoy puedes ir a verlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "❄️"
+   ],
+   "rotulo": "Barry",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Se llamaba Barry y vivía con unos monjes en lo alto de los Alpes suizos, hacia el año mil ochocientos.",
+   "tipo": "fecha",
+   "anio": 1800,
+   "emojis": [
+    "🏔️"
+   ],
+   "rotulo": "Gran San Bernardo",
+   "fondo": "nieve",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Por ese paso cruzaban viajeros a pie, entre tormentas y avalanchas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌨️",
+    "🥶"
+   ],
+   "rotulo": "Paso peligroso",
+   "fondo": "nieve",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Los monjes enviaban a sus perros a buscar a los que se perdían.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Al rescate",
+   "fondo": "nieve",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y Barry era el mejor. Olía a la gente enterrada en la nieve y daba la alarma.",
+   "tipo": "emoji",
+   "emojis": [
+    "👃",
+    "🐕"
+   ],
+   "rotulo": "Un olfato increíble",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "En doce años de trabajo, salvó a más de cuarenta personas.",
+   "tipo": "numero",
+   "valor": "40",
+   "unidad": "personas salvadas",
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Barry",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Dicen que una vez encontró a un niño medio congelado y lo llevó a lomos hasta el hospicio.",
+   "tipo": "duda",
+   "emojis": [
+    "🧒",
+    "🐕"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "¿Y el barrilito de licor al cuello? Eso es un mito. Barry nunca llevó ninguno.",
+   "tipo": "sello",
+   "emojis": [
+    "🥃"
+   ],
+   "sello": "MITO",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Ya mayor, los monjes lo mandaron a descansar a la ciudad de Berna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏡",
+    "🐕"
+   ],
+   "rotulo": "Jubilado",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Hoy está en el Museo de Historia Natural de Berna. Y en el hospicio siempre hay un perro llamado Barry.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🐕"
+   ],
+   "rotulo": "Su legado",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

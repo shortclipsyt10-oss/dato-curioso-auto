@@ -1,0 +1,165 @@
+{
+ "id": "194-las-cartas-en-globo-de-paris",
+ "titulo": "París quedó rodeada por el enemigo… y sus cartas escaparon en globo 🎈✉️",
+ "descripcion": "En 1870 París quedó sitiada. Para comunicarse con el mundo, sus habitantes llenaron el cielo de globos y palomas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#paris",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sitio de parís",
+  "1870",
+  "globos",
+  "palomas mensajeras",
+  "correo aéreo"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "CARTAS EN GLOBO",
+  "emojis": [
+   "🎈",
+   "✉️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: durante el sitio de París por el ejército prusiano (septiembre de 1870 - enero de 1871) salieron unos 66 globos, muchos fabricados en estaciones de tren, con unos 2,5 millones de cartas; el ministro Léon Gambetta salió en globo el 7 de octubre de 1870. Las respuestas entraban con palomas mensajeras que llevaban mensajes microfotografiados (método de René Dagron). Las cifras varían ligeramente según la fuente.",
+ "fuentes": [
+  "Smithsonian Air & Space, 'You've Got Balloon Mail'",
+  "Chemins de mémoire (Ministerio de Defensa de Francia), 'Pigeongrams'",
+  "René Dagron (1871), 'La poste par pigeons voyageurs'"
+ ],
+ "claves": [
+  "globos",
+  "cartas",
+  "París",
+  "palomas",
+  "Gambetta"
+ ],
+ "escenas": [
+  {
+   "texto": "Una ciudad entera quedó atrapada… y la única salida era por el cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🏙️"
+   ],
+   "rotulo": "París",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En septiembre de mil ochocientos setenta, el ejército prusiano rodeó París.",
+   "tipo": "fecha",
+   "anio": 1870,
+   "emojis": [
+    "⚔️"
+   ],
+   "rotulo": "El sitio de París",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Nadie podía entrar ni salir. Ni personas, ni cartas, ni noticias.",
+   "tipo": "sello",
+   "emojis": [
+    "🚫",
+    "✉️"
+   ],
+   "sello": "SITIADA",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Así que los parisinos se pusieron a fabricar globos en estaciones de tren vacías.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🚉"
+   ],
+   "rotulo": "Fábrica de globos",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y los soltaban llenos de sacas de correo, por encima de los soldados enemigos.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🎈"
+   ],
+   "rotulo": "¡Arriba!",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Hasta un ministro, Léon Gambetta, escapó en uno para organizar la defensa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🎩"
+   ],
+   "rotulo": "Léon Gambetta",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "En cuatro meses despegaron unos sesenta y seis globos.",
+   "tipo": "numero",
+   "valor": "66",
+   "unidad": "globos",
+   "emojis": [
+    "🎈"
+   ],
+   "rotulo": "Sin parar",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y se llevaron unos dos millones y medio de cartas.",
+   "tipo": "numero",
+   "valor": "2.500.000",
+   "unidad": "cartas",
+   "emojis": [
+    "✉️"
+   ],
+   "rotulo": "Correo aéreo",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Para las respuestas usaron palomas mensajeras, con miles de mensajes encogidos en una película diminuta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕊️",
+    "🔬"
+   ],
+   "rotulo": "Microfilm",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Fue uno de los primeros correos aéreos de la historia… y nació en una ciudad sitiada.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "✉️"
+   ],
+   "rotulo": "Ingenio",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

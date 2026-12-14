@@ -1,0 +1,176 @@
+{
+ "id": "197-el-papel-pintado-de-burbujas",
+ "titulo": "Inventaron un papel pintado con burbujas… fracasó y acabó envolviéndolo todo 🫧📦",
+ "descripcion": "El plástico de burbujas nació en 1957 para decorar paredes. Nadie lo quiso hasta que llegó un ordenador.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#inventos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "plástico de burbujas",
+  "bubble wrap",
+  "inventos",
+  "sealed air",
+  "ibm"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "ERA PAPEL PINTADO",
+  "emojis": [
+   "🫧",
+   "📦"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1957, en Hawthorne (Nueva Jersey), Alfred Fielding y Marc Chavannes sellaron dos cortinas de ducha de plástico atrapando burbujas de aire para crear un papel pintado con textura; no se vendió, tampoco como aislante para invernaderos. En 1960 fundaron Sealed Air, y el gran despegue llegó cuando IBM lo usó para enviar su ordenador 1401 (1961). 'Cortinas de ducha' es como lo cuentan la empresa y la mayoría de fuentes.",
+ "fuentes": [
+  "Sealed Air, historia de la empresa",
+  "Smithsonian Magazine, 'The Unexpected History of Bubble Wrap'",
+  "Time (2014), 'Bubble Wrap Was Originally Supposed to Be Wallpaper'"
+ ],
+ "claves": [
+  "burbujas",
+  "papel pintado",
+  "fracasó",
+  "IBM",
+  "envolver"
+ ],
+ "escenas": [
+  {
+   "texto": "El plástico de burbujas que te encanta explotar… nació para decorar paredes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫧",
+    "🏠"
+   ],
+   "rotulo": "Plástico de burbujas",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En mil novecientos cincuenta y siete, dos ingenieros, Alfred Fielding y Marc Chavannes, pegaron dos cortinas de ducha.",
+   "tipo": "fecha",
+   "anio": 1957,
+   "emojis": [
+    "🚿"
+   ],
+   "rotulo": "Nueva Jersey",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Quedaron atrapadas burbujas de aire. Les pareció un papel pintado moderno, con relieve.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫧",
+    "🖼️"
+   ],
+   "rotulo": "¡Qué moderno!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Nadie lo quiso.",
+   "tipo": "sello",
+   "emojis": [
+    "🏠",
+    "🫧"
+   ],
+   "sello": "FRACASO",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Probaron a venderlo para proteger invernaderos del frío. Tampoco funcionó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🫧"
+   ],
+   "rotulo": "Otro fracaso",
+   "fondo": "campo",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero no se rindieron. En mil novecientos sesenta fundaron una empresa para buscarle un uso.",
+   "tipo": "fecha",
+   "anio": 1960,
+   "emojis": [
+    "🏢"
+   ],
+   "rotulo": "Sealed Air",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Entonces IBM sacó un ordenador nuevo y necesitaba enviarlo sin que se rompiera.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "📦"
+   ],
+   "rotulo": "IBM",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las burbujas fueron la solución perfecta: lo protegían de cada golpe.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "✅"
+   ],
+   "rotulo": "¡Funciona!",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Desde entonces envuelven millones de paquetes en todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "📦"
+   ],
+   "rotulo": "Por todas partes",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Y de regalo nos dejaron uno de los pasatiempos más relajantes del mundo: explotarlas.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "🫧"
+   ],
+   "rotulo": "Plop, plop",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

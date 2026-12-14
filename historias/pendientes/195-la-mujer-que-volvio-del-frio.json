@@ -1,0 +1,170 @@
+{
+ "id": "195-la-mujer-que-volvio-del-frio",
+ "titulo": "Su cuerpo se enfrió hasta 13,7 grados… y los médicos la trajeron de vuelta 🧊❤️",
+ "descripcion": "En 1999 Anna Bågenholm quedó atrapada bajo el hielo de un arroyo en Noruega. Su corazón se paró. Esto pasó después.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cuerpohumano",
+  "#medicina",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "anna bågenholm",
+  "hipotermia",
+  "noruega",
+  "tromsø",
+  "medicina"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "13,7 GRADOS",
+  "emojis": [
+   "🧊",
+   "❤️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 20 de mayo de 1999, cerca de Narvik (Noruega), la médica residente Anna Bågenholm cayó en un arroyo helado esquiando y estuvo unos 80 minutos atrapada bajo el hielo; llegó al Hospital Universitario del Norte de Noruega (Tromsø) en parada cardíaca con 13,7 °C de temperatura corporal, una de las más bajas registradas en un adulto que sobrevivió. La recalentaron con circulación extracorpórea; más de cien profesionales participaron. Se recuperó y después trabajó como radióloga en ese hospital. Persona viva, tratada en situación positiva.",
+ "fuentes": [
+  "Gilbert M. et al. (2000), 'Resuscitation from accidental hypothermia of 13.7°C with circulatory arrest', The Lancet 355",
+  "BBC News (2009), 'Woman survives hypothermia'",
+  "The Guardian (2000), 'Woman survives record low body temperature'"
+ ],
+ "claves": [
+  "hielo",
+  "corazón",
+  "grados",
+  "médicos",
+  "volvió"
+ ],
+ "escenas": [
+  {
+   "texto": "Su corazón se paró y su cuerpo se enfrió como una nevera… y hoy lo cuenta ella misma.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "❤️"
+   ],
+   "rotulo": "Anna Bågenholm",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "En mayo de mil novecientos noventa y nueve, Anna, una joven médica, esquiaba con amigos en Noruega.",
+   "tipo": "fecha",
+   "anio": 1999,
+   "emojis": [
+    "⛷️"
+   ],
+   "rotulo": "Noruega",
+   "fondo": "nieve",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Cayó de cabeza en un arroyo helado y quedó atrapada bajo el hielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "😱"
+   ],
+   "rotulo": "Bajo el hielo",
+   "fondo": "nieve",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Sus amigos la sujetaron de los esquís, pero no conseguían sacarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "😰",
+    "🎿"
+   ],
+   "rotulo": "¡Aguanta!",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pasó unos ochenta minutos en el agua helada hasta que llegó el rescate.",
+   "tipo": "numero",
+   "valor": "80",
+   "unidad": "minutos",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Bajo el hielo",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Cuando la sacaron, su corazón ya no latía.",
+   "tipo": "sello",
+   "emojis": [
+    "💔"
+   ],
+   "sello": "SIN PULSO",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Su cuerpo había bajado a trece coma siete grados. Una de las temperaturas más bajas de alguien que sobrevivió.",
+   "tipo": "numero",
+   "valor": "13,7",
+   "unidad": "grados",
+   "emojis": [
+    "🌡️"
+   ],
+   "rotulo": "Récord",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "En el hospital, más de cien médicos y enfermeras se turnaron durante horas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏥",
+    "👩‍⚕️"
+   ],
+   "rotulo": "Tromsø",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Una máquina le calentó la sangre poco a poco… y su corazón volvió a latir.",
+   "tipo": "emoji",
+   "emojis": [
+    "💓",
+    "🌡️"
+   ],
+   "rotulo": "¡Late!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se recuperó. Y años después trabajó como médica en ese mismo hospital.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎉",
+    "👩‍⚕️"
+   ],
+   "rotulo": "De paciente a médica",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer",
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

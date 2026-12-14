@@ -1,0 +1,181 @@
+{
+ "id": "192-el-elefante-de-carlomagno",
+ "titulo": "Un califa le regaló un elefante a Carlomagno… y cruzó los Alpes para llegar 🐘👑",
+ "descripcion": "En el año 801 un elefante llamado Abul-Abbas viajó de Bagdad a Aquisgrán. Los cronistas del rey lo anotaron todo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "abul-abbas",
+  "carlomagno",
+  "harún al-rashid",
+  "elefante",
+  "edad media"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "UN ELEFANTE PARA EL REY",
+  "emojis": [
+   "🐘",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Comprobado en los Anales Reales Francos: Carlomagno envió embajadores a Harún al-Rashid; el judío Isaac volvió con el elefante Abul-Abbas, desembarcó en Porto Venere en octubre de 801, pasó el invierno en Vercelli y llegó a Aquisgrán el 20 de julio de 802. Murió en 810. La reacción de la gente es una forma de hablar, no un dato registrado.",
+ "fuentes": [
+  "Annales regni Francorum, años 801-802 y 810",
+  "Einhard, Vita Karoli Magni, cap. 16",
+  "Richard Hodges, 'Charlemagne's Elephant', History Today (2000)"
+ ],
+ "claves": [
+  "elefante",
+  "Carlomagno",
+  "califa",
+  "Alpes",
+  "Aquisgrán"
+ ],
+ "escenas": [
+  {
+   "texto": "Hace más de mil doscientos años, un elefante cruzó media Europa para conocer a un emperador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "👑"
+   ],
+   "rotulo": "Abul-Abbas",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Carlomagno, rey de los francos, mandó embajadores al califa de Bagdad, Harún al-Rashid.",
+   "tipo": "versus",
+   "emojis": [
+    "👑",
+    "🕌"
+   ],
+   "rotulos": [
+    "Carlomagno",
+    "Harún al-Rashid"
+   ],
+   "rotulo": "Dos imperios",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y el califa le devolvió el regalo más raro posible: un elefante llamado Abul-Abbas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🎁"
+   ],
+   "rotulo": "Menudo regalo",
+   "fondo": "desierto",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Solo había un problema: había que llevarlo hasta el norte de Europa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "😅"
+   ],
+   "rotulo": "¿Y ahora qué?",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Un hombre llamado Isaac lo guió por tierra y por mar hasta Italia.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛵",
+    "🐘"
+   ],
+   "rotulo": "Isaac, el guía",
+   "fondo": "mar",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Desembarcaron en octubre del año ochocientos uno. Justo a tiempo para el invierno.",
+   "tipo": "fecha",
+   "anio": 801,
+   "emojis": [
+    "❄️"
+   ],
+   "rotulo": "Llegada a Italia",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Esperaron a que pasara la nieve y cruzaron los Alpes con el elefante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "🐘"
+   ],
+   "rotulo": "Por los Alpes",
+   "fondo": "nieve",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En julio de ochocientos dos, Abul-Abbas llegó por fin al palacio de Carlomagno, en Aquisgrán.",
+   "tipo": "fecha",
+   "anio": 802,
+   "emojis": [
+    "🐘"
+   ],
+   "rotulo": "Aquisgrán",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Muchos allí jamás habían visto un elefante.",
+   "tipo": "emoji",
+   "emojis": [
+    "😲",
+    "🐘"
+   ],
+   "rotulo": "¡Un elefante!",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los cronistas del rey lo apuntaron todo. Por eso, doce siglos después, conocemos su viaje.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "✍️"
+   ],
+   "rotulo": "Anales Reales",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Abul-Abbas vivió junto al emperador casi ocho años.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "🐘"
+   ],
+   "rotulo": "Amigo del rey",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
