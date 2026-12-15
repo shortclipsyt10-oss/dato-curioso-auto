@@ -1,0 +1,167 @@
+{
+ "id": "199-just-nuisance-el-perro-marinero",
+ "titulo": "Un perro se colaba en el tren sin billete… así que la Marina lo alistó 🐕🚂",
+ "descripcion": "Un gran danés subía cada día al tren con los marineros. Para que no lo echaran, la Marina británica le dio un uniforme.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "just nuisance",
+  "gran danés",
+  "simon's town",
+  "royal navy",
+  "sudáfrica"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "ALISTADO",
+  "emojis": [
+   "🐕",
+   "⚓"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Just Nuisance, un gran danés de Simon's Town (Sudáfrica), viajaba en tren con los marineros hasta Ciudad del Cabo. La compañía ferroviaria se quejó y amenazó con impedírselo; el 25 de agosto de 1939 la Royal Navy lo alistó oficialmente como marinero (Able Seaman), lo que le daba viaje gratis. En su ficha figuraban el nombre 'Just', el apellido 'Nuisance' y la religión 'Scrounger' (gorrón). Su hoja disciplinaria incluye viajar sin pase. Murió en 1944 y tiene una estatua en Simon's Town.",
+ "fuentes": [
+  "Simon's Town Museum, 'Just Nuisance'",
+  "Sisson T. (1985), 'Just Nuisance A.B.: His Full Story'"
+ ],
+ "claves": [
+  "tren",
+  "marineros",
+  "Marina",
+  "alistó",
+  "gratis"
+ ],
+ "escenas": [
+  {
+   "texto": "Un perro se colaba en el tren cada día… y la Marina lo convirtió en marinero para que viajara gratis.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚂"
+   ],
+   "rotulo": "Just Nuisance",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Era un gran danés enorme que vivía en un puerto de Sudáfrica, rodeado de marineros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "⚓"
+   ],
+   "rotulo": "Sudáfrica",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Los marineros lo querían tanto que se lo llevaban en el tren a la ciudad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "🐕"
+   ],
+   "rotulo": "De paseo",
+   "fondo": "ciudad",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero el perro no pagaba billete. Y se tumbaba ocupando un asiento entero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎫",
+    "😴"
+   ],
+   "rotulo": "Sin billete",
+   "fondo": "ciudad",
+   "accion": "tumbado"
+  },
+  {
+   "texto": "La compañía de trenes se hartó y amenazó con prohibirle subir.",
+   "tipo": "sello",
+   "emojis": [
+    "🚂"
+   ],
+   "sello": "PROHIBIDO",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Entonces la Marina británica tuvo una idea: alistarlo. Los marineros viajaban gratis.",
+   "tipo": "emoji",
+   "emojis": [
+    "📝",
+    "⚓"
+   ],
+   "rotulo": "La solución",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En mil novecientos treinta y nueve firmó como marinero. Su nombre oficial: Just Nuisance, algo así como 'solo un incordio'.",
+   "tipo": "fecha",
+   "anio": 1939,
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Alistado",
+   "fondo": "mar",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "En su ficha, donde ponía religión, escribieron: gorrón.",
+   "tipo": "emoji",
+   "emojis": [
+    "📋",
+    "😂"
+   ],
+   "rotulo": "Religión: gorrón",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y tuvo castigos de verdad: por viajar sin pase y por no querer salir del bar a la hora de cerrar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍺",
+    "⚖️"
+   ],
+   "rotulo": "Expediente",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Hoy tiene una estatua en su puerto, mirando al mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "🐕"
+   ],
+   "rotulo": "Para siempre",
+   "fondo": "mar",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

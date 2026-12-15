@@ -1,0 +1,170 @@
+{
+ "id": "198-shrek-la-oveja-escondida",
+ "titulo": "Una oveja se escondió 6 años en una cueva… y volvió con lana para 20 trajes 🐑🧶",
+ "descripcion": "En Nueva Zelanda, una oveja huyó de la esquila y se escondió en las montañas. Cuando la encontraron, todo el país quiso verla.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#nuevazelanda",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "shrek",
+  "oveja merina",
+  "nueva zelanda",
+  "lana",
+  "helen clark"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "27 KILOS DE LANA",
+  "emojis": [
+   "🐑",
+   "🧶"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Shrek, un carnero merino de la estación Bendigo (Otago Central, Nueva Zelanda), propiedad de John Perriam, se escondió en cuevas unos seis años y fue encontrado en abril de 2004. Su lana pesaba unos 27 kg, suficiente según la prensa para unos 20 trajes. Lo esquilaron en directo en la televisión nacional y visitó a la primera ministra Helen Clark en el Parlamento. Murió en 2011 con unos 16 años.",
+ "fuentes": [
+  "BBC News (2004), noticia sobre la esquila televisada de Shrek",
+  "The New Zealand Herald (2011), obituario de Shrek"
+ ],
+ "claves": [
+  "oveja",
+  "seis años",
+  "lana",
+  "televisión",
+  "primera ministra"
+ ],
+ "escenas": [
+  {
+   "texto": "Una oveja se escondió seis años para que no le cortaran la lana… y acabó siendo famosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "🙈"
+   ],
+   "rotulo": "Shrek",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pasó en Nueva Zelanda, el país de las ovejas, en una granja entre montañas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "⛰️"
+   ],
+   "rotulo": "Nueva Zelanda",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Cada año los granjeros esquilan a sus ovejas. Pero un carnero llamado Shrek desapareció.",
+   "tipo": "emoji",
+   "emojis": [
+    "✂️",
+    "❓"
+   ],
+   "rotulo": "¿Dónde está?",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se había metido en unas cuevas de la montaña. Y allí se quedó, año tras año.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕳️",
+    "🐑"
+   ],
+   "rotulo": "Escondido",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En dos mil cuatro, unos pastores por fin lo encontraron.",
+   "tipo": "fecha",
+   "anio": 2004,
+   "emojis": [
+    "🔦"
+   ],
+   "rotulo": "¡Encontrado!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Parecía una nube gigante con patas. Casi no se le veían los ojos.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "🐑"
+   ],
+   "rotulo": "Una bola de lana",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Su lana pesaba veintisiete kilos. Daba para unos veinte trajes.",
+   "tipo": "numero",
+   "valor": "27",
+   "unidad": "kilos de lana",
+   "emojis": [
+    "🧶"
+   ],
+   "rotulo": "Récord",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Lo esquilaron en directo por la televisión nacional, y medio país lo vio.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "✂️"
+   ],
+   "rotulo": "En directo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hasta lo recibió la primera ministra en el Parlamento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🐑"
+   ],
+   "rotulo": "Visita oficial",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Después visitó hospitales y colegios, y su lana se subastó para ayudar a niños enfermos.",
+   "tipo": "emoji",
+   "emojis": [
+    "❤️",
+    "🧒"
+   ],
+   "rotulo": "Oveja solidaria",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

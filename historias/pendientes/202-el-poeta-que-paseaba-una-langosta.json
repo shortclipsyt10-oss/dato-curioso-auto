@@ -1,0 +1,175 @@
+{
+ "id": "202-el-poeta-que-paseaba-una-langosta",
+ "titulo": "Un poeta paseaba a una langosta con correa por París… y tenía sus motivos 🦞🎀",
+ "descripcion": "Dicen que el poeta Gérard de Nerval sacaba a pasear a una langosta atada con una cinta azul. Y cuando le preguntaban por qué, tenía respuesta.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#paris",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gérard de nerval",
+  "langosta",
+  "thibault",
+  "parís",
+  "théophile gautier"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "SU MASCOTA: UNA LANGOSTA",
+  "emojis": [
+   "🦞",
+   "🎀"
+  ]
+ },
+ "nota_veracidad": "Discutido: la anécdota procede sobre todo del relato de su amigo Théophile Gautier y de otros contemporáneos; no hay pruebas directas de que Nerval paseara de verdad la langosta por el Palais-Royal, y algunos historiadores creen que es exagerada. Por eso se cuenta con 'dicen que' y escena de duda. La frase atribuida (la langosta es tranquila, seria, conoce los secretos del mar y no ladra) aparece en esos relatos. Se omite su vida personal posterior.",
+ "fuentes": [
+  "Gautier T., recuerdos sobre Gérard de Nerval (Portraits et souvenirs littéraires, 1875)",
+  "Holmes R. (1985), 'Footsteps: Adventures of a Romantic Biographer'"
+ ],
+ "claves": [
+  "langosta",
+  "cinta azul",
+  "perro",
+  "ladra",
+  "secretos del mar"
+ ],
+ "escenas": [
+  {
+   "texto": "En París, un poeta sacaba a pasear a su mascota… y su mascota era una langosta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦞",
+    "🎀"
+   ],
+   "rotulo": "Gérard de Nerval",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Se llamaba Gérard de Nerval, un escritor famoso del siglo diecinueve.",
+   "tipo": "emoji",
+   "emojis": [
+    "✒️",
+    "📜"
+   ],
+   "rotulo": "Poeta",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Dicen que la llevaba atada con una cinta azul por los jardines del Palacio Real.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦞",
+    "🌳"
+   ],
+   "rotulo": "De paseo",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Los vecinos se paraban a mirar sin creerse lo que veían.",
+   "tipo": "emoji",
+   "emojis": [
+    "😳",
+    "👀"
+   ],
+   "rotulo": "¿Qué es eso?",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Le pusieron nombre: Thibault.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦞",
+    "🏷️"
+   ],
+   "rotulo": "Thibault",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y cuando le preguntaban por qué, respondía: ¿por qué una langosta es más ridícula que un perro?",
+   "tipo": "versus",
+   "emojis": [
+    "🦞",
+    "🐕"
+   ],
+   "rotulos": [
+    "Langosta",
+    "Perro"
+   ],
+   "rotulo": "¿Cuál es mejor?",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Es tranquila, es seria, conoce los secretos del mar…",
+   "tipo": "lista",
+   "items": [
+    [
+     "😌",
+     "Tranquila"
+    ],
+    [
+     "🧐",
+     "Seria"
+    ],
+    [
+     "🌊",
+     "Sabe del mar"
+    ]
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y lo mejor de todo: no ladra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤫",
+    "🦞"
+   ],
+   "rotulo": "No ladra",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Eso sí: lo contó su amigo, el escritor Théophile Gautier, y algunos historiadores creen que lo exageró.",
+   "tipo": "duda",
+   "emojis": [
+    "🦞"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Verdad o no, desde entonces Nerval es el hombre de la langosta. Y París aún lo recuerda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦞",
+    "❤️"
+   ],
+   "rotulo": "Leyenda de París",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

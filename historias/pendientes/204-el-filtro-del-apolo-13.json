@@ -1,0 +1,174 @@
+{
+ "id": "204-el-filtro-del-apolo-13",
+ "titulo": "Un filtro cuadrado no cabía en un hueco redondo… y así salvaron al Apolo 13 🚀🛠️",
+ "descripcion": "En 1970, el Apolo 13 sufrió una explosión camino de la Luna. Para volver vivos, tuvieron que resolver un problema de manualidades.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#nasa",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "apolo 13",
+  "nasa",
+  "jim lovell",
+  "dióxido de carbono",
+  "cinta americana"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "CINTA AMERICANA",
+  "emojis": [
+   "🚀",
+   "🛠️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en abril de 1970 un tanque de oxígeno del Apolo 13 explotó. Lovell, Haise y Swigert se refugiaron en el módulo lunar, pensado para dos personas durante dos días. El dióxido de carbono subía porque los filtros cuadrados del módulo de mando no encajaban en los huecos redondos del módulo lunar. Los ingenieros en Houston diseñaron un adaptador con bolsas de plástico, cartón de las tapas del manual, mangueras y cinta adhesiva, y lo dictaron por radio. Amerizaron sanos el 17 de abril de 1970. Fred Haise sigue vivo; se le menciona en situación positiva.",
+ "fuentes": [
+  "NASA (2009), 'Apollo 13' — Mission overview",
+  "Lovell J., Kluger J. (1994), 'Lost Moon'"
+ ],
+ "claves": [
+  "explosión",
+  "cuadrado",
+  "redondo",
+  "cinta",
+  "volvieron"
+ ],
+ "escenas": [
+  {
+   "texto": "Tres astronautas se salvaron gracias a cinta americana, cartón y bolsas de plástico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🛠️"
+   ],
+   "rotulo": "Apolo 13",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En abril de mil novecientos setenta, el Apolo trece viajaba hacia la Luna.",
+   "tipo": "fecha",
+   "anio": 1970,
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "Rumbo a la Luna",
+   "fondo": "noche"
+  },
+  {
+   "texto": "De pronto, un tanque de oxígeno explotó. Tuvieron que olvidarse de la Luna y volver a casa.",
+   "tipo": "sello",
+   "emojis": [
+    "💥"
+   ],
+   "sello": "EXPLOSIÓN",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Se refugiaron en la nave pequeña, pensada para dos personas y dos días. Ellos eran tres, y necesitaban cuatro.",
+   "tipo": "versus",
+   "emojis": [
+    "👨‍🚀",
+    "⏳"
+   ],
+   "rotulos": [
+    "2 personas",
+    "3 personas"
+   ],
+   "rotulo": "No caben",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y llegó otro problema: el aire se llenaba del gas que respiramos hacia fuera.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "⚠️"
+   ],
+   "rotulo": "Aire peligroso",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Tenían filtros de sobra… pero eran cuadrados, y el hueco era redondo.",
+   "tipo": "versus",
+   "emojis": [
+    "⬛",
+    "⭕"
+   ],
+   "rotulos": [
+    "Filtro",
+    "Hueco"
+   ],
+   "rotulo": "No encaja",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "En la Tierra, los ingenieros juntaron en una mesa solo lo que había en la nave.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧰",
+    "📦"
+   ],
+   "rotulo": "Houston",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Inventaron un apaño con cinta, cartón, bolsas y una manguera.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🩹",
+     "Cinta americana"
+    ],
+    [
+     "📘",
+     "Tapas de un manual"
+    ],
+    [
+     "🛍️",
+     "Bolsas de plástico"
+    ]
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Se lo dictaron por radio, paso a paso. Los astronautas lo montaron… y funcionó.",
+   "tipo": "emoji",
+   "emojis": [
+    "📻",
+    "✅"
+   ],
+   "rotulo": "¡Funciona!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Días después cayeron al mar del Pacífico, vivos. El fracaso más exitoso de la NASA.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🎉"
+   ],
+   "rotulo": "Vuelven a casa",
+   "fondo": "mar",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

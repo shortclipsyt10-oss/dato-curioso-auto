@@ -1,0 +1,180 @@
+{
+ "id": "205-el-rey-que-quiso-probar-que-el-cafe-mataba",
+ "titulo": "Un rey quiso demostrar que el café era veneno… y el experimento le salió al revés ☕👑",
+ "descripcion": "Dicen que el rey Gustavo III de Suecia montó un experimento con dos gemelos para demostrar que el café mataba. El final no fue el que esperaba.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#cafe",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gustavo iii",
+  "suecia",
+  "café",
+  "té",
+  "experimento"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "EL CAFÉ ¿VENENO?",
+  "emojis": [
+   "☕",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Discutido: está comprobado que en Suecia el café se gravó y se prohibió varias veces entre 1756 y 1823, y que Gustavo III reinó de 1771 a 1792. El experimento de los gemelos condenados (uno bebiendo café y otro té, vigilados por dos médicos) aparece en muchos relatos, pero no hay documentos de la época que lo confirmen; los historiadores lo consideran probablemente una leyenda. Por eso se cuenta con 'dicen que' y escena de duda.",
+ "fuentes": [
+  "Ukers W. H. (1922), 'All About Coffee'",
+  "Encyclopaedia Britannica, 'Gustav III'"
+ ],
+ "claves": [
+  "café",
+  "veneno",
+  "gemelos",
+  "té",
+  "médicos"
+ ],
+ "escenas": [
+  {
+   "texto": "Un rey quiso demostrar que el café era veneno… y le salió fatal.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "☠️"
+   ],
+   "rotulo": "Gustavo III",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "En el siglo dieciocho, en Suecia, el café estaba mal visto. Se llegó a prohibir varias veces.",
+   "tipo": "sello",
+   "emojis": [
+    "☕"
+   ],
+   "sello": "PROHIBIDO",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "El rey Gustavo tercero estaba convencido de que era malísimo para la salud.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "😠"
+   ],
+   "rotulo": "Odiaba el café",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y dicen que, para demostrarlo, preparó un experimento con dos gemelos condenados.",
+   "tipo": "emoji",
+   "emojis": [
+    "👬",
+    "⚖️"
+   ],
+   "rotulo": "El experimento",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "hombre",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "A uno le obligaron a tomar café todos los días. Al otro, té.",
+   "tipo": "versus",
+   "emojis": [
+    "☕",
+    "🫖"
+   ],
+   "rotulos": [
+    "Café",
+    "Té"
+   ],
+   "rotulo": "Cada día",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Dos médicos vigilarían quién moría primero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "👀"
+   ],
+   "rotulo": "Vigilados",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Pero los primeros en morir, de viejos, fueron… los médicos.",
+   "tipo": "emoji",
+   "emojis": [
+    "😳",
+    "🩺"
+   ],
+   "rotulo": "Primer giro",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Luego murió el rey, mucho antes que los gemelos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "😶"
+   ],
+   "rotulo": "Segundo giro",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y el primero de los gemelos en morir fue… el que tomaba té. Con ochenta y tres años.",
+   "tipo": "numero",
+   "valor": "83",
+   "unidad": "años",
+   "emojis": [
+    "🫖"
+   ],
+   "rotulo": "Tercer giro",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Eso sí: no hay documentos de la época que lo prueben. Puede que sea solo una buena historia.",
+   "tipo": "duda",
+   "emojis": [
+    "☕"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Lo que sí es verdad: hoy Suecia es uno de los países que más café toma del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "🇸🇪"
+   ],
+   "rotulo": "Ganó el café",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

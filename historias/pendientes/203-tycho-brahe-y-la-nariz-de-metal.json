@@ -1,0 +1,178 @@
+{
+ "id": "203-tycho-brahe-y-la-nariz-de-metal",
+ "titulo": "Perdió la nariz en un duelo por unas matemáticas… y se puso una de metal 👃⚔️",
+ "descripcion": "Tycho Brahe, uno de los grandes astrónomos de la historia, llevó toda su vida una nariz de metal. Esta es la razón.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#astronomia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "tycho brahe",
+  "nariz",
+  "duelo",
+  "astronomía",
+  "manderup parsbjerg"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "NARIZ DE METAL",
+  "emojis": [
+   "👃",
+   "⚔️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en diciembre de 1566, en Rostock, Tycho Brahe (20 años) se batió en duelo con Manderup Parsbjerg y perdió parte de la nariz; llevó desde entonces una prótesis metálica. Los relatos de la época dicen que la disputa empezó en una fiesta por una cuestión matemática; el motivo exacto no está del todo claro, por eso se dice 'según los relatos'. Se suele decir que era de oro y plata; el análisis de sus restos en 2010 halló cobre y zinc (latón), quizá de la prótesis de diario. Después fue un astrónomo clave con su observatorio de Uraniborg en la isla de Hven.",
+ "fuentes": [
+  "Thoren V. (1990), 'The Lord of Uraniborg: A Biography of Tycho Brahe', Cambridge University Press",
+  "Aarhus University (2012), resultados de la exhumación de Tycho Brahe",
+  "Encyclopaedia Britannica, 'Tycho Brahe'"
+ ],
+ "claves": [
+  "nariz",
+  "duelo",
+  "matemáticas",
+  "metal",
+  "estrellas"
+ ],
+ "escenas": [
+  {
+   "texto": "Uno de los científicos más famosos de la historia llevaba una nariz de metal.",
+   "tipo": "emoji",
+   "emojis": [
+    "👃",
+    "✨"
+   ],
+   "rotulo": "Tycho Brahe",
+   "fondo": "noche",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Se llamaba Tycho Brahe. Era un joven noble de Dinamarca que adoraba mirar las estrellas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔭",
+    "⭐"
+   ],
+   "rotulo": "Dinamarca",
+   "fondo": "noche",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En mil quinientos sesenta y seis, con veinte años, fue a una fiesta en Alemania.",
+   "tipo": "fecha",
+   "anio": 1566,
+   "emojis": [
+    "🎉"
+   ],
+   "rotulo": "La fiesta",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Según los relatos, empezó a discutir con otro noble sobre quién sabía más matemáticas.",
+   "tipo": "versus",
+   "emojis": [
+    "🧮",
+    "😤"
+   ],
+   "rotulos": [
+    "Tycho",
+    "Su rival"
+   ],
+   "rotulo": "La discusión",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "La discusión no acabó ahí. Días después se batieron en duelo con espadas… a oscuras.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚔️",
+    "🌑"
+   ],
+   "rotulo": "Duelo",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "noble",
+    "noble"
+   ]
+  },
+  {
+   "texto": "Y Tycho perdió un trozo de la nariz.",
+   "tipo": "sello",
+   "emojis": [
+    "👃"
+   ],
+   "sello": "SIN NARIZ",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Desde entonces llevó una nariz postiza de metal. Dicen que de oro y plata.",
+   "tipo": "emoji",
+   "emojis": [
+    "👃",
+    "🪙"
+   ],
+   "rotulo": "Nariz nueva",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Pero en dos mil diez abrieron su tumba y encontraron restos de latón, más barato.",
+   "tipo": "fecha",
+   "anio": 2010,
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "La prueba",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Su nariz no le frenó: el rey le regaló una isla entera para construir un observatorio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🔭"
+   ],
+   "rotulo": "Su isla",
+   "fondo": "mar",
+   "personajes": [
+    "rey",
+    "noble"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Allí midió las estrellas mejor que nadie antes del telescopio. Con nariz de metal incluida.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "👃"
+   ],
+   "rotulo": "Genio",
+   "fondo": "noche",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

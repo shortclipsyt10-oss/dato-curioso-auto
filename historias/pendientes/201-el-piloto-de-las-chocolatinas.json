@@ -1,0 +1,180 @@
+{
+ "id": "201-el-piloto-de-las-chocolatinas",
+ "titulo": "Lanzaba chocolatinas en paracaídas a los niños de Berlín… y su ejército se unió 🍫🪂",
+ "descripcion": "En 1948 un piloto estadounidense prometió a unos niños que les tiraría dulces desde el avión. Lo que empezó con dos chicles acabó en toneladas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#berlin",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gail halvorsen",
+  "puente aéreo de berlín",
+  "candy bomber",
+  "operación little vittles"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "LLUVIA DE CHOCOLATE",
+  "emojis": [
+   "🍫",
+   "🪂"
+  ]
+ },
+ "nota_veracidad": "Comprobado: durante el puente aéreo de Berlín (1948-1949), el piloto Gail Halvorsen dio dos chicles a unos niños en la valla del aeropuerto de Tempelhof y les prometió lanzar dulces; les dijo que moverían las alas para reconocerle. Usó pañuelos como paracaídas. El mando lo convirtió en la 'Operación Little Vittles' y se lanzaron unas 23 toneladas de dulces. Halvorsen murió en 2022 con 101 años.",
+ "fuentes": [
+  "Smithsonian National Air and Space Museum, 'The Candy Bomber'",
+  "U.S. Air Force, 'Operation Little Vittles'",
+  "The New York Times (2022), obituario de Gail Halvorsen"
+ ],
+ "claves": [
+  "chicles",
+  "alas",
+  "paracaídas",
+  "chocolatinas",
+  "toneladas"
+ ],
+ "escenas": [
+  {
+   "texto": "Un piloto empezó a tirar chocolatinas desde su avión… y al final todo su ejército hacía lo mismo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍫",
+    "✈️"
+   ],
+   "rotulo": "Gail Halvorsen",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En mil novecientos cuarenta y ocho, Berlín quedó cortada por tierra. Solo llegaba comida en avión.",
+   "tipo": "fecha",
+   "anio": 1948,
+   "emojis": [
+    "✈️"
+   ],
+   "rotulo": "Berlín",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Un piloto llamado Gail vio a unos niños mirando los aviones tras una valla.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "✈️"
+   ],
+   "rotulo": "La valla",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "nino",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Solo llevaba dos chicles. Los partió en trozos, y los niños se los repartieron sin pelear.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍬",
+    "🤝"
+   ],
+   "rotulo": "Dos chicles",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Entonces les prometió algo: mañana tiraré dulces desde mi avión. Moveré las alas para que me reconozcáis.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "👋"
+   ],
+   "rotulo": "Una promesa",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "nino",
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ató chocolatinas a pañuelos y las lanzó como pequeños paracaídas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "🍫"
+   ],
+   "rotulo": "¡Allá van!",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo hizo a escondidas… hasta que una foto salió en el periódico.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😬"
+   ],
+   "rotulo": "Descubierto",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Pensó que lo iban a castigar. Pero a su general le encantó la idea y la hizo oficial.",
+   "tipo": "sello",
+   "emojis": [
+    "🍫"
+   ],
+   "sello": "APROBADO",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Otros pilotos se unieron y la gente donó caramelos desde Estados Unidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍭",
+    "📦"
+   ],
+   "rotulo": "Todos ayudan",
+   "fondo": "ciudad",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Al final lanzaron unas veintitrés toneladas de dulces sobre Berlín.",
+   "tipo": "numero",
+   "valor": "23",
+   "unidad": "toneladas de dulces",
+   "emojis": [
+    "🍫"
+   ],
+   "rotulo": "Lluvia dulce",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
