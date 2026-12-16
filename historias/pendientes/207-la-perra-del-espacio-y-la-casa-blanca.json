@@ -1,0 +1,169 @@
+{
+ "id": "207-la-perra-del-espacio-y-la-casa-blanca",
+ "titulo": "Una perra volvió viva del espacio… y su cachorro acabó en la Casa Blanca 🐕🚀",
+ "descripcion": "En 1960 dos perras soviéticas dieron vueltas a la Tierra y regresaron vivas. Un año después, una de sus cachorras viajó a Washington como regalo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "strelka",
+  "belka",
+  "pushinka",
+  "kennedy",
+  "jruschov"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "DEL ESPACIO A LA CASA BLANCA",
+  "emojis": [
+   "🐕",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Belka y Strelka orbitaron la Tierra en el Sputnik 5 (19-20 de agosto de 1960) y volvieron vivas. Strelka tuvo cachorros; en 1961 Jruschov regaló una, Pushinka, a Caroline Kennedy tras una conversación con Jacqueline Kennedy. El servicio secreto la revisó por si llevaba micrófonos. Pushinka tuvo cachorros con Charlie, el terrier de los Kennedy (JFK Library).",
+ "fuentes": [
+  "John F. Kennedy Presidential Library, 'Pets in the White House'",
+  "Smithsonian Magazine, 'Remembering Belka and Strelka'",
+  "CBS News, 'Presidential pets: JFK's canine détente'"
+ ],
+ "claves": [
+  "espacio",
+  "Strelka",
+  "cachorra",
+  "Kennedy",
+  "micrófonos"
+ ],
+ "escenas": [
+  {
+   "texto": "Una perra volvió viva del espacio… y su cachorra terminó viviendo en la Casa Blanca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🚀"
+   ],
+   "rotulo": "Strelka",
+   "fondo": "noche"
+  },
+  {
+   "texto": "En agosto de mil novecientos sesenta, la Unión Soviética lanzó a dos perras: Belka y Strelka.",
+   "tipo": "fecha",
+   "anio": "1960",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Sputnik 5",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Dieron diecisiete vueltas a la Tierra en un solo día.",
+   "tipo": "numero",
+   "valor": "17",
+   "unidad": "vueltas",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "En órbita",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y lo increíble: aterrizaron sanas y salvas. Fueron de los primeros seres vivos en volver de una órbita.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕",
+    "🐕"
+   ],
+   "sello": "¡VIVAS!",
+   "fondo": "nieve",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Meses después, Strelka tuvo seis cachorros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🐶",
+    "🐶"
+   ],
+   "rotulo": "Seis cachorros",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "En una cena, la esposa del presidente Kennedy le preguntó al líder soviético, Jruschov, por la perra del espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "💬"
+   ],
+   "rotulo": "Una pregunta",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Poco después llegó a Washington un regalo: Pushinka, una de las cachorras de Strelka.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🎁"
+   ],
+   "rotulo": "Pushinka",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En plena Guerra Fría, el servicio secreto la revisó entera por si llevaba micrófonos escondidos.",
+   "tipo": "duda",
+   "emojis": [
+    "🐶",
+    "🎙️"
+   ],
+   "sello": "¿ESPÍA?",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "No llevaba nada. Era solo una perrita juguetona, y se quedó con la hija del presidente.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "❤️"
+   ],
+   "rotulo": "Inocente",
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y acabó teniendo cachorros con el perro de los Kennedy. Los llamaron los pupniks.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🐕",
+    "🐶"
+   ],
+   "rotulo": "Pupniks",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

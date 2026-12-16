@@ -1,0 +1,165 @@
+{
+ "id": "209-los-gatos-del-museo-del-hermitage",
+ "titulo": "El museo que tiene 50 gatos en plantilla… desde hace casi 300 años 🐱🖼️",
+ "descripcion": "En 1745 una emperatriz rusa pidió los mejores gatos del país para su palacio. Hoy siguen allí, cuidando el museo del Hermitage.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#gatos",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "hermitage",
+  "gatos",
+  "rusia",
+  "museo",
+  "san petersburgo"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "50 GATOS EN PLANTILLA",
+  "emojis": [
+   "🐱",
+   "🖼️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1745 la emperatriz Isabel I ordenó llevar gatos grandes desde Kazán al Palacio de Invierno para cazar ratones. Hoy viven en los sótanos del museo del Hermitage unos 50-70 gatos, con cuidadores, un portavoz y un día festivo propio. La cifra varía según el año. Que Catalina la Grande les diera rango oficial de 'guardianes' se cuenta a menudo, pero no está bien documentado, por eso va con escena de duda.",
+ "fuentes": [
+  "Museo Estatal del Hermitage, 'Hermitage cats'",
+  "Google Arts & Culture, 'Why Do Cats Live in the Hermitage Museum?'",
+  "Hürriyet Daily News (2015), 'The nine lives of Russia's Hermitage Museum cats'"
+ ],
+ "claves": [
+  "gatos",
+  "ratones",
+  "museo",
+  "emperatriz",
+  "sótanos"
+ ],
+ "escenas": [
+  {
+   "texto": "Hay un museo que tiene cincuenta gatos en plantilla. Y llevan casi trescientos años trabajando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "🖼️"
+   ],
+   "rotulo": "El Hermitage",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Todo empezó en mil setecientos cuarenta y cinco, en el palacio de los zares de Rusia.",
+   "tipo": "fecha",
+   "anio": "1745",
+   "emojis": [
+    "👑"
+   ],
+   "rotulo": "San Petersburgo",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "El palacio estaba lleno de ratones. Y la emperatriz Isabel estaba harta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐭",
+    "🐭",
+    "😠"
+   ],
+   "rotulo": "Plaga",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que firmó una orden: traer los gatos más grandes y mejores cazadores del país.",
+   "tipo": "sello",
+   "emojis": [
+    "📜",
+    "🐈"
+   ],
+   "sello": "ORDEN IMPERIAL",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Funcionó. Los gatos se quedaron… y el palacio acabó convertido en uno de los museos más grandes del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🏛️"
+   ],
+   "rotulo": "Se quedaron",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Dicen que Catalina la Grande los nombró guardianes oficiales de los cuadros.",
+   "tipo": "duda",
+   "emojis": [
+    "🐈",
+    "🖼️"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Hoy viven en los sótanos unos cincuenta gatos.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "gatos",
+   "emojis": [
+    "🐱"
+   ],
+   "rotulo": "La plantilla",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Tienen cuidadores, veterinario y hasta una portavoz que habla de ellos con la prensa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "🎤"
+   ],
+   "rotulo": "Con portavoz",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "medico"
+   ]
+  },
+  {
+   "texto": "Y una vez al año el museo celebra el Día del Gato del Hermitage, con fiesta incluida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎉",
+    "🐱"
+   ],
+   "rotulo": "Su propio día",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Su trabajo sigue siendo el mismo: que ningún ratón toque un Rembrandt.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐭",
+    "🚫"
+   ],
+   "rotulo": "Misión cumplida",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

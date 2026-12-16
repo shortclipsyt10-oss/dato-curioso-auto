@@ -1,0 +1,176 @@
+{
+ "id": "210-suiza-invadio-liechtenstein-por-error",
+ "titulo": "El ejército suizo invadió otro país por error… y el otro ni se enteró 🇨🇭😅",
+ "descripcion": "En 2007 una compañía de soldados suizos se perdió de noche y entró en Liechtenstein. Lo más gracioso fue la respuesta del país invadido.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#suiza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "suiza",
+  "liechtenstein",
+  "ejército",
+  "invasión",
+  "error"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "INVASIÓN POR ERROR",
+  "emojis": [
+   "🇨🇭",
+   "🇱🇮"
+  ]
+ },
+ "nota_veracidad": "Comprobado por la prensa internacional (ABC News, CBS, CBC, 2 de marzo de 2007): unos 170 soldados suizos de maniobras se desorientaron de noche con mal tiempo y entraron cerca de 2 km en Liechtenstein antes de dar la vuelta. Liechtenstein, que no tiene ejército desde 1868, no lo notó; Suiza informó y pidió disculpas, y un portavoz de Liechtenstein le quitó importancia. Los soldados no llevaban munición real cargada según las crónicas.",
+ "fuentes": [
+  "ABC News (2007), 'Whoops! Swiss Accidentally Invade Liechtenstein'",
+  "CBC News (2007), 'Not-so-precise Swiss army unit mistakenly invades Liechtenstein'"
+ ],
+ "claves": [
+  "suizos",
+  "Liechtenstein",
+  "perdieron",
+  "noche",
+  "disculpas"
+ ],
+ "escenas": [
+  {
+   "texto": "Suiza invadió otro país por error… y el país invadido ni se dio cuenta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇨🇭",
+    "😅"
+   ],
+   "rotulo": "Invasión",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Fue en marzo de dos mil siete, durante unas maniobras nocturnas en los Alpes.",
+   "tipo": "fecha",
+   "anio": "2007",
+   "emojis": [
+    "🏔️"
+   ],
+   "rotulo": "Maniobras",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Unos ciento setenta soldados suizos caminaban de noche, con lluvia y mucha niebla.",
+   "tipo": "numero",
+   "valor": "170",
+   "unidad": "soldados",
+   "emojis": [
+    "🌧️"
+   ],
+   "rotulo": "De noche",
+   "fondo": "noche",
+   "personajes": [
+    "soldado",
+    "soldado",
+    "soldado"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y se perdieron. Sin darse cuenta, cruzaron la frontera y entraron en Liechtenstein.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "❓"
+   ],
+   "rotulo": "¡Ups!",
+   "fondo": "noche",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Avanzaron casi dos kilómetros dentro del país vecino.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "km",
+   "emojis": [
+    "🥾"
+   ],
+   "rotulo": "Dentro",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Hasta que alguien miró bien el mapa… y dieron media vuelta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "😳"
+   ],
+   "rotulo": "Media vuelta",
+   "fondo": "noche",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo mejor vino después. Liechtenstein no tiene ejército, y nadie había notado la invasión.",
+   "tipo": "sello",
+   "emojis": [
+    "🇱🇮"
+   ],
+   "sello": "SIN EJÉRCITO",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Suiza llamó para pedir perdón. Y Liechtenstein respondió, tan tranquilo, que no pasaba nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "📞",
+    "🤝"
+   ],
+   "rotulo": "Perdón aceptado",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Un portavoz bromeó: no es que hubieran entrado con helicópteros de ataque.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚁",
+    "😂"
+   ],
+   "rotulo": "Con humor",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Fue, probablemente, la invasión más educada de la historia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇨🇭",
+    "🇱🇮"
+   ],
+   "rotulo": "Fin de la guerra",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

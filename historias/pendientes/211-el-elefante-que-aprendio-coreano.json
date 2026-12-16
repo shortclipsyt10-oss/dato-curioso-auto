@@ -1,0 +1,172 @@
+{
+ "id": "211-el-elefante-que-aprendio-coreano",
+ "titulo": "Un elefante aprendió a hablar coreano… metiéndose la trompa en la boca 🐘🗣️",
+ "descripcion": "Koshik, un elefante de un zoo de Corea del Sur, imitaba palabras humanas. Los científicos lo estudiaron y lo publicaron en una revista de ciencia.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "koshik",
+  "elefante",
+  "coreano",
+  "ciencia",
+  "zoo"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "EL ELEFANTE HABLA",
+  "emojis": [
+   "🐘",
+   "🗣️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Stoeger y colaboradores (2012, Current Biology) estudiaron a Koshik, elefante asiático del parque Everland (Corea del Sur), que imitaba cinco palabras coreanas (annyeong, anja, aniya, nuo, joa) metiendo la trompa en la boca. Hablantes nativos entendieron muchas de ellas. No hay pruebas de que entienda su significado; los autores creen que lo aprendió para relacionarse porque de joven vivió años sin otros elefantes.",
+ "fuentes": [
+  "Stoeger A. et al. (2012), 'An Asian Elephant Imitates Human Speech', Current Biology",
+  "BBC News (2012), 'Elephant that speaks Korean'"
+ ],
+ "claves": [
+  "elefante",
+  "coreano",
+  "trompa",
+  "palabras",
+  "científicos"
+ ],
+ "escenas": [
+  {
+   "texto": "Un elefante aprendió a decir palabras en coreano. Y los científicos lo comprobaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🗣️"
+   ],
+   "rotulo": "Koshik",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Se llamaba Koshik y vivía en un zoo de Corea del Sur.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🇰🇷"
+   ],
+   "rotulo": "Corea del Sur",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Durante años fue el único elefante del zoo. Sus únicos amigos eran sus cuidadores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🧑"
+   ],
+   "rotulo": "Solo",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y un día empezaron a oírle decir cosas como hola, siéntate o no.",
+   "tipo": "lista",
+   "items": [
+    [
+     "👋",
+     "Hola"
+    ],
+    [
+     "🪑",
+     "Siéntate"
+    ],
+    [
+     "🙅",
+     "No"
+    ]
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Para hacerlo, se metía la punta de la trompa en la boca y cambiaba el sonido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "👄"
+   ],
+   "rotulo": "El truco",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En dos mil doce, un equipo de científicos lo grabó y lo estudió a fondo.",
+   "tipo": "fecha",
+   "anio": "2012",
+   "emojis": [
+    "🎙️"
+   ],
+   "rotulo": "Estudio",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pusieron las grabaciones a personas coreanas… y entendieron muchas de sus palabras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎧",
+    "✅"
+   ],
+   "rotulo": "¡Se entiende!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En total, Koshik decía cinco palabras.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "palabras",
+   "emojis": [
+    "🗣️"
+   ],
+   "rotulo": "Su vocabulario",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Eso sí, nadie cree que supiera lo que significaban. Los imitaba para acercarse a sus humanos.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿ENTIENDE?",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Un elefante que, a falta de otros elefantes, aprendió a hablar como su familia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "❤️"
+   ],
+   "rotulo": "Su familia",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

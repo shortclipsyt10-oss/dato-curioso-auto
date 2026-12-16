@@ -1,0 +1,161 @@
+{
+ "id": "212-lord-timothy-dexter-el-tonto-afortunado",
+ "titulo": "Le dieron los peores consejos para arruinarle… y se hizo rico con todos 💰🤡",
+ "descripcion": "Timothy Dexter, un comerciante del siglo XVIII, juraba que sus rivales le daban ideas absurdas y que todas le salían bien. Hasta escribió un libro sin puntos ni comas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rareza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "timothy dexter",
+  "comerciante",
+  "suerte",
+  "newburyport",
+  "libro"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "SE HIZO RICO POR ERROR",
+  "emojis": [
+   "💰",
+   "🤡"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Timothy Dexter (1747-1806), de Newburyport (Massachusetts), se enriqueció, se hizo llamar 'Lord' y publicó en 1802 'A Pickle for the Knowing Ones' sin puntuación; en una edición posterior añadió una página llena de signos para que el lector los pusiera 'como quisiera'. Las historias de los calentadores de cama vendidos en el Caribe y del carbón llevado a Newcastle proceden sobre todo de su propio libro y de relatos posteriores, y no están comprobadas: por eso se cuentan con 'según él' y escena de duda.",
+ "fuentes": [
+  "Dexter T. (1802), 'A Pickle for the Knowing Ones'",
+  "Marquand J. P. (1925), 'Lord Timothy Dexter of Newburyport, Mass.'"
+ ],
+ "claves": [
+  "consejos",
+  "rico",
+  "Caribe",
+  "carbón",
+  "puntos"
+ ],
+ "escenas": [
+  {
+   "texto": "Sus rivales le dieron los peores consejos para arruinarle… y se hizo rico con todos.",
+   "tipo": "emoji",
+   "emojis": [
+    "💰",
+    "🤡"
+   ],
+   "rotulo": "Timothy Dexter",
+   "fondo": "pueblo",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Timothy Dexter era un comerciante de Massachusetts a finales del siglo dieciocho.",
+   "tipo": "fecha",
+   "anio": "1790",
+   "emojis": [
+    "⚓"
+   ],
+   "rotulo": "Estados Unidos",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "No sabía casi nada de negocios. Y los demás comerciantes se burlaban de él.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "🧐"
+   ],
+   "rotulo": "El tonto",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "hombre",
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Según él, le aconsejaron vender calentadores de cama… en el Caribe, donde hace un calor horrible.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛏️",
+    "🌴"
+   ],
+   "rotulo": "Mal consejo",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pero allí los compraron para hacer melaza de caña. Los vendió todos.",
+   "tipo": "sello",
+   "emojis": [
+    "🛏️"
+   ],
+   "sello": "VENDIDO",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Luego le dijeron que llevara carbón a una ciudad minera de Inglaterra. Y llegó justo en una huelga de mineros.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛏️",
+    "💰"
+   ],
+   "rotulo": "Otro golpe de suerte",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Muchos historiadores creen que exageraba bastante sus hazañas.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿EXAGERADO?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Lo que sí es seguro: se hizo rico, se puso el título de Lord y escribió un libro sin un solo punto ni una coma.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "🚫"
+   ],
+   "rotulo": "Sin puntuación",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Los lectores se quejaron. Así que en la siguiente edición añadió una página entera de puntos y comas.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "❗"
+   ],
+   "rotulo": "Página de signos",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y escribió que cada uno los pusiera donde quisiera.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "✍️"
+   ],
+   "rotulo": "Póngalos usted",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "206-la-perra-lassie-era-un-perro",
+ "titulo": "La perra más famosa del cine… en realidad era un perro 🐕🎬",
+ "descripcion": "En 1943 la actriz que iba a ser Lassie empezó a perder pelo. Su doble de riesgo se tiró a un río… y se quedó el papel para siempre.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#cine",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "lassie",
+  "pal",
+  "perro",
+  "cine",
+  "hollywood"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "LASSIE ERA UN PERRO",
+  "emojis": [
+   "🐕",
+   "🎬"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Pal, un collie macho nacido en 1940 y entrenado por Rudd Weatherwax, interpretó a Lassie en 'Lassie Come Home' (MGM, 1943). La perra elegida al principio mudó el pelo y Pal, contratado como doble para las escenas del río, se quedó con el papel. Los Lassie posteriores fueron machos descendientes de Pal. Los detalles exactos del rodaje del río varían según los relatos.",
+ "fuentes": [
+  "Weatherwax R. y Rothwell J. H. (1950), 'The Story of Lassie'",
+  "Encyclopaedia Britannica, 'Lassie'",
+  "Wikipedia, 'Pal (dog)'"
+ ],
+ "claves": [
+  "Lassie",
+  "perro",
+  "doble",
+  "río",
+  "machos"
+ ],
+ "escenas": [
+  {
+   "texto": "La perra más famosa de la historia del cine… era un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🎬"
+   ],
+   "rotulo": "Lassie",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y tres, Hollywood iba a rodar Lassie, la historia de una collie muy lista.",
+   "tipo": "fecha",
+   "anio": "1943",
+   "emojis": [
+    "🎬"
+   ],
+   "rotulo": "Hollywood",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Ya tenían a la protagonista: una perra preciosa. Pero justo antes de rodar, empezó a perder pelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🪮"
+   ],
+   "rotulo": "Problema",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Hacía falta un doble para la escena más difícil: cruzar un río enorme y salir agotado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "La escena del río",
+   "fondo": "campo"
+  },
+  {
+   "texto": "El elegido fue Pal, un collie macho que nadie quería porque perseguía motos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏍️"
+   ],
+   "rotulo": "Pal",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Pal cruzó el río y salió tumbado, como si no pudiera más. A la primera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "😮"
+   ],
+   "rotulo": "Toma perfecta",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dicen que el director se emocionó tanto que lo cambió todo: Pal sería Lassie en toda la película.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕"
+   ],
+   "sello": "CONTRATADO",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y descubrieron una ventaja. Los machos son más grandes y no pierden tanto pelo en verano.",
+   "tipo": "versus",
+   "emojis": [
+    "🐕",
+    "🐩"
+   ],
+   "rotulos": [
+    "Macho",
+    "Hembra"
+   ],
+   "rotulo": "Más pelo",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Desde entonces, todos los Lassie fueron machos. Y casi todos, hijos, nietos y bisnietos de Pal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐶",
+    "🐶"
+   ],
+   "rotulo": "La familia Pal",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Millones de niños adoraron a una perra… que siempre fue un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "🐕"
+   ],
+   "rotulo": "Sorpresa",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

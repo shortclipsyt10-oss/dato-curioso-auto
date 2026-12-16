@@ -1,0 +1,170 @@
+{
+ "id": "213-el-pegamento-que-no-pegaba",
+ "titulo": "Inventó un pegamento que no pegaba… y acabó en todas las oficinas del mundo 📝💡",
+ "descripcion": "En 1968 un químico creó un pegamento demasiado flojo. Pasaron años hasta que un compañero, harto de perder sus notas en el coro, le encontró uso.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#inventos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "post-it",
+  "spencer silver",
+  "art fry",
+  "3m",
+  "inventos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "EL PEGAMENTO INÚTIL",
+  "emojis": [
+   "📝",
+   "💡"
+  ]
+ },
+ "nota_veracidad": "Comprobado (historia oficial de 3M): Spencer Silver desarrolló en 1968 un adhesivo débil y reutilizable sin aplicación clara. En 1974 Art Fry, otro empleado de 3M, lo usó para que sus marcapáginas no se cayeran del libro de himnos del coro. El primer lanzamiento (1977) fracasó; tras regalar muestras en la ciudad de Boise en 1978, el producto se lanzó en todo Estados Unidos en 1980 como Post-it.",
+ "fuentes": [
+  "3M, 'History of Post-it Notes'",
+  "Science History Institute, 'Spencer Silver'"
+ ],
+ "claves": [
+  "pegamento",
+  "notas",
+  "coro",
+  "marcapáginas",
+  "muestras"
+ ],
+ "escenas": [
+  {
+   "texto": "Un químico inventó un pegamento que no pegaba… y hoy está en todas las oficinas.",
+   "tipo": "emoji",
+   "emojis": [
+    "📝",
+    "🏢"
+   ],
+   "rotulo": "El fracaso",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En mil novecientos sesenta y ocho, Spencer Silver buscaba un pegamento superfuerte.",
+   "tipo": "fecha",
+   "anio": "1968",
+   "emojis": [
+    "🧪"
+   ],
+   "rotulo": "Laboratorio",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Le salió justo lo contrario: uno flojísimo, que se despegaba y volvía a pegar.",
+   "tipo": "emoji",
+   "emojis": [
+    "😩",
+    "🧴"
+   ],
+   "rotulo": "Demasiado flojo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Durante años se lo enseñó a todo el mundo. Nadie sabía para qué servía.",
+   "tipo": "sello",
+   "emojis": [
+    "🤷"
+   ],
+   "sello": "SIN USO",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Hasta que un compañero, Art Fry, tuvo un problema muy concreto: cantaba en el coro de su iglesia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎶",
+    "📖"
+   ],
+   "rotulo": "Art Fry",
+   "fondo": "pueblo",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Marcaba las canciones con papelitos… y siempre se le caían del libro.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "😤"
+   ],
+   "rotulo": "Se caen",
+   "fondo": "pueblo",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces se acordó del pegamento inútil. Lo puso en los papeles y funcionó.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "📝"
+   ],
+   "rotulo": "¡Idea!",
+   "fondo": "pueblo",
+   "personajes": [
+    "musico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El primer lanzamiento fue un fracaso: nadie entendía el invento sin probarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📉"
+   ],
+   "rotulo": "Fracaso",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Así que regalaron muestras en una ciudad entera. Y casi todos quisieron más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎁",
+    "🙋"
+   ],
+   "rotulo": "Muestras gratis",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos ochenta salieron a la venta las notas Post-it. Un fracaso convertido en éxito mundial.",
+   "tipo": "fecha",
+   "anio": "1980",
+   "emojis": [
+    "📝"
+   ],
+   "rotulo": "Post-it",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

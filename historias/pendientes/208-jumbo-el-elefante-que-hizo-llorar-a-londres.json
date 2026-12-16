@@ -1,0 +1,167 @@
+{
+ "id": "208-jumbo-el-elefante-que-hizo-llorar-a-londres",
+ "titulo": "Vendieron un elefante a un circo… y todo Londres se rebeló 🐘🇬🇧",
+ "descripcion": "En 1882 el zoo de Londres vendió a Jumbo, su elefante más querido. Los niños escribieron a la reina, hubo juicio… y el elefante se tumbó en la calle.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "jumbo",
+  "elefante",
+  "londres",
+  "barnum",
+  "zoo"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "LONDRES SE REBELÓ",
+  "emojis": [
+   "🐘",
+   "🇬🇧"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Jumbo, elefante africano del zoo de Londres, fue vendido en 1882 al empresario P. T. Barnum por 2.000 libras. Hubo una gran protesta pública, cartas de niños a la reina Victoria y un pleito de socios del zoo que se perdió; Jumbo se negó a entrar en la jaula de transporte y se tumbó en la calle. Llegó a Nueva York en abril de 1882 con enorme éxito, y la palabra 'jumbo' se popularizó como sinónimo de gigante. La cifra exacta de cartas varía según las fuentes, por eso se dice 'miles'.",
+ "fuentes": [
+  "Chambers P. (2008), 'Jumbo: The Greatest Elephant in the World'",
+  "Smithsonian Magazine, 'The Story of Jumbo the Elephant'"
+ ],
+ "claves": [
+  "Jumbo",
+  "elefante",
+  "niños",
+  "reina",
+  "tumbó"
+ ],
+ "escenas": [
+  {
+   "texto": "Londres vendió a su elefante favorito… y la ciudad entera se rebeló.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "😡"
+   ],
+   "rotulo": "Jumbo",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Se llamaba Jumbo, vivía en el zoo de Londres y los niños se subían a su lomo cada domingo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🧒"
+   ],
+   "rotulo": "El más querido",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero en mil ochocientos ochenta y dos, el zoo lo vendió a un circo americano.",
+   "tipo": "fecha",
+   "anio": "1882",
+   "emojis": [
+    "🐘"
+   ],
+   "rotulo": "Vendido",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Por dos mil libras.",
+   "tipo": "numero",
+   "valor": "2.000",
+   "unidad": "libras",
+   "emojis": [
+    "💷"
+   ],
+   "rotulo": "El precio",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Los británicos se indignaron. Miles de niños escribieron cartas a la reina Victoria para salvarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "👑"
+   ],
+   "rotulo": "Cartas a la reina",
+   "fondo": "palacio",
+   "personajes": [
+    "reina",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Hasta llevaron la venta a los tribunales. Y perdieron.",
+   "tipo": "sello",
+   "emojis": [
+    "⚖️"
+   ],
+   "sello": "VENTA VÁLIDA",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Entonces Jumbo hizo algo inesperado: al llegar a la calle, se tumbó en el suelo y no quiso moverse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🛑"
+   ],
+   "rotulo": "¡No me voy!",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los periódicos lo contaron como si el propio elefante protestara.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "🐘"
+   ],
+   "rotulo": "Huelga de elefante",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Al final, días después, embarcó rumbo a Nueva York. Allí lo esperaban multitudes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🗽"
+   ],
+   "rotulo": "Nueva York",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Fue tan famoso que su nombre se convirtió en palabra: hoy decimos jumbo para todo lo gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🍔"
+   ],
+   "rotulo": "Jumbo = gigante",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

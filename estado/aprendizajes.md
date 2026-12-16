@@ -1,34 +1,33 @@
-# Aprendizajes (actualizado 2026-12-15)
+# Aprendizajes (actualizado 2026-12-16)
 
 ## Datos disponibles
-- Medición del 15/12 11:11 UTC. 33 videos en la lista; 31 con más de 24 h.
-- 048 Simón el gato: 0 visitas a las 15 h (se publicó a las 19:56, tarde). Normal en las primeras horas; mirar mañana.
-- **045 Médico que se bebió bacterias (título-pregunta): sigue en 0 visitas tras 65 h públicas.** Ya son dos días. Junto con 006 Miel (1 visita en 468 h), YouTube no lo reparte.
-- Cola: unas 150 historias sin publicar a 1 al día. Nada de temas de temporada.
+- Medición del 16/12 10:25 UTC. 34 videos en la lista; 32 con más de 24 h.
+- 049 Cerdos de Tamworth: 0 visitas a las 14 h (normal en las primeras horas; mirar mañana).
+- **045 Médico que se bebió bacterias (título-pregunta): 0 visitas tras 88 h.** Confirmado: los títulos-pregunta no se reparten. Ya no queda ninguno en la cola.
+- Cola: unas 165 historias sin publicar a 1 al día. Nada de temas de temporada.
 
 ## Ranking reciente
 | Video | Horas | Visitas | Likes % |
 |---|---|---|---|
-| 047 Stubby, perro callejero condecorado | 17 | 463 | 0,4 |
-| 046 Pickles, el perro que encontró la Copa | 41 | 1.264 | 1,4 |
-| 045 Médico que se bebió bacterias (pregunta) | 65 | 0 | – |
-| 044 Mentira de las zanahorias | 89 | 1.080 | 1,9 |
-| 037 Phineas Gage | 257 | ~1.200 | 3,0 |
-| 034 Gran hedor de Londres | 329 | ~1.140 | 3,8 |
-| 003 Napoleón… conejos | 477 | ~1.220 | 4,4 |
+| 048 Simón, el gato de la medalla "cazando ratas" | 16 | 1.092 | 1,6 |
+| 047 Stubby, perro callejero condecorado | 40 | 551 | 1,8 |
+| 046 Pickles, el perro que encontró la Copa | 64 | 1.284 | 1,4 |
+| 045 Médico que se bebió bacterias (pregunta) | 88 | 0 | – |
+| 044 Mentira de las zanahorias | 112 | 1.081 | 1,9 |
+| 034 Gran hedor de Londres | ~350 | ~1.140 | 3,8 |
+| 003 Napoleón… conejos | ~500 | ~1.220 | 4,4 |
 
 ## Qué funciona
-- **Pickles siguió subiendo el día 2** (1.117 → 1.264): perro + suceso famoso que todo el mundo conoce (la Copa del Mundo) aguanta mejor que la media.
-- Arranque: animal o persona famosa + algo absurdo + giro con "…", título afirmativo.
+- **Simón arrancó a 66 visitas/h, el mejor arranque desde el Oso de Byron**, con el mismo tema que Stubby (animal con medalla). La diferencia es el título: Simón tiene un giro gracioso y concreto ("ganó una medalla… cazando ratas"); el de Stubby era vago ("acabó condecorado"). **El tema no estaba saturado: el título decide.**
+- Fórmula de arranque: animal o persona famosa + algo absurdo + giro concreto tras "…", título afirmativo.
 - Likes: famoso + animal + final simpático (Napoleón 4,4 %), institución que reacciona (Gran hedor 3,8 %), cuerpo con final feliz (Gage 3,0 %).
-- Techo de 1.000-1.400 visitas: el tema decide la velocidad, no el techo.
+- Pickles se quedó en 1.284 a las 64 h: el techo de 1.000-1.400 sigue en pie.
 
 ## Qué no
-- **Títulos-pregunta**: 045 confirmado a 0. Hoy he reescrito en afirmativo los 7 títulos-pregunta que quedaban en la cola (052, 061, 067, 075, 077, 093, 133).
-- **Saturación de "animal condecorado en la guerra"**: Stubby arrancó a la mitad de ritmo que Pickles (27/h frente a 62/h) y con 0,4 % de likes. Su título ("Era un perro callejero… y acabó condecorado") es vago y viene justo tras Cher Ami y antes de Simón (otra medalla). Hay muchos más en cola (070, 078, 106, 111, 112, 122): conviene que no salgan seguidos.
-- Espacio "seco" sin protagonista (Apolo 11), guerras absurdas sin animal (cubo, cerdo), tono triste (Hachiko, Cher Ami).
+- Títulos-pregunta (045 a cero), títulos vagos sin giro (Stubby, 551 a las 40 h), espacio sin protagonista (Apolo 11), guerras absurdas sin animal (cubo, cerdo), tono triste (Hachiko, Cher Ami).
 
-## Qué hago distinto hoy (198-205)
-- Nada de medallas de guerra. 5 en la línea ganadora, con final feliz y un detalle concreto en el título: **Shrek, la oveja que se escondió 6 años** (animal + cifra + el país entero reacciona), **Just Nuisance, el perro que la Marina alistó para que viajara gratis en tren** (animal con oficio humano, en tono de humor), **el médico que se operó a sí mismo en la Antártida** (cuerpo con final feliz, como Gage), **el piloto que lanzaba chocolatinas en Berlín** (guerra + comida + institución que se une, como zanahorias), **el poeta que paseaba una langosta** (famoso + animal, con duda).
-- 3 pruebas: **Tycho Brahe y su nariz de metal** (famoso sin animal), **Apolo 13 y el filtro de cinta americana** (espacio con protagonistas y final feliz, para ver si el espacio funciona cuando hay una historia), **el rey que quiso probar que el café mataba** (comida + experimento absurdo; leyenda contada como tal).
-- Próxima vez: ver si Simón arranca, si Stubby se recupera el día 2 y si 045 sigue a 0.
+## Qué hago distinto hoy (206-213)
+- Todos los títulos con un giro concreto y gracioso después de "…", como Simón.
+- 5 en la línea ganadora: **Lassie era un perro** (famoso + animal + sorpresa), **la cachorra de la perra espacial que acabó en la Casa Blanca** (animal + espacio + presidente, final feliz), **Jumbo, el elefante por el que Londres se rebeló** (animal + institución que reacciona), **los 50 gatos en plantilla del Hermitage** (animal con oficio humano + cifra), **Suiza invadió Liechtenstein por error** (institución absurda con final simpático, sin ser una "guerra").
+- 3 pruebas: **Koshik, el elefante que hablaba coreano** (ciencia con animal protagonista), **Timothy Dexter, el rico por malos consejos** (persona absurda, con duda), **el pegamento que no pegaba: Post-it** (invento cotidiano con final feliz).
+- Próxima vez: ver si Simón aguanta el día 2 y cómo arrancan los cerdos de Tamworth.
