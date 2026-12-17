@@ -1,0 +1,184 @@
+{
+ "id": "215-bud-el-perro-con-gafas",
+ "titulo": "El primer viaje en coche de costa a costa… lo hizo un perro con gafas 🐕🚗",
+ "descripcion": "En 1903 un médico apostó cincuenta dólares a que podía cruzar Estados Unidos en coche. Por el camino adoptó a un perro que acabó siendo la estrella.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "bud",
+  "horatio nelson jackson",
+  "1903",
+  "coches",
+  "perros"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PERRO CON GAFAS",
+  "emojis": [
+   "🐕",
+   "🚗"
+  ]
+ },
+ "nota_veracidad": "Comprobado (Smithsonian, Museo Nacional de Historia Americana, que conserva el coche y las gafas de Bud): en 1903 Horatio Nelson Jackson, médico, aceptó una apuesta de 50 dólares para cruzar EE. UU. en automóvil. Salió de San Francisco con el mecánico Sewall Crocker, compró en Idaho al perro Bud, que llevaba gafas protectoras por el polvo, y llegó a Nueva York el 26 de julio, 63 días después de salir.",
+ "fuentes": [
+  "Smithsonian NMAH, 'America on the Move: Horatio's Drive'",
+  "Ken Burns, 'Horatio's Drive' (PBS, 2003)"
+ ],
+ "claves": [
+  "apuesta",
+  "coche",
+  "perro",
+  "gafas",
+  "Nueva York"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer viaje en coche de una costa a otra de Estados Unidos lo hizo… un perro con gafas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🥽"
+   ],
+   "rotulo": "El copiloto",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "En mil novecientos tres, un médico llamado Horatio Jackson hizo una apuesta en San Francisco.",
+   "tipo": "fecha",
+   "anio": "1903",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "La apuesta",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le dijeron que era imposible cruzar el país en coche. Él apostó cincuenta dólares a que sí.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "dólares",
+   "emojis": [
+    "💵"
+   ],
+   "rotulo": "Apuesta",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Casi no había carreteras ni gasolineras. Se compró un coche y salió con un mecánico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "🔧"
+   ],
+   "rotulo": "Sin carreteras",
+   "fondo": "desierto",
+   "personajes": [
+    "medico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Por el camino, en Idaho, compraron un perro. Se llamaba Bud.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "❤️"
+   ],
+   "rotulo": "Bud",
+   "fondo": "campo",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Había tanto polvo que a Bud le pusieron unas gafas de conductor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🥽"
+   ],
+   "rotulo": "Gafas",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Se quedaron sin gasolina, rompieron piezas y cruzaron ríos y montañas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "⛽",
+     "Sin gasolina"
+    ],
+    [
+     "🔧",
+     "Averías"
+    ],
+    [
+     "⛰️",
+     "Montañas"
+    ]
+   ],
+   "rotulo": "El viaje",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "En cada pueblo, la gente salía a ver al perro con gafas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "👀"
+   ],
+   "rotulo": "La estrella",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sesenta y tres días después llegaron a Nueva York. Apuesta ganada.",
+   "tipo": "numero",
+   "valor": "63",
+   "unidad": "días",
+   "emojis": [
+    "🏁"
+   ],
+   "rotulo": "Nueva York",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy las gafas de Bud se exponen en un museo de Washington.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥽",
+    "🏛️"
+   ],
+   "rotulo": "En el museo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "216-la-princesa-que-escondio-a-su-perra",
+ "titulo": "Se fue de luna de miel en carroza… y escondió a su perra bajo las mantas 🐕👑",
+ "descripcion": "En 1947 la futura reina Isabel se casó en Londres. Al salir de luna de miel, llevaba una pasajera secreta en el carruaje.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "isabel ii",
+  "corgi",
+  "susan",
+  "luna de miel",
+  "1947"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PASAJERA SECRETA",
+  "emojis": [
+   "🐕",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Comprobado en varias biografías y en la web de la familia real británica: Isabel recibió a la corgi Susan al cumplir 18 años (1944) y Susan la acompañó en la luna de miel de noviembre de 1947; los relatos de la época cuentan que iba bajo las mantas del carruaje camino de la estación de Waterloo. La mayoría de sus corgis posteriores descendían de Susan. El detalle de las mantas se narra como 'según cuentan'.",
+ "fuentes": [
+  "Royal Collection Trust / royal.uk, 'The Queen and her corgis'",
+  "Brian Hoey, 'Pets by Royal Appointment' (2013)"
+ ],
+ "claves": [
+  "princesa",
+  "perra",
+  "carroza",
+  "mantas",
+  "corgis"
+ ],
+ "escenas": [
+  {
+   "texto": "Una princesa se fue de luna de miel en carroza… con su perra escondida bajo las mantas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "👑"
+   ],
+   "rotulo": "Pasajera secreta",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Era Isabel, la futura reina de Inglaterra. Al cumplir dieciocho años le regalaron una perrita corgi.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "🐕"
+   ],
+   "rotulo": "Susan",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se llamaba Susan y no se separaba de ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "❤️"
+   ],
+   "rotulo": "Inseparables",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y siete, Isabel se casó en Londres.",
+   "tipo": "fecha",
+   "anio": "1947",
+   "emojis": [
+    "💍"
+   ],
+   "rotulo": "La boda",
+   "fondo": "palacio",
+   "personajes": [
+    "reina",
+    "noble"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Miles de personas llenaban las calles para despedir a los novios.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎉",
+    "🇬🇧"
+   ],
+   "rotulo": "Multitud",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Subieron a una carroza abierta camino de la estación de tren.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐎",
+    "🛤️"
+   ],
+   "rotulo": "Rumbo al tren",
+   "fondo": "ciudad",
+   "personajes": [
+    "reina",
+    "noble"
+   ]
+  },
+  {
+   "texto": "Pero según cuentan, debajo de las mantas viajaba alguien más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧣",
+    "👀"
+   ],
+   "rotulo": "Bajo las mantas",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "¡Susan! La princesa no quiso irse de luna de miel sin su perra.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕"
+   ],
+   "sello": "POLIZONTE",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Susan tuvo cachorros, y esos cachorros tuvieron más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐶"
+   ],
+   "rotulo": "Familia",
+   "fondo": "campo",
+   "personajes": [
+    "reina"
+   ]
+  },
+  {
+   "texto": "Durante casi setenta años, la reina tuvo más de treinta corgis. Casi todos, descendientes de Susan.",
+   "tipo": "numero",
+   "valor": "30",
+   "unidad": "corgis",
+   "emojis": [
+    "🐶"
+   ],
+   "rotulo": "La dinastía",
+   "fondo": "palacio",
+   "personajes": [
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "218-el-principe-de-la-plataforma",
+ "titulo": "Se declaró príncipe de una plataforma en el mar… y Alemania le mandó un diplomático 🏴👑",
+ "descripcion": "En 1967 un exmilitar británico ocupó un viejo fuerte en el mar y lo declaró país. Una década después hubo hasta un golpe de Estado.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rareza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "sealand",
+  "roy bates",
+  "micronación",
+  "1967",
+  "fuerte"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "MI PROPIO PAÍS",
+  "emojis": [
+   "🌊",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Comprobado (BBC, The Guardian): Roy Bates ocupó en 1967 el fuerte antiaéreo Roughs Tower, en aguas internacionales frente a Inglaterra, y proclamó el Principado de Sealand el 2 de septiembre de 1967. En 1968 un tribunal británico dijo que estaba fuera de su jurisdicción. En 1978 un grupo enviado por un socio alemán tomó el fuerte; Bates lo recuperó en helicóptero y retuvo a un abogado alemán, y Alemania envió a un diplomático a negociar su liberación. Ningún país reconoce Sealand.",
+ "fuentes": [
+  "BBC News (10/10/2012), 'Sealand founder Roy Bates dies'",
+  "The Guardian (2012), obituario de Roy Bates"
+ ],
+ "claves": [
+  "plataforma",
+  "príncipe",
+  "país",
+  "helicóptero",
+  "diplomático"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre se declaró príncipe de una plataforma en mitad del mar… y Alemania le mandó un diplomático.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "👑"
+   ],
+   "rotulo": "Su propio país",
+   "fondo": "mar",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Frente a Inglaterra había un viejo fuerte de la guerra, abandonado sobre dos columnas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏗️",
+    "🌊"
+   ],
+   "rotulo": "El fuerte",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En mil novecientos sesenta y siete, Roy Bates subió con su familia y dijo: esto es un país.",
+   "tipo": "fecha",
+   "anio": "1967",
+   "emojis": [
+    "🏴"
+   ],
+   "rotulo": "Sealand",
+   "fondo": "mar",
+   "personajes": [
+    "rey",
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se nombró príncipe, hizo bandera, sellos, monedas y pasaportes.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏴",
+     "Bandera"
+    ],
+    [
+     "🪙",
+     "Monedas"
+    ],
+    [
+     "🛂",
+     "Pasaportes"
+    ]
+   ],
+   "rotulo": "Un país en serio",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Inglaterra lo llevó a juicio. Y el juez dijo que el fuerte estaba fuera de sus aguas.",
+   "tipo": "sello",
+   "emojis": [
+    "⚖️"
+   ],
+   "sello": "NO ES NUESTRO",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "En mil novecientos setenta y ocho, mientras Roy estaba fuera, unos hombres asaltaron el fuerte.",
+   "tipo": "fecha",
+   "anio": "1978",
+   "emojis": [
+    "🚤"
+   ],
+   "rotulo": "Golpe de Estado",
+   "fondo": "mar",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Roy volvió en helicóptero, recuperó su país y retuvo a uno de los asaltantes, un abogado alemán.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚁",
+    "👑"
+   ],
+   "rotulo": "Contraataque",
+   "fondo": "mar",
+   "personajes": [
+    "rey",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y entonces pasó lo increíble: Alemania mandó a un diplomático a negociar con el príncipe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇩🇪",
+    "🤝"
+   ],
+   "rotulo": "Diplomacia",
+   "fondo": "mar",
+   "personajes": [
+    "oficial",
+    "rey"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Roy lo soltó… y presumió para siempre de que un país lo había tratado como a otro.",
+   "tipo": "emoji",
+   "emojis": [
+    "😎",
+    "🏴"
+   ],
+   "rotulo": "Victoria",
+   "fondo": "mar",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ningún país reconoce Sealand. Pero sigue ahí, en mitad del mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🏴"
+   ],
+   "rotulo": "Sigue ahí",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

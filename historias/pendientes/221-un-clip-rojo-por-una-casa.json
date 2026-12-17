@@ -1,0 +1,190 @@
+{
+ "id": "221-un-clip-rojo-por-una-casa",
+ "titulo": "Empezó con un clip rojo… y catorce cambios después tenía una casa 📎🏠",
+ "descripcion": "En 2005 un joven canadiense publicó en internet que quería cambiar un clip por algo mejor. Un año después vivía en su propia casa.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#rareza",
+  "#internet",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "clip rojo",
+  "kyle macdonald",
+  "trueque",
+  "kipling",
+  "2006"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "UN CLIP = UNA CASA",
+  "emojis": [
+   "📎",
+   "🏠"
+  ]
+ },
+ "nota_veracidad": "Comprobado (BBC, CBC, y el libro del propio protagonista): Kyle MacDonald empezó en julio de 2005 con un clip rojo y, tras catorce intercambios (un bolígrafo con forma de pez, un pomo, un hornillo, un generador, una moto de nieve, un viaje, una furgoneta, un contrato de grabación, un año de alquiler, una tarde con Alice Cooper, una bola de nieve de KISS, un papel en una película), consiguió en julio de 2006 una casa en Kipling (Saskatchewan, Canadá). El pueblo hizo un casting para dar el papel de la película.",
+ "fuentes": [
+  "BBC News (07/07/2006), 'Paperclip trade leads to house'",
+  "Kyle MacDonald, 'One Red Paperclip' (2007)"
+ ],
+ "claves": [
+  "clip",
+  "cambios",
+  "internet",
+  "casa",
+  "pueblo"
+ ],
+ "escenas": [
+  {
+   "texto": "Un joven empezó con un clip rojo… y catorce cambios después tenía una casa.",
+   "tipo": "emoji",
+   "emojis": [
+    "📎",
+    "🏠"
+   ],
+   "rotulo": "El trueque",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Canadá, dos mil cinco. Kyle MacDonald no tiene casa y se le ocurre un juego.",
+   "tipo": "fecha",
+   "anio": "2005",
+   "emojis": [
+    "🇨🇦"
+   ],
+   "rotulo": "Kyle",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Publica en internet una foto de un clip rojo: lo cambio por algo mejor.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "📎"
+   ],
+   "rotulo": "El anuncio",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Le dan un bolígrafo con forma de pez. Luego un pomo de puerta. Luego un hornillo de cámping.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐟",
+     "Bolígrafo pez"
+    ],
+    [
+     "🚪",
+     "Pomo"
+    ],
+    [
+     "🔥",
+     "Hornillo"
+    ]
+   ],
+   "rotulo": "Primeros cambios",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Después, un generador, una moto de nieve, un viaje, una furgoneta…",
+   "tipo": "emoji",
+   "emojis": [
+    "🛷",
+    "🚐"
+   ],
+   "rotulo": "Subiendo",
+   "fondo": "nieve",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hasta una tarde con un rockero famoso, Alice Cooper.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎸",
+    "🤘"
+   ],
+   "rotulo": "Rock",
+   "fondo": "ciudad",
+   "personajes": [
+    "musico",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Cada cambio salía en las noticias. Medio mundo seguía el reto.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "👀"
+   ],
+   "rotulo": "Famoso",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Al final, un pequeño pueblo de Canadá le ofreció una casa a cambio de un papel en una película.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🎬"
+   ],
+   "rotulo": "La oferta",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "El pueblo hizo un casting para elegir quién salía en la película. Fue un día de fiesta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "🎉"
+   ],
+   "rotulo": "Casting",
+   "fondo": "pueblo",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En dos mil seis, Kyle recibió las llaves. Todo empezó con un clip.",
+   "tipo": "numero",
+   "valor": "14",
+   "unidad": "cambios",
+   "emojis": [
+    "🔑"
+   ],
+   "rotulo": "¡Casa!",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

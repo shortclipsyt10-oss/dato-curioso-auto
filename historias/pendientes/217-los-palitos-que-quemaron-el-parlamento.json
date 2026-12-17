@@ -1,0 +1,171 @@
+{
+ "id": "217-los-palitos-que-quemaron-el-parlamento",
+ "titulo": "Quemaron unos palitos de madera viejos… y ardió el Parlamento entero 🪵🔥",
+ "descripcion": "En 1834 Londres decidió deshacerse de unos palitos de contabilidad medievales. Los echaron a la estufa equivocada.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#londres",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "parlamento",
+  "1834",
+  "tally sticks",
+  "westminster",
+  "incendio"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "ARDIÓ EL PARLAMENTO",
+  "emojis": [
+   "🪵",
+   "🔥"
+  ]
+ },
+ "nota_veracidad": "Comprobado (UK Parliament, 'The Fire of 1834'): el Tesoro inglés llevó cuentas durante siglos con palos de conteo (tally sticks) de madera con muescas, abolidos en 1826. El 16 de octubre de 1834 se quemaron dos carretadas en las estufas bajo la Cámara de los Lores; el calor provocó un incendio que destruyó casi todo el palacio de Westminster. Se salvó Westminster Hall y no hubo muertos. Turner pintó el incendio y el palacio se reconstruyó, con la torre del Big Ben.",
+ "fuentes": [
+  "UK Parliament, 'The 1834 fire'",
+  "Caroline Shenton, 'The Day Parliament Burned Down' (2012)"
+ ],
+ "claves": [
+  "palitos",
+  "estufa",
+  "Parlamento",
+  "incendio",
+  "Big Ben"
+ ],
+ "escenas": [
+  {
+   "texto": "Unos funcionarios quemaron unos palitos de madera viejos… y ardió el Parlamento de Londres.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "🔥"
+   ],
+   "rotulo": "Mala idea",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Durante siglos, Inglaterra llevó sus cuentas con palitos de madera con muescas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "🧮"
+   ],
+   "rotulo": "Contabilidad",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Cada muesca era dinero. Los partían en dos, y cada parte se quedaba una mitad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "💰"
+   ],
+   "rotulo": "Muescas",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Cuando por fin los cambiaron por papel, quedaron carros llenos de palitos inútiles.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "📜"
+   ],
+   "rotulo": "Montañas de palos",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "En mil ochocientos treinta y cuatro decidieron quemarlos en las estufas bajo el Parlamento.",
+   "tipo": "fecha",
+   "anio": "1834",
+   "emojis": [
+    "🔥"
+   ],
+   "rotulo": "La estufa",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Echaron demasiados. Las chimeneas se calentaron tanto que prendieron fuego al edificio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🏛️"
+   ],
+   "rotulo": "¡Fuego!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Esa noche ardió casi todo el palacio, delante de miles de curiosos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "👀"
+   ],
+   "rotulo": "Espectáculo",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Entre ellos, el pintor Turner, que pintó el incendio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "🔥"
+   ],
+   "rotulo": "Turner",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "musico"
+   ]
+  },
+  {
+   "texto": "Lo bueno: no murió nadie, y se salvó el gran salón medieval.",
+   "tipo": "sello",
+   "emojis": [
+    "🏛️"
+   ],
+   "sello": "SALVADO",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Tuvieron que construir un Parlamento nuevo… con una torre que hoy es famosa: el Big Ben.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕰️",
+    "🇬🇧"
+   ],
+   "rotulo": "Big Ben",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

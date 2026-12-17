@@ -1,0 +1,176 @@
+{
+ "id": "219-el-rotulador-del-apolo-11",
+ "titulo": "Se rompió un interruptor en la Luna… y lo arreglaron con un rotulador 🖊️🌕",
+ "descripcion": "En 1969, tras pisar la Luna, Buzz Aldrin descubrió que faltaba la pieza que encendía el motor para volver. La solución estaba en su bolsillo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#apolo11",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "apolo 11",
+  "buzz aldrin",
+  "luna",
+  "rotulador",
+  "1969"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "ARREGLO CON ROTULADOR",
+  "emojis": [
+   "🖊️",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "Comprobado (NASA, transcripciones de la misión y relato de Buzz Aldrin): en julio de 1969, dentro del módulo lunar, el botón del interruptor que armaba el motor de ascenso se había roto, probablemente por un golpe de la mochila. Aldrin metió la punta de un rotulador de fieltro en el hueco para accionarlo y despegaron con normalidad. Aldrin conservó el rotulador.",
+ "fuentes": [
+  "NASA, Apollo 11 Lunar Surface Journal",
+  "Buzz Aldrin, 'Magnificent Desolation' (2009)"
+ ],
+ "claves": [
+  "Luna",
+  "interruptor",
+  "rotulador",
+  "motor",
+  "volver"
+ ],
+ "escenas": [
+  {
+   "texto": "Los primeros hombres en la Luna casi no pueden volver… y lo arreglaron con un rotulador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🖊️"
+   ],
+   "rotulo": "Plan B",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Julio de mil novecientos sesenta y nueve. Armstrong y Aldrin acaban de pasear por la Luna.",
+   "tipo": "fecha",
+   "anio": "1969",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Apolo 11",
+   "fondo": "noche",
+   "personajes": [
+    "explorador",
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Vuelven a su pequeña nave para descansar antes de despegar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️",
+    "😴"
+   ],
+   "rotulo": "La nave",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Y Aldrin ve algo en el suelo: un trocito de plástico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🧩"
+   ],
+   "rotulo": "¿Y esto?",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Era el botón de un interruptor. Justo el que encendía el motor para volver a casa.",
+   "tipo": "sello",
+   "emojis": [
+    "🔌"
+   ],
+   "sello": "ROTO",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Sin ese interruptor, se podían quedar en la Luna para siempre.",
+   "tipo": "emoji",
+   "emojis": [
+    "😰",
+    "🌕"
+   ],
+   "rotulo": "Problema",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Desde la Tierra, los ingenieros buscaban una solución toda la noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "👨‍🔧"
+   ],
+   "rotulo": "Houston",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pero Aldrin no esperó. Sacó del bolsillo un rotulador y lo metió en el hueco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖊️",
+    "✋"
+   ],
+   "rotulo": "La idea",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "¡Clic! El interruptor funcionó. Despegaron y volvieron a la Tierra sanos y salvos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🎉"
+   ],
+   "rotulo": "¡Funciona!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Aldrin guardó ese rotulador toda su vida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖊️",
+    "⭐"
+   ],
+   "rotulo": "Recuerdo",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

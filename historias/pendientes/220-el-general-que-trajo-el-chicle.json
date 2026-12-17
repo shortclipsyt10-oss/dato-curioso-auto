@@ -1,0 +1,188 @@
+{
+ "id": "220-el-general-que-trajo-el-chicle",
+ "titulo": "Quería fabricar ruedas con savia de árbol… y acabó inventando el chicle 🌳🍬",
+ "descripcion": "En 1869 un general mexicano exiliado en Nueva York convenció a un inventor para hacer caucho con una savia de su tierra. El caucho falló; lo que salió fue otra cosa.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#inventos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "chicle",
+  "thomas adams",
+  "santa anna",
+  "inventos",
+  "goma de mascar"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "EL CAUCHO FALLIDO",
+  "emojis": [
+   "🌳",
+   "🍬"
+  ]
+ },
+ "nota_veracidad": "Comprobado en lo esencial (Smithsonian, historia de la empresa Adams): Antonio López de Santa Anna, exiliado en Staten Island hacia 1869, llevó chicle (savia del chicozapote) y lo propuso al inventor Thomas Adams como sustituto del caucho. Los experimentos fracasaron y Adams empezó a vender el chicle como goma de mascar hacia 1871, con mucho éxito (después, Chiclets). La escena de cómo se le ocurrió (ver a alguien mascarlo) varía según los relatos: se narra con 'según cuentan' y escena duda.",
+ "fuentes": [
+  "Smithsonian Magazine (2012), 'Chewing gum's Mexican roots'",
+  "Jennifer P. Mathews, 'Chicle: The Chewing Gum of the Americas' (2009)"
+ ],
+ "claves": [
+  "savia",
+  "caucho",
+  "chicle",
+  "general",
+  "inventor"
+ ],
+ "escenas": [
+  {
+   "texto": "Un inventor quería hacer ruedas con la savia de un árbol… y acabó inventando el chicle.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🍬"
+   ],
+   "rotulo": "Plan fallido",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Nueva York, mil ochocientos sesenta y nueve. Vive allí un general mexicano en el exilio: Santa Anna.",
+   "tipo": "fecha",
+   "anio": "1869",
+   "emojis": [
+    "🇲🇽"
+   ],
+   "rotulo": "Santa Anna",
+   "fondo": "ciudad",
+   "personajes": [
+    "general"
+   ]
+  },
+  {
+   "texto": "Trae de México una savia seca de árbol llamada chicle, y tiene un plan para hacerse rico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "💰"
+   ],
+   "rotulo": "El chicle",
+   "fondo": "ciudad",
+   "personajes": [
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Convence a un inventor, Thomas Adams: con esto podemos fabricar caucho para ruedas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🛞"
+   ],
+   "rotulo": "El trato",
+   "fondo": "laboratorio",
+   "personajes": [
+    "general",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Adams lo intenta durante meses. Lo cuece, lo mezcla, lo estira… y nada.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔥",
+     "Cocerlo"
+    ],
+    [
+     "🧪",
+     "Mezclarlo"
+    ],
+    [
+     "❌",
+     "Fracaso"
+    ]
+   ],
+   "rotulo": "Pruebas",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Tiene el sótano lleno de una goma que no sirve para nada.",
+   "tipo": "sello",
+   "emojis": [
+    "📦"
+   ],
+   "sello": "FRACASO",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Según cuentan, entonces vio a alguien mascando un trozo… y se le encendió la bombilla.",
+   "tipo": "duda",
+   "emojis": [
+    "💡"
+   ],
+   "sello": "SEGÚN CUENTAN",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Hizo bolitas con la goma y las puso a la venta en una tienda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍬",
+    "🏪"
+   ],
+   "rotulo": "Goma de mascar",
+   "fondo": "pueblo",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Se agotaron. En pocos años tenía una fábrica enorme.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏭",
+    "📈"
+   ],
+   "rotulo": "Éxito",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El caucho nunca funcionó. Pero el chicle conquistó el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🍬"
+   ],
+   "rotulo": "El chicle",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

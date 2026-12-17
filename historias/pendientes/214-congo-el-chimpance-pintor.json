@@ -1,0 +1,172 @@
+{
+ "id": "214-congo-el-chimpance-pintor",
+ "titulo": "Un chimpancé pintó unos cuadros… y se vendieron mejor que un Renoir 🐒🎨",
+ "descripcion": "En los años cincuenta, un chimpancé del zoo de Londres pintó cientos de cuadros. Medio siglo después, en una subasta, ganó a Renoir y a Warhol.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#arte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "congo",
+  "chimpancé",
+  "desmond morris",
+  "arte",
+  "subasta"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PINTOR CHIMPANCÉ",
+  "emojis": [
+   "🐒",
+   "🎨"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Congo (1954-1964), chimpancé del zoo de Londres, pintó unos 400 cuadros entre 1956 y 1958 con el zoólogo Desmond Morris; se expusieron en el ICA de Londres en 1957. En junio de 2005 la casa Bonhams vendió tres de sus cuadros por 14.400 libras, mientras un Renoir y un Warhol de la misma subasta quedaron sin vender (BBC). Que Picasso colgara un cuadro de Congo en su estudio se cuenta a menudo pero no está bien documentado: se narra como 'dicen que' con escena duda.",
+ "fuentes": [
+  "BBC News (20/06/2005), 'Chimp paintings sell for £14,000'",
+  "Desmond Morris, 'The Biology of Art' (1962)"
+ ],
+ "claves": [
+  "chimpancé",
+  "cuadros",
+  "subasta",
+  "Renoir",
+  "Picasso"
+ ],
+ "escenas": [
+  {
+   "texto": "Un chimpancé pintó unos cuadros… y en una subasta se vendieron mejor que un Renoir.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐒",
+    "🖼️"
+   ],
+   "rotulo": "El artista",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Se llamaba Congo y vivía en el zoo de Londres en los años cincuenta.",
+   "tipo": "fecha",
+   "anio": "1956",
+   "emojis": [
+    "🐒"
+   ],
+   "rotulo": "Zoo de Londres",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un zoólogo, Desmond Morris, le dio un pincel para ver qué hacía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖌️",
+    "🐒"
+   ],
+   "rotulo": "El experimento",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Congo no garabateaba: llenaba la hoja con abanicos de colores, y si le quitaban el papel, se enfadaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "😠"
+   ],
+   "rotulo": "Tiene carácter",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En pocos años pintó unos cuatrocientos cuadros.",
+   "tipo": "numero",
+   "valor": "400",
+   "unidad": "cuadros",
+   "emojis": [
+    "🖼️"
+   ],
+   "rotulo": "Producción",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Hicieron una exposición en Londres, y la gente hacía cola para verlos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "🧐"
+   ],
+   "rotulo": "Exposición",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Dicen que hasta Picasso colgó uno en su estudio.",
+   "tipo": "duda",
+   "emojis": [
+    "🖼️"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Medio siglo después, en dos mil cinco, salieron a subasta tres cuadros de Congo.",
+   "tipo": "fecha",
+   "anio": "2005",
+   "emojis": [
+    "🔨"
+   ],
+   "rotulo": "Subasta",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En la misma subasta había un Renoir y un Warhol… y nadie los compró.",
+   "tipo": "versus",
+   "emojis": [
+    "🐒",
+    "🖼️"
+   ],
+   "rotulos": [
+    "Congo",
+    "Renoir"
+   ],
+   "rotulo": "Cara a cara",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Los de Congo se vendieron por más de catorce mil libras.",
+   "tipo": "numero",
+   "valor": "14.400",
+   "unidad": "libras",
+   "emojis": [
+    "💷"
+   ],
+   "rotulo": "Vendidos",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
