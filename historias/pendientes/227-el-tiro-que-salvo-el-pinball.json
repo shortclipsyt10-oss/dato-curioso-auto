@@ -1,0 +1,190 @@
+{
+ "id": "227-el-tiro-que-salvo-el-pinball",
+ "titulo": "Nueva York prohibió el pinball 34 años… y lo salvó un solo tiro 🎯",
+ "descripcion": "En 1942 el alcalde de Nueva York destrozó máquinas de pinball a martillazos. En 1976, un jugador apostó todo a una bola.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rareza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pinball",
+  "nueva york",
+  "roger sharpe",
+  "la guardia",
+  "1976"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "UN SOLO TIRO",
+  "emojis": [
+   "🎯",
+   "🎰"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Nueva York prohibió el pinball en 1942 por considerarlo juego de azar; el alcalde Fiorello La Guardia fue fotografiado destrozando máquinas con un mazo y muchas se tiraron al agua. En abril de 1976, ante una comisión del Ayuntamiento, Roger Sharpe anunció que la bola iría por el carril central y lo consiguió; la prohibición se levantó poco después. El propio Sharpe ha dicho que tuvo algo de suerte.",
+ "fuentes": [
+  "The New York Times (1976) sobre el fin de la prohibición",
+  "Smithsonian Magazine, 'The Shot That Saved Pinball'"
+ ],
+ "claves": [
+  "pinball",
+  "prohibió",
+  "martillo",
+  "tiro",
+  "Ayuntamiento"
+ ],
+ "escenas": [
+  {
+   "texto": "Nueva York prohibió el pinball durante treinta y cuatro años. Y lo salvó un solo tiro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎯",
+    "🎰"
+   ],
+   "rotulo": "Un solo tiro",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil novecientos cuarenta y dos, el alcalde decidió que el pinball era un juego de apuestas.",
+   "tipo": "fecha",
+   "rotulo": "Prohibido",
+   "anio": "1942",
+   "emojis": [
+    "🎰"
+   ],
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y él mismo destrozó máquinas a martillazos delante de los fotógrafos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔨",
+    "💥"
+   ],
+   "rotulo": "¡A martillazos!",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble",
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Muchas acabaron tiradas al río.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🎰"
+   ],
+   "rotulo": "Al agua",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pasaron treinta y cuatro años de prohibición.",
+   "tipo": "numero",
+   "rotulo": "Prohibición",
+   "valor": "34",
+   "unidad": "años",
+   "emojis": [
+    "🚫"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "En mil novecientos setenta y seis, un periodista llamado Roger Sharpe fue al Ayuntamiento a demostrar que era un juego de habilidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "🏛️"
+   ],
+   "rotulo": "Roger Sharpe",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero la máquina que iba a usar falló. Tuvo que jugar en otra que no conocía.",
+   "tipo": "emoji",
+   "emojis": [
+    "😬",
+    "🎰"
+   ],
+   "rotulo": "Sin práctica",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces señaló un carril y dijo: la bola va a entrar por ahí.",
+   "tipo": "emoji",
+   "emojis": [
+    "👉",
+    "🎯"
+   ],
+   "rotulo": "Lo anunció",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tiró. Y la bola entró justo por ese carril.",
+   "tipo": "sello",
+   "emojis": [
+    "🎯"
+   ],
+   "sello": "¡DENTRO!",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Poco después, la ciudad levantó la prohibición.",
+   "tipo": "emoji",
+   "emojis": [
+    "✅",
+    "🎰"
+   ],
+   "rotulo": "¡Legal!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Años más tarde, Sharpe confesó que también tuvo un poco de suerte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍀",
+    "😅"
+   ],
+   "rotulo": "Confesión",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

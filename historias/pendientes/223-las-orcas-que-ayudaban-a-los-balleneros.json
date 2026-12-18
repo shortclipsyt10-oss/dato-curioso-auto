@@ -1,0 +1,168 @@
+{
+ "id": "223-las-orcas-que-ayudaban-a-los-balleneros",
+ "titulo": "Unas orcas trabajaron con pescadores durante años… y cobraban en lenguas de ballena 🐋",
+ "descripcion": "En el pueblo australiano de Edén, unas orcas y unos balleneros tenían un trato. Lo llamaban la Ley de la Lengua.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "orcas",
+  "old tom",
+  "edén",
+  "australia",
+  "balleneros"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "SOCIAS DE PESCA",
+  "emojis": [
+   "🐋",
+   "👅"
+  ]
+ },
+ "nota_veracidad": "Documentado: entre finales del siglo XIX y 1930 las orcas de la bahía de Twofold (Edén, Nueva Gales del Sur) colaboraban con la familia Davidson. Avisaban de la llegada de ballenas y las acorralaban; los balleneros dejaban a las orcas la lengua y los labios ('Ley de la Lengua'). Old Tom murió en 1930 y su esqueleto, con los dientes gastados (se atribuye a que tiraba de las cuerdas), está en el Eden Killer Whale Museum.",
+ "fuentes": [
+  "Danielle Clode (2002), 'Killers in Eden'",
+  "Eden Killer Whale Museum"
+ ],
+ "claves": [
+  "orcas",
+  "balleneros",
+  "lengua",
+  "Old Tom",
+  "Edén"
+ ],
+ "escenas": [
+  {
+   "texto": "Unas orcas trabajaron con pescadores durante años. Y cobraban su sueldo en lenguas de ballena.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "👅"
+   ],
+   "rotulo": "El trato",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Pasó en Edén, un pueblo de pescadores de Australia, hace más de cien años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇦🇺",
+    "⚓"
+   ],
+   "rotulo": "Edén, Australia",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Cuando llegaban ballenas a la bahía, una orca nadaba hasta el puerto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🌊"
+   ],
+   "rotulo": "El aviso",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Y golpeaba el agua con la cola para despertar a los pescadores.",
+   "tipo": "emoji",
+   "emojis": [
+    "💥",
+    "🌊"
+   ],
+   "rotulo": "¡Plaf!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Las orcas acorralaban a la ballena y los botes hacían el resto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🚣"
+   ],
+   "rotulo": "Trabajo en equipo",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "A cambio, los pescadores les dejaban su parte favorita: la lengua.",
+   "tipo": "sello",
+   "emojis": [
+    "👅"
+   ],
+   "sello": "EL SUELDO",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Lo llamaban la Ley de la Lengua.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "🐋"
+   ],
+   "rotulo": "La Ley de la Lengua",
+   "fondo": "pueblo",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El líder era un macho llamado Old Tom. Dicen que hasta tiraba de las cuerdas con los dientes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🪢"
+   ],
+   "rotulo": "Old Tom",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "El trato duró casi cien años, hasta mil novecientos treinta.",
+   "tipo": "fecha",
+   "rotulo": "Fin del trato",
+   "anio": "1930",
+   "emojis": [
+    "🐋"
+   ],
+   "fondo": "mar"
+  },
+  {
+   "texto": "Hoy el esqueleto de Old Tom está en un museo de Edén. Con los dientes gastados de tanto trabajar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "🏛️"
+   ],
+   "rotulo": "Old Tom, en el museo",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

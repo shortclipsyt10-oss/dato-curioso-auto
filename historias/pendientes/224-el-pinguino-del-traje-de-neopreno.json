@@ -1,0 +1,171 @@
+{
+ "id": "224-el-pinguino-del-traje-de-neopreno",
+ "titulo": "Al pingüino se le caían las plumas… y le hicieron un traje de neopreno 🐧",
+ "descripcion": "En un museo de San Francisco, un pingüino se quedaba calvo y pasaba frío. La solución fue de tienda de surf.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pingüino",
+  "pierre",
+  "neopreno",
+  "san francisco",
+  "academia de ciencias"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "TRAJE DE NEOPRENO",
+  "emojis": [
+   "🐧",
+   "🏄"
+  ]
+ },
+ "nota_veracidad": "Comprobado (AP, NBC, 2008): Pierre, un pingüino africano de unos 25 años de la California Academy of Sciences, perdía las plumas y temblaba de frío. La bióloga Pam Schaller le encargó un traje de neopreno a medida; con el calor extra las plumas le volvieron a crecer en unas semanas y dejó de necesitarlo.",
+ "fuentes": [
+  "Associated Press (feb. 2008), 'Balding penguin gets wetsuit'",
+  "California Academy of Sciences"
+ ],
+ "claves": [
+  "pingüino",
+  "plumas",
+  "traje",
+  "neopreno",
+  "calvo"
+ ],
+ "escenas": [
+  {
+   "texto": "A un pingüino se le caían las plumas. Y la solución fue un traje de neopreno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🩱"
+   ],
+   "rotulo": "Problema raro",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Se llamaba Pierre y vivía en un museo de ciencias de San Francisco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🏛️"
+   ],
+   "rotulo": "Pierre",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Tenía veinticinco años, que para un pingüino es ser muy abuelo.",
+   "tipo": "numero",
+   "rotulo": "Abuelo pingüino",
+   "valor": "25",
+   "unidad": "años",
+   "emojis": [
+    "🐧"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Y se estaba quedando calvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🪶"
+   ],
+   "rotulo": "Sin plumas",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Sin plumas pasaba frío, temblaba y no quería nadar con los demás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🐧"
+   ],
+   "rotulo": "Tiritando",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Entonces a una cuidadora se le ocurrió una idea.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "👩‍🔬"
+   ],
+   "rotulo": "La idea",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le encargó un traje de neopreno a medida, como los de los surfistas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏄",
+    "✂️"
+   ],
+   "rotulo": "Talla pingüino",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pierre se lo puso y volvió a nadar como antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🌊"
+   ],
+   "rotulo": "¡De vuelta!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Y con el calorcito pasó algo que nadie esperaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "❓"
+   ],
+   "rotulo": "Sorpresa",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "¡Le volvieron a crecer las plumas! Unas semanas después ya no necesitaba el traje.",
+   "tipo": "sello",
+   "emojis": [
+    "🐧",
+    "🪶"
+   ],
+   "sello": "CURADO",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "El traje de Pierre ahora sirve de ejemplo para cuidar a otros pingüinos mayores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "❤️"
+   ],
+   "rotulo": "Final feliz",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

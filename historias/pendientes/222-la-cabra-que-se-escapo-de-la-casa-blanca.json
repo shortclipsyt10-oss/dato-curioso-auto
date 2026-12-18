@@ -1,0 +1,194 @@
+{
+ "id": "222-la-cabra-que-se-escapo-de-la-casa-blanca",
+ "titulo": "La cabra del presidente se escapó con sus nietos… y él la persiguió por la calle 🐐🎩",
+ "descripcion": "En la Casa Blanca de 1890 vivía una cabra que tiraba de un carrito con los nietos del presidente. Un día salió por la puerta.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "benjamin harrison",
+  "cabra",
+  "casa blanca",
+  "his whiskers",
+  "mascotas presidenciales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SE ESCAPÓ",
+  "emojis": [
+   "🐐",
+   "🎩"
+  ]
+ },
+ "nota_veracidad": "La cabra His Whiskers (también llamada Old Whiskers) del presidente Benjamin Harrison (1889-1893) tiraba de un carrito con sus nietos, entre ellos Benjamin 'Baby' McKee. La White House Historical Association y la prensa de la época recogen la anécdota de la escapada por la verja y la persecución del presidente por Pennsylvania Avenue; se narra como 'según los periódicos de la época' porque los detalles (sombrero, bastón) varían entre relatos.",
+ "fuentes": [
+  "White House Historical Association, 'Presidential Pets'",
+  "Presidential Pet Museum, 'His Whiskers'"
+ ],
+ "claves": [
+  "cabra",
+  "presidente",
+  "nietos",
+  "carrito",
+  "persiguió"
+ ],
+ "escenas": [
+  {
+   "texto": "El presidente de Estados Unidos corrió por la calle detrás de una cabra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🏃"
+   ],
+   "rotulo": "¡Alto ahí!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Era Benjamin Harrison, presidente desde mil ochocientos ochenta y nueve.",
+   "tipo": "fecha",
+   "rotulo": "Benjamin Harrison",
+   "anio": "1889",
+   "emojis": [
+    "🏛️"
+   ],
+   "personajes": [
+    "noble"
+   ],
+   "fondo": "palacio"
+  },
+  {
+   "texto": "En la Casa Blanca tenía una cabra llamada His Whiskers, o sea, Sus Bigotes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🏛️"
+   ],
+   "rotulo": "Sus Bigotes",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "La cabra tiraba de un carrito donde paseaban sus nietos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🛒"
+   ],
+   "rotulo": "Taxi de cabra",
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero un día la verja estaba abierta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "👀"
+   ],
+   "rotulo": "La verja",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y la cabra salió disparada a la calle, con los niños todavía en el carrito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "💨"
+   ],
+   "rotulo": "¡Se escapa!",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Según los periódicos de la época, el propio presidente salió corriendo detrás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "🏃"
+   ],
+   "rotulo": "Persecución",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Con su sombrero de copa y agitando el bastón, por la avenida principal de Washington.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "🦯"
+   ],
+   "rotulo": "Avenida Pennsylvania",
+   "fondo": "ciudad",
+   "personajes": [
+    "noble",
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Los vecinos no daban crédito.",
+   "tipo": "emoji",
+   "emojis": [
+    "😂",
+    "👀"
+   ],
+   "rotulo": "Público",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Al final la atrapó, y los nietos volvieron sanos y salvos.",
+   "tipo": "sello",
+   "emojis": [
+    "🐐",
+    "🧒"
+   ],
+   "sello": "ATRAPADA",
+   "personajes": [
+    "noble",
+    "nino"
+   ],
+   "accion": "celebrar",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "La cabra siguió en la Casa Blanca. El carrito, ahora sí, con la verja cerrada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "🔒"
+   ],
+   "rotulo": "Final feliz",
+   "fondo": "palacio",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,32 +1,33 @@
-# Aprendizajes (actualizado 2026-12-17)
+# Aprendizajes (actualizado 2026-12-18)
 
 ## Datos disponibles
-- Medición del 17/12 10:20 UTC. 35 videos en la lista; 34 con más de 24 h.
-- **045 (título-pregunta): sigue en 0 visitas tras 112 h.** Ya no queda ningún título-pregunta en la cola.
-- Cola: unas 170 historias sin publicar a 1 al día. Nada de temas de temporada.
+- Medición del 18/12 10:19 UTC. 050 (Violet Jessop) lleva 16 h: se cuenta como arranque, no como total.
+- 045 (título-pregunta) sigue sin visitas; ya no hay títulos-pregunta en la cola.
+- Cola: unas 180 historias sin publicar a 1 al día. Nada de temas de temporada.
 
 ## Ranking reciente
 | Video | Horas | Visitas | Likes % |
 |---|---|---|---|
-| 049 Cerdos de Tamworth ("…y todo el país quiso salvarlos") | 16 | 609 | 1,6 |
-| 048 Simón, el gato de la medalla "cazando ratas" | 40 | 1.117 | 1,5 |
-| 047 Stubby, perro callejero condecorado | 64 | 694 | 1,6 |
-| 046 Pickles, el perro que encontró la Copa | 88 | 1.293 | 1,4 |
-| 044 Mentira de las zanahorias | 136 | 1.082 | 1,9 |
-| 037 Phineas Gage | ~300 | 1.195 | 3,0 |
-| 034 Gran hedor de Londres | ~375 | 1.143 | 3,8 |
-| 003 Napoleón… conejos | ~525 | 1.221 | 4,4 |
+| 050 Violet Jessop ("…y a sus dos barcos gemelos") | 16 | 852 | 0,5 |
+| 049 Cerdos de Tamworth ("…y todo el país quiso salvarlos") | 40 | 870 | 1,4 |
+| 048 Simón, el gato ("…cazando ratas") | 64 | 1.122 | 1,5 |
+| 046 Pickles ("…y la encontró un perro") | 112 | 1.295 | 1,4 |
+| 047 Stubby (giro vago) | 88 | 695 | 1,6 |
+| 037 Phineas Gage | ~330 | 1.195 | 3,0 |
+| 034 Gran hedor de Londres | ~400 | 1.143 | 3,8 |
 
 ## Qué funciona
-- Simón se frenó en seco el día 2 (1.092 → 1.117): el techo de 1.000-1.400 sigue intacto. El título decide la velocidad de arranque, no el total.
-- Los cerdos de Tamworth arrancaron a 37 visitas/h, la mitad que Simón. Su giro ("todo el país quiso salvarlos") es una reacción general, no un hecho concreto y gracioso. Confirma: **el giro tras "…" tiene que ser concreto y sorprendente** (cazando ratas, la encontró un perro, paró el Parlamento).
-- Likes: famoso + animal + final simpático (Napoleón 4,4 %), institución que reacciona (Gran hedor 3,8 %), cuerpo con final feliz (Gage 3,0 %).
+- Violet Jessop arrancó a 52 visitas/h con un giro concreto ("…y a sus dos barcos gemelos"): la regla del giro concreto se confirma para la velocidad.
+- Pero solo 0,5 % de likes: igual que Hachiko y Cher Ami, una historia ligada a una tragedia (Titanic) trae clics y no likes.
+- Tamworth sí remontó el día 2 (609 → 870), pero se queda lejos de 1.000.
+- Simón se frenó (1.117 → 1.122): el techo de 1.000-1.400 sigue.
+- Likes: famoso + animal + final simpático (Napoleón 4,4 %), institución que reacciona a algo absurdo (Gran hedor 3,8 %), cuerpo con final feliz (Gage 3,0 %).
 
 ## Qué no
-- Títulos-pregunta (045 a cero), giros vagos o de reacción emocional (Stubby, Tamworth), espacio sin protagonista (Apolo 11), guerras absurdas sin animal, tono triste (Hachiko, Cher Ami).
+- Títulos-pregunta, giros vagos o emocionales, espacio sin protagonista, guerras absurdas sin animal, tono triste o tragedias de fondo.
 
-## Qué hago distinto hoy (214-221)
-- Todos los títulos con un objeto o resultado concreto e inesperado después de "…".
-- 5 en la línea ganadora: **Congo, el chimpancé cuyos cuadros se vendieron mejor que un Renoir** (animal con oficio humano + famoso), **Bud, el perro con gafas del primer viaje en coche** (animal + hazaña histórica), **la princesa Isabel que escondió a su corgi en la carroza** (famosa + animal + final simpático), **los palitos que quemaron el Parlamento** (institución + causa absurda, sin víctimas), **Sealand: Alemania mandó un diplomático a un "príncipe" de una plataforma** (institución que reacciona).
-- 3 pruebas: **Aldrin arregló la nave con un rotulador** (espacio, pero con protagonista y objeto cotidiano), **el chicle nació de un caucho fallido** (invento/comida), **un clip rojo cambiado por una casa** (historia moderna con cifra).
-- Próxima vez: ver si los cerdos de Tamworth remontan el día 2 y si el arranque de 050 (Violet Jessop) confirma la regla del giro concreto.
+## Qué hago distinto hoy (222-229)
+- Giro concreto tras "…" y, además, final feliz o gracioso, sin tragedias, para recuperar likes.
+- 5 en la línea ganadora: **la cabra del presidente Harrison que se escapó con sus nietos** (famoso + animal + gracioso), **las orcas de Edén que cobraban en lenguas de ballena** (animales con oficio humano), **el pingüino con traje de neopreno** (animal + final feliz), **el aviador que cayó sin paracaídas y lo salvaron pinos y nieve** (supervivencia con final feliz, como Gage), **la URSS pagó a Pepsi con submarinos** (institución + objeto absurdo).
+- 3 pruebas: **el tiro que salvó el pinball en Nueva York** (institución sin animal, juego), **la caca flotante del Apolo 10** (espacio con protagonistas y humor), **el cerebro de Einstein en una caja de sidra** (famoso + cuerpo, rareza).
+- Próxima vez: ver si Violet Jessop sigue con pocos likes el día 2 y si 051 (sándwich espacial) confirma que el espacio necesita protagonista y humor.

@@ -1,0 +1,171 @@
+{
+ "id": "228-el-misterio-flotante-del-apolo-10",
+ "titulo": "En el Apolo 10 apareció una caca flotando… y ningún astronauta era el dueño 💩🚀",
+ "descripcion": "En 1969, rumbo a la Luna, tres astronautas encontraron algo flotando en la cabina. La NASA lo dejó grabado.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#humor",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "apolo 10",
+  "nasa",
+  "astronautas",
+  "1969",
+  "transcripciones"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿DE QUIÉN ES?",
+  "emojis": [
+   "💩",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la transcripción oficial de la NASA de la misión Apolo 10 (mayo de 1969) recoge a Thomas Stafford pidiendo una servilleta porque había 'un zurullo flotando'; John Young y Eugene Cernan niegan que sea suyo entre risas. La conversación se hizo pública al desclasificarse las transcripciones. En la época se iba al baño con bolsas adhesivas, lo que explica el escape.",
+ "fuentes": [
+  "NASA, Apollo 10 Onboard Voice Transcription (1969)",
+  "Smithsonian Air and Space Museum"
+ ],
+ "claves": [
+  "Apolo 10",
+  "flotando",
+  "servilleta",
+  "astronautas",
+  "transcripción"
+ ],
+ "escenas": [
+  {
+   "texto": "Rumbo a la Luna, tres astronautas encontraron algo flotando en la nave. Y nadie admitía que era suyo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💩",
+    "🚀"
+   ],
+   "rotulo": "El misterio",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Era el Apolo diez, en mil novecientos sesenta y nueve, el ensayo general antes de pisar la Luna.",
+   "tipo": "fecha",
+   "rotulo": "Apolo 10",
+   "anio": "1969",
+   "emojis": [
+    "🚀"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Dentro iban tres astronautas: Stafford, Young y Cernan.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍🚀",
+    "👨‍🚀",
+    "👨‍🚀"
+   ],
+   "rotulo": "La tripulación",
+   "fondo": "laboratorio",
+   "personajes": [
+    "explorador",
+    "explorador",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "En el espacio no había baño. Se usaban bolsas con pegamento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛍️",
+    "🧻"
+   ],
+   "rotulo": "El baño",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Y una de esas bolsas… no cerró bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "😬",
+    "🛍️"
+   ],
+   "rotulo": "Fallo técnico",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "De pronto, Stafford gritó: ¡una servilleta, rápido! ¡Hay una caca flotando!",
+   "tipo": "emoji",
+   "emojis": [
+    "🧻",
+    "💩"
+   ],
+   "rotulo": "¡Rápido!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Young dijo que no era suya. Cernan, tampoco.",
+   "tipo": "versus",
+   "emojis": [
+    "👨‍🚀",
+    "👨‍🚀"
+   ],
+   "rotulos": [
+    "Young",
+    "Cernan"
+   ],
+   "rotulo": "No es mía",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Y Stafford juraba que la suya tampoco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤷",
+    "💩"
+   ],
+   "rotulo": "Nadie",
+   "fondo": "laboratorio",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo mejor: la radio lo estaba grabando todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎙️",
+    "📼"
+   ],
+   "rotulo": "Grabado",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Años después, la NASA publicó la conversación entera.",
+   "tipo": "sello",
+   "emojis": [
+    "📄"
+   ],
+   "sello": "DOCUMENTO OFICIAL",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Y el misterio sigue sin resolverse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "💩"
+   ],
+   "rotulo": "Caso abierto",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "225-el-aviador-que-cayo-sin-paracaidas",
+ "titulo": "Saltó de un avión sin paracaídas… y lo salvaron unos pinos y la nieve 🌲❄️",
+ "descripcion": "En 1944 un artillero británico saltó de un avión en llamas a cinco mil quinientos metros. Sin paracaídas. Y se levantó.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "nicholas alkemade",
+  "paracaídas",
+  "1944",
+  "supervivencia",
+  "caída libre"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SIN PARACAÍDAS",
+  "emojis": [
+   "🌲",
+   "❄️"
+  ]
+ },
+ "nota_veracidad": "Caso documentado: el 24 de marzo de 1944 el sargento de la RAF Nicholas Alkemade saltó sin paracaídas (se había quemado) de un bombardero Lancaster en llamas a unos 18.000 pies (5.500 m). Cayó sobre pinos y nieve profunda y solo se torció una pierna. Los alemanes que lo capturaron no le creyeron hasta ver el arnés intacto y los restos del paracaídas; le dieron un certificado que lo atestiguaba. Murió en 1987.",
+ "fuentes": [
+  "Guinness World Records",
+  "The Guardian / BBC, retrospectivas sobre Nicholas Alkemade"
+ ],
+ "claves": [
+  "sin paracaídas",
+  "cinco mil quinientos metros",
+  "pinos",
+  "nieve",
+  "certificado"
+ ],
+ "escenas": [
+  {
+   "texto": "Un hombre saltó de un avión sin paracaídas, a más de cinco mil metros. Y sobrevivió.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🪂"
+   ],
+   "rotulo": "Sin paracaídas",
+   "fondo": "noche",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Era mil novecientos cuarenta y cuatro. Nicholas Alkemade era artillero de un avión británico.",
+   "tipo": "fecha",
+   "rotulo": "Nicholas Alkemade",
+   "anio": "1944",
+   "emojis": [
+    "✈️"
+   ],
+   "personajes": [
+    "soldado"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Una noche, su avión se incendió en pleno vuelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "✈️"
+   ],
+   "rotulo": "¡Fuego!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Fue a por su paracaídas… y estaba quemado.",
+   "tipo": "sello",
+   "emojis": [
+    "🪂",
+    "🔥"
+   ],
+   "sello": "QUEMADO",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "triste",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Entre quemarse o saltar, saltó.",
+   "tipo": "emoji",
+   "emojis": [
+    "😨",
+    "⬇️"
+   ],
+   "rotulo": "Decisión",
+   "fondo": "noche",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Cayó cinco mil quinientos metros.",
+   "tipo": "numero",
+   "rotulo": "Caída libre",
+   "valor": "5.500",
+   "unidad": "metros",
+   "emojis": [
+    "⬇️"
+   ],
+   "fondo": "noche"
+  },
+  {
+   "texto": "Pero abajo había un bosque de pinos, y las ramas frenaron la caída.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌲",
+    "🌲"
+   ],
+   "rotulo": "Las ramas",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Y debajo, un montón de nieve blanda.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "☁️"
+   ],
+   "rotulo": "Colchón de nieve",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Se levantó solo con una pierna torcida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦵",
+    "😮"
+   ],
+   "rotulo": "¡Vivo!",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Los soldados que lo encontraron no le creyeron, hasta que vieron su arnés intacto y el paracaídas quemado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "🪢"
+   ],
+   "rotulo": "Increíble pero cierto",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le dieron un certificado firmado que lo confirmaba. Vivió cuarenta años más.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "✅"
+   ],
+   "rotulo": "Certificado",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
