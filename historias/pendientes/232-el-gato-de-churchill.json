@@ -1,0 +1,181 @@
+{
+ "id": "232-el-gato-de-churchill",
+ "titulo": "Churchill pidió que en su casa siempre viviera un gato naranja… y aún se cumple 🐱🏡",
+ "descripcion": "A Winston Churchill le regalaron un gato llamado Jock. Su familia quiso que nunca faltara uno igual en Chartwell.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "churchill",
+  "gato",
+  "jock",
+  "chartwell",
+  "national trust"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SIEMPRE UN GATO",
+  "emojis": [
+   "🐱",
+   "🏡"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Jock, un gato naranja, fue regalo de su secretario John Colville por el 88 cumpleaños de Churchill (1962). Dormía en su cama y Churchill retrasaba las comidas hasta que llegaba. Tras su muerte (1965), al ceder Chartwell al National Trust la familia pidió que siempre viviera allí un gato naranja con babero y patas blancas llamado Jock. Se cumple: en 2020 llegó Jock VII. Que figure en el testamento es un mito; fue un deseo de la familia.",
+ "fuentes": [
+  "National Trust, 'Jock the cat at Chartwell'",
+  "International Churchill Society (2020), 'Jock VII takes the helm'"
+ ],
+ "claves": [
+  "Jock",
+  "gato naranja",
+  "Chartwell",
+  "Churchill",
+  "séptimo"
+ ],
+ "escenas": [
+  {
+   "texto": "En casa de Winston Churchill siempre tiene que vivir un gato naranja llamado Jock. Y desde hace sesenta años, nunca falta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "🏡"
+   ],
+   "rotulo": "La norma",
+   "fondo": "campo",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Todo empezó en mil novecientos sesenta y dos, cuando Churchill cumplía ochenta y ocho años.",
+   "tipo": "fecha",
+   "anio": "1962",
+   "emojis": [
+    "🎂"
+   ],
+   "rotulo": "El regalo",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Su secretario le regaló un gatito naranja. Lo llamaron Jock.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "🎁"
+   ],
+   "rotulo": "Jock",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Jock dormía en su cama y se sentaba con él a comer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛏️",
+    "🍽️"
+   ],
+   "rotulo": "Inseparables",
+   "fondo": "palacio",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Y si el gato no estaba en la mesa, Churchill no empezaba a cenar hasta que lo encontraban.",
+   "tipo": "sello",
+   "emojis": [
+    "🐱",
+    "⏳"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "anciano",
+    "gente"
+   ],
+   "sello": "SIN JOCK NO SE CENA"
+  },
+  {
+   "texto": "Churchill murió en mil novecientos sesenta y cinco. Su casa, Chartwell, pasó a ser un museo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🌳"
+   ],
+   "rotulo": "Chartwell",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y la familia puso una condición: que allí siempre viviera un gato naranja con patitas blancas llamado Jock.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "📜"
+   ],
+   "rotulo": "La condición",
+   "fondo": "campo",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cuando un Jock se jubila, llega otro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "🔁"
+   ],
+   "rotulo": "Relevo",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En dos mil veinte llegó un gatito rescatado: Jock el séptimo.",
+   "tipo": "numero",
+   "valor": "7",
+   "unidad": "Jocks",
+   "emojis": [
+    "🐱"
+   ],
+   "rotulo": "Jock VII",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy pasea por los jardines y los visitantes hacen cola para verlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📸",
+    "🐾"
+   ],
+   "rotulo": "La estrella",
+   "fondo": "campo",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

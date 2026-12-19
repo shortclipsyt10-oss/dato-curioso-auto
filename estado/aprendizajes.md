@@ -1,33 +1,31 @@
-# Aprendizajes (actualizado 2026-12-18)
+# Aprendizajes (actualizado 2026-12-19)
 
 ## Datos disponibles
-- Medición del 18/12 10:19 UTC. 050 (Violet Jessop) lleva 16 h: se cuenta como arranque, no como total.
-- 045 (título-pregunta) sigue sin visitas; ya no hay títulos-pregunta en la cola.
-- Cola: unas 180 historias sin publicar a 1 al día. Nada de temas de temporada.
+- Medición del 19/12 13:18 UTC. 051 (sándwich espacial) lleva 19 h: cuenta como arranque.
+- 052 (hipo de 68 años) aún no es público (sale hoy a las 19:00 de Madrid): se ignora.
+- 045 (título-pregunta) sigue en 0 tras 163 h. Ya no quedan títulos-pregunta en la cola.
+- Cola: unas 185 historias sin publicar a 1 al día. Nada de temas de temporada.
 
 ## Ranking reciente
 | Video | Horas | Visitas | Likes % |
 |---|---|---|---|
-| 050 Violet Jessop ("…y a sus dos barcos gemelos") | 16 | 852 | 0,5 |
-| 049 Cerdos de Tamworth ("…y todo el país quiso salvarlos") | 40 | 870 | 1,4 |
-| 048 Simón, el gato ("…cazando ratas") | 64 | 1.122 | 1,5 |
-| 046 Pickles ("…y la encontró un perro") | 112 | 1.295 | 1,4 |
-| 047 Stubby (giro vago) | 88 | 695 | 1,6 |
-| 037 Phineas Gage | ~330 | 1.195 | 3,0 |
-| 034 Gran hedor de Londres | ~400 | 1.143 | 3,8 |
+| 051 Sándwich espacial ("…y acabó en el Congreso") | 19 | 908 | 1,8 |
+| 050 Violet Jessop ("…y a sus dos barcos gemelos") | 43 | 898 | 0,7 |
+| 049 Cerdos de Tamworth | 67 | 1.001 | 1,4 |
+| 048 Simón, el gato | 91 | 1.125 | 1,5 |
+| 046 Pickles | 139 | 1.295 | 1,4 |
+| 043 Sobres del Apolo 11 (espacio sin humor) | 211 | 158 | 1,9 |
 
 ## Qué funciona
-- Violet Jessop arrancó a 52 visitas/h con un giro concreto ("…y a sus dos barcos gemelos"): la regla del giro concreto se confirma para la velocidad.
-- Pero solo 0,5 % de likes: igual que Hachiko y Cher Ami, una historia ligada a una tragedia (Titanic) trae clics y no likes.
-- Tamworth sí remontó el día 2 (609 → 870), pero se queda lejos de 1.000.
-- Simón se frenó (1.117 → 1.122): el techo de 1.000-1.400 sigue.
-- Likes: famoso + animal + final simpático (Napoleón 4,4 %), institución que reacciona a algo absurdo (Gran hedor 3,8 %), cuerpo con final feliz (Gage 3,0 %).
+- El sándwich espacial arrancó a 47 visitas/h con 1,8 % de likes. Comparado con el Apolo 11 (158 visitas en 9 días), el espacio funciona cuando hay un protagonista, humor y una institución que reacciona.
+- Tamworth pasó la barrera de 1.000 al tercer día: los animales con final feliz siguen creciendo despacio.
+- El giro concreto tras "…" sigue decidiendo la velocidad de arranque.
 
 ## Qué no
-- Títulos-pregunta, giros vagos o emocionales, espacio sin protagonista, guerras absurdas sin animal, tono triste o tragedias de fondo.
+- Violet Jessop se frenó el día 2 (852 → 898) y solo tiene 0,7 % de likes: una tragedia de fondo trae clics y no likes. Se confirma.
+- Títulos-pregunta (045: cero visitas), giros vagos, guerras absurdas sin animal.
 
-## Qué hago distinto hoy (222-229)
-- Giro concreto tras "…" y, además, final feliz o gracioso, sin tragedias, para recuperar likes.
-- 5 en la línea ganadora: **la cabra del presidente Harrison que se escapó con sus nietos** (famoso + animal + gracioso), **las orcas de Edén que cobraban en lenguas de ballena** (animales con oficio humano), **el pingüino con traje de neopreno** (animal + final feliz), **el aviador que cayó sin paracaídas y lo salvaron pinos y nieve** (supervivencia con final feliz, como Gage), **la URSS pagó a Pepsi con submarinos** (institución + objeto absurdo).
-- 3 pruebas: **el tiro que salvó el pinball en Nueva York** (institución sin animal, juego), **la caca flotante del Apolo 10** (espacio con protagonistas y humor), **el cerebro de Einstein en una caja de sidra** (famoso + cuerpo, rareza).
-- Próxima vez: ver si Violet Jessop sigue con pocos likes el día 2 y si 051 (sándwich espacial) confirma que el espacio necesita protagonista y humor.
+## Qué hago distinto hoy (230-237)
+- 5 en la línea ganadora, todas con final feliz o gracioso: **Brunel se tragó una moneda y la sacó cabeza abajo** (cuerpo + final feliz, como Gage), **la niña enviada por correo con sellos en el abrigo** (institución que reacciona), **el gato Jock de Churchill** (famoso + animal), **el guepardo de Josephine Baker** (famoso + animal), **Alan Shepard se hizo pis en el traje** (espacio con protagonista y humor, como el sándwich).
+- 3 pruebas: **Reuters empezó con 45 palomas** (empresa + animal, título de cifra sin "…"), **Gef, la mangosta que hablaba** (misterio/leyenda con escena de duda), **la salsa Worcestershire olvidada en el sótano** (comida, leyenda de marca).
+- Próxima vez: ver si el sándwich sigue creciendo el día 2 y cómo arranca 052 (hipo).

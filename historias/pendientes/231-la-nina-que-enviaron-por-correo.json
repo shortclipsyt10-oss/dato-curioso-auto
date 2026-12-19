@@ -1,0 +1,195 @@
+{
+ "id": "231-la-nina-que-enviaron-por-correo",
+ "titulo": "Mandaron a una niña por correo… con los sellos pegados al abrigo 👧📮",
+ "descripcion": "En 1914, en Idaho, una niña de cinco años viajó como paquete postal para visitar a su abuela. Correos tuvo que cambiar las normas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#rareza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "may pierstorff",
+  "correo",
+  "1914",
+  "idaho",
+  "paquete postal"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "ENVIADA POR CORREO",
+  "emojis": [
+   "👧",
+   "📮"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 19 de febrero de 1914 Charlotte May Pierstorff, de cinco años, fue enviada por paquete postal desde Grangeville hasta Lewiston (Idaho), unos 117 km, con 53 centavos de sellos en el abrigo. Pesaba menos del límite de 50 libras. Viajó en el vagón de correo acompañada por Leonard Mochel, empleado postal y primo de su madre. Hubo otros casos en 1913-1915 y Correos prohibió enviar personas.",
+ "fuentes": [
+  "Smithsonian National Postal Museum, 'Mailing May'",
+  "Lewiston Tribune (2000), 'Mailing Miss May'"
+ ],
+ "claves": [
+  "correo",
+  "sellos",
+  "abuela",
+  "paquete",
+  "53 centavos"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos catorce, una niña de cinco años viajó por correo. Como un paquete.",
+   "tipo": "emoji",
+   "emojis": [
+    "👧",
+    "📦"
+   ],
+   "rotulo": "Por correo",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Se llamaba May y vivía en Idaho, en Estados Unidos. Quería visitar a su abuela.",
+   "tipo": "fecha",
+   "anio": "1914",
+   "emojis": [
+    "👵"
+   ],
+   "rotulo": "May",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Pero el billete de tren era demasiado caro para su familia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎫",
+    "💸"
+   ],
+   "rotulo": "Muy caro",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces vieron algo curioso: Correos acababa de permitir enviar paquetes de hasta veintidós kilos.",
+   "tipo": "emoji",
+   "emojis": [
+    "📮",
+    "⚖️"
+   ],
+   "rotulo": "La norma",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y May pesaba menos.",
+   "tipo": "sello",
+   "emojis": [
+    "👧",
+    "⚖️"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "sello": "¡CABE!"
+  },
+  {
+   "texto": "Así que le pegaron cincuenta y tres centavos en sellos en el abrigo.",
+   "tipo": "numero",
+   "valor": "53",
+   "unidad": "centavos",
+   "emojis": [
+    "📮"
+   ],
+   "rotulo": "Franqueo",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Viajó en el vagón del correo, entre sacas de cartas, con un empleado que era primo de su madre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "✉️"
+   ],
+   "rotulo": "El vagón",
+   "fondo": "campo",
+   "personajes": [
+    "nino",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Recorrió más de cien kilómetros y llegó sana y salva a casa de su abuela.",
+   "tipo": "emoji",
+   "emojis": [
+    "👵",
+    "🤗"
+   ],
+   "rotulo": "Entregada",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "anciano"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La noticia salió en los periódicos y Correos se llevó las manos a la cabeza.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😱"
+   ],
+   "rotulo": "Escándalo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Poco después, lo prohibieron: las personas ya no se podían enviar por correo.",
+   "tipo": "sello",
+   "emojis": [
+    "🚫",
+    "👧"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "sello": "PROHIBIDO"
+  },
+  {
+   "texto": "Hoy, la historia de May es un libro infantil y su foto está en el museo postal.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🏛️"
+   ],
+   "rotulo": "Famosa",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

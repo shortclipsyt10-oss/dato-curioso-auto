@@ -1,0 +1,180 @@
+{
+ "id": "236-la-mangosta-que-hablaba",
+ "titulo": "Una familia juró que en su granja vivía una mangosta que hablaba 🗣️🐾",
+ "descripcion": "En los años treinta, en la Isla de Man, la familia Irving aseguró convivir con Gef, un animal que hablaba, cantaba y hacía bromas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#misterio",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "gef",
+  "mangosta",
+  "isla de man",
+  "1931",
+  "misterio"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "LA MANGOSTA QUE HABLABA",
+  "emojis": [
+   "🗣️",
+   "🐾"
+  ]
+ },
+ "nota_veracidad": "Comprobado que existió el caso: desde 1931 la familia Irving, en la granja Doarlish Cashen (Isla de Man), afirmó que un ser llamado Gef, que se describía como una mangosta, hablaba y robaba comida. Lo investigaron periodistas y el cazafantasmas Harry Price con R. S. Lambert (1935-1936), que no encontraron pruebas. Lo que hacía Gef procede solo del relato de la familia; la explicación más aceptada es una broma, quizá de la hija, Voirrey, que siempre negó haber inventado nada. Se cuenta como leyenda con escena de duda.",
+ "fuentes": [
+  "Harry Price y R. S. Lambert (1936), 'The Haunting of Cashen's Gap'",
+  "Christopher Josiffe (2017), 'Gef! The Strange Tale of an Extra-Special Talking Mongoose'"
+ ],
+ "claves": [
+  "mangosta",
+  "hablaba",
+  "Gef",
+  "Isla de Man",
+  "broma"
+ ],
+ "escenas": [
+  {
+   "texto": "Una familia aseguró que en su granja vivía una mangosta. Y que hablaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗣️",
+    "🐾"
+   ],
+   "rotulo": "Gef",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Pasó en la Isla de Man, entre Inglaterra e Irlanda, en mil novecientos treinta y uno.",
+   "tipo": "fecha",
+   "anio": "1931",
+   "emojis": [
+    "🏝️"
+   ],
+   "rotulo": "Isla de Man",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Los Irving empezaron a oír ruidos detrás de las paredes de madera.",
+   "tipo": "emoji",
+   "emojis": [
+    "👂",
+    "🪵"
+   ],
+   "rotulo": "Ruidos",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "granjero",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Según la familia, una voz chillona se presentó: se llamaba Gef y era una mangosta.",
+   "tipo": "duda",
+   "emojis": [
+    "🗣️",
+    "❓"
+   ],
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "granjero",
+    "mujer",
+    "nino"
+   ],
+   "sello": "¿DE VERDAD?"
+  },
+  {
+   "texto": "Decían que cantaba, contaba chistes y robaba comida en el pueblo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎵",
+    "🍞"
+   ],
+   "rotulo": "Un bromista",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Los periódicos se volvieron locos. Llegaron reporteros de Londres.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "📸"
+   ],
+   "rotulo": "Noticia",
+   "fondo": "pueblo",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Hasta vino un famoso cazafantasmas a investigar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "👻"
+   ],
+   "rotulo": "El investigador",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Gef nunca se dejó ver. Ni una foto clara.",
+   "tipo": "sello",
+   "emojis": [
+    "📷",
+    "❌"
+   ],
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "sello": "SIN PRUEBAS"
+  },
+  {
+   "texto": "Muchos creen que era una broma de la hija de la familia, que imitaba voces.",
+   "tipo": "emoji",
+   "emojis": [
+    "👧",
+    "🤫"
+   ],
+   "rotulo": "¿Una broma?",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Ella lo negó toda su vida. Y nadie ha podido demostrar lo contrario.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤷",
+    "🐾"
+   ],
+   "rotulo": "Misterio",
+   "fondo": "campo",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

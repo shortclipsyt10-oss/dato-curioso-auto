@@ -1,0 +1,179 @@
+{
+ "id": "237-la-salsa-olvidada-en-el-sotano",
+ "titulo": "La salsa que salió asquerosa… y la olvidaron en el sótano durante años 🫙🤢",
+ "descripcion": "Dos boticarios ingleses prepararon una salsa que nadie podía comer. Lo que pasó después la llevó a medio mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#comida",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "salsa worcestershire",
+  "lea and perrins",
+  "worcester",
+  "salsa inglesa",
+  "1837"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "OLVIDADA EN EL SÓTANO",
+  "emojis": [
+   "🫙",
+   "🤢"
+  ]
+ },
+ "nota_veracidad": "Comprobado: John Lea y William Perrins eran boticarios en Worcester (Inglaterra) y empezaron a vender la salsa Worcestershire en 1837. La historia de que un noble que volvía de la India (a menudo 'Lord Sandys') les encargó la receta, que salió horrible, que olvidaron los barriles en el sótano y que años después estaba deliciosa es la versión que difundió la propia marca; los historiadores no han podido confirmarla. Se cuenta como leyenda con escena de duda.",
+ "fuentes": [
+  "Lea & Perrins, historia de la marca",
+  "Andrew F. Smith (ed.) (2007), 'The Oxford Companion to American Food and Drink'"
+ ],
+ "claves": [
+  "salsa",
+  "sótano",
+  "asquerosa",
+  "barriles",
+  "Worcestershire"
+ ],
+ "escenas": [
+  {
+   "texto": "Hay una salsa famosa en todo el mundo que, según su historia, salió asquerosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫙",
+    "🤢"
+   ],
+   "rotulo": "La salsa",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En la ciudad inglesa de Worcester, dos boticarios, Lea y Perrins, vendían medicinas y especias.",
+   "tipo": "fecha",
+   "anio": "1837",
+   "emojis": [
+    "⚗️"
+   ],
+   "rotulo": "Lea y Perrins",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Cuenta la marca que un noble que volvía de la India les pidió copiar una salsa que había probado allí.",
+   "tipo": "duda",
+   "emojis": [
+    "🇮🇳",
+    "📜"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "hombre"
+   ],
+   "sello": "¿LEYENDA?"
+  },
+  {
+   "texto": "Mezclaron vinagre, anchoas, tamarindo y especias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🌶️"
+   ],
+   "rotulo": "La receta",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "La probaron… y era horrible. Imposible de comer.",
+   "tipo": "sello",
+   "emojis": [
+    "🤢",
+    "❌"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ],
+   "sello": "¡PUAJ!"
+  },
+  {
+   "texto": "Así que bajaron los barriles al sótano y se olvidaron de ellos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛢️",
+    "🕸️"
+   ],
+   "rotulo": "Al sótano",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pasaron uno o dos años.",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "🕸️"
+   ],
+   "rotulo": "Olvidada",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Un día, limpiando, la encontraron. Antes de tirarla, la volvieron a probar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧹",
+    "🥄"
+   ],
+   "rotulo": "La sorpresa",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Con el tiempo había fermentado. Y ahora estaba deliciosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "😋",
+    "✨"
+   ],
+   "rotulo": "¡Riquísima!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La empezaron a vender y hoy es la salsa Worcestershire, en cocinas de todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🫙"
+   ],
+   "rotulo": "Éxito mundial",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

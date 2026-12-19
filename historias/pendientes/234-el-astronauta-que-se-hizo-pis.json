@@ -1,0 +1,195 @@
+{
+ "id": "234-el-astronauta-que-se-hizo-pis",
+ "titulo": "El primer estadounidense en el espacio se hizo pis en el traje… antes de despegar 🚀💧",
+ "descripcion": "En 1961, Alan Shepard esperó tanto en la rampa de lanzamiento que no pudo aguantar más. La NASA tuvo que improvisar.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "alan shepard",
+  "freedom 7",
+  "nasa",
+  "1961",
+  "mercury"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "NO PODÍA AGUANTAR",
+  "emojis": [
+   "🚀",
+   "💧"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 5 de mayo de 1961 Alan Shepard, en la cápsula Freedom 7, esperó más de cuatro horas por retrasos; el vuelo duraría solo unos 15 minutos y no llevaba sistema para orinar. Pidió permiso para salir; se lo negaron y le autorizaron a hacerlo en el traje. Desconectaron la corriente de los sensores médicos para evitar un cortocircuito. Despegó con éxito. Después la NASA añadió sistemas de recogida de orina.",
+ "fuentes": [
+  "NASA SP-4201, 'This New Ocean: A History of Project Mercury'",
+  "Alan Shepard y Deke Slayton (1994), 'Moon Shot'"
+ ],
+ "claves": [
+  "pis",
+  "traje",
+  "cuatro horas",
+  "NASA",
+  "Freedom 7"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer estadounidense que fue al espacio se hizo pis encima. Y la NASA le dio permiso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "💧"
+   ],
+   "rotulo": "Houston…",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Fue en mil novecientos sesenta y uno. Alan Shepard iba a volar solo quince minutos.",
+   "tipo": "fecha",
+   "anio": "1961",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Alan Shepard",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Como el viaje era tan corto, nadie pensó en ponerle un baño. Ni una bolsa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚽",
+    "❌"
+   ],
+   "rotulo": "Sin baño",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pero el despegue se retrasó una y otra vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🌧️"
+   ],
+   "rotulo": "Retrasos",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasó más de cuatro horas tumbado en la cápsula. Y ya no aguantaba más.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "horas",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Esperando",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pidió salir. Le dijeron que no: tardarían demasiado en sacarlo.",
+   "tipo": "sello",
+   "emojis": [
+    "🙅",
+    "🚀"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "oficial"
+   ],
+   "sello": "DENEGADO"
+  },
+  {
+   "texto": "Así que preguntó si podía hacérselo encima.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "💧"
+   ],
+   "rotulo": "La pregunta",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los ingenieros temían un cortocircuito en los cables de su traje.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🧑‍🚀"
+   ],
+   "rotulo": "¿Y los cables?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "La solución: apagar la corriente de los sensores. Y adelante.",
+   "tipo": "sello",
+   "emojis": [
+    "🔌",
+    "✅"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "oficial"
+   ],
+   "sello": "PERMISO CONCEDIDO"
+  },
+  {
+   "texto": "Shepard despegó, voló al espacio y volvió sano y salvo. Un poco mojado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "🎉"
+   ],
+   "rotulo": "Misión cumplida",
+   "fondo": "mar",
+   "personajes": [
+    "explorador",
+    "marinero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Desde entonces, todos los trajes espaciales llevan su propio sistema para el pis.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "💡"
+   ],
+   "rotulo": "Lección aprendida",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

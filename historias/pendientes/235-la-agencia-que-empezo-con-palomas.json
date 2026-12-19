@@ -1,0 +1,195 @@
+{
+ "id": "235-la-agencia-que-empezo-con-palomas",
+ "titulo": "Una de las mayores agencias de noticias del mundo empezó con 45 palomas 🕊️📈",
+ "descripcion": "En 1850, Paul Julius Reuter usó palomas mensajeras para llevar los precios de la bolsa más rápido que el tren.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "reuters",
+  "palomas",
+  "1850",
+  "bolsa",
+  "telégrafo"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "EMPEZÓ CON PALOMAS",
+  "emojis": [
+   "🕊️",
+   "📈"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1850 la línea de telégrafo entre Alemania y Bélgica tenía un hueco entre Aquisgrán y Bruselas. Paul Julius Reuter usó unas 45 palomas mensajeras para llevar las cotizaciones de bolsa por ese tramo, mucho más rápido que el tren. Cuando el telégrafo se completó (1851), se mudó a Londres y fundó la agencia Reuters. El número exacto de palomas varía según las fuentes.",
+ "fuentes": [
+  "Donald Read (1992), 'The Power of News: The History of Reuters'",
+  "Press Gazette (2016), 200 aniversario de Paul Julius Reuter"
+ ],
+ "claves": [
+  "palomas",
+  "bolsa",
+  "telégrafo",
+  "tren",
+  "Reuters"
+ ],
+ "escenas": [
+  {
+   "texto": "Una de las agencias de noticias más grandes del mundo empezó con un montón de palomas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕊️",
+    "📰"
+   ],
+   "rotulo": "Noticias con alas",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "En mil ochocientos cincuenta, el telégrafo era lo más rápido que existía.",
+   "tipo": "fecha",
+   "anio": "1850",
+   "emojis": [
+    "📠"
+   ],
+   "rotulo": "El telégrafo",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Pero entre Alemania y Bélgica había un hueco: los cables no llegaban.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇩🇪",
+    "🇧🇪"
+   ],
+   "rotulo": "El hueco",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los precios de la bolsa tenían que cruzarlo en tren. Tardaban horas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "🐌"
+   ],
+   "rotulo": "Muy lento",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un joven alemán, Paul Julius Reuter, tuvo una idea: palomas mensajeras.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🕊️"
+   ],
+   "rotulo": "Reuter",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Compró unas cuarenta y cinco.",
+   "tipo": "numero",
+   "valor": "45",
+   "unidad": "palomas",
+   "emojis": [
+    "🕊️"
+   ],
+   "rotulo": "Su equipo",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Ataba los precios en papelitos a sus patas y las soltaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "🕊️"
+   ],
+   "rotulo": "El mensaje",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Las palomas le ganaban al tren por mucho. Sus clientes sabían los precios antes que nadie.",
+   "tipo": "versus",
+   "emojis": [
+    "🕊️",
+    "🚂"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "rotulos": [
+    "Palomas",
+    "Tren"
+   ]
+  },
+  {
+   "texto": "Al año siguiente, los cables por fin se unieron. Las palomas se quedaron sin trabajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📠",
+    "😢"
+   ],
+   "rotulo": "Fin del hueco",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Reuter se mudó a Londres y abrió su propia agencia de noticias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇬🇧",
+    "📰"
+   ],
+   "rotulo": "Londres",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Se llamó Reuters. Y hoy da noticias a todo el planeta.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "📰"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "sello": "REUTERS"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "233-el-guepardo-de-josephine-baker",
+ "titulo": "Paseaba un guepardo por París… con un collar de diamantes 🐆💎",
+ "descripcion": "Josephine Baker, la gran estrella de los años treinta, tenía una mascota que paraba el tráfico: Chiquita, un guepardo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "josephine baker",
+  "guepardo",
+  "chiquita",
+  "parís",
+  "años 30"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SU MASCOTA: UN GUEPARDO",
+  "emojis": [
+   "🐆",
+   "💎"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en los años treinta Josephine Baker tenía un guepardo llamado Chiquita, regalo vinculado a su espectáculo en el Casino de París, y hay fotos de ella paseándolo con correa por París. Que llevara un collar de diamantes y que saltara al foso de la orquesta asustando a los músicos se cuenta en biografías y prensa, pero son relatos poco documentados: se presentan con 'dicen que' y escena de duda.",
+ "fuentes": [
+  "Bennetta Jules-Rosette (2007), 'Josephine Baker in Art and Life'",
+  "Fotografías de prensa de 1931, archivo Bettmann"
+ ],
+ "claves": [
+  "guepardo",
+  "Chiquita",
+  "París",
+  "diamantes",
+  "orquesta"
+ ],
+ "escenas": [
+  {
+   "texto": "Por las calles de París paseaba una mujer con un guepardo atado de una correa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐆",
+    "🗼"
+   ],
+   "rotulo": "En París",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Era Josephine Baker, la bailarina más famosa de los años treinta.",
+   "tipo": "emoji",
+   "emojis": [
+    "💃",
+    "⭐"
+   ],
+   "rotulo": "Josephine Baker",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "En su espectáculo salía un guepardo. Y ella se lo quedó como mascota.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐆",
+    "🎭"
+   ],
+   "rotulo": "Chiquita",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Lo llamó Chiquita.",
+   "tipo": "sello",
+   "emojis": [
+    "🐆",
+    "❤️"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ],
+   "sello": "CHIQUITA"
+  },
+  {
+   "texto": "Dicen que llevaba un collar de diamantes que valía una fortuna.",
+   "tipo": "duda",
+   "emojis": [
+    "💎",
+    "🐆"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "sello": "¿DIAMANTES?"
+  },
+  {
+   "texto": "Lo sacaba a pasear por los Campos Elíseos. La gente se apartaba y los coches frenaban.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "😱"
+   ],
+   "rotulo": "Paren el tráfico",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer",
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Según algunos relatos, una noche Chiquita saltó al foso de la orquesta en pleno espectáculo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎻",
+    "🐆"
+   ],
+   "rotulo": "¡Al foso!",
+   "fondo": "palacio",
+   "personajes": [
+    "musico",
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Los músicos salieron corriendo. El público pensó que era parte del show.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "👏"
+   ],
+   "rotulo": "Qué susto",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Chiquita dormía en su camerino y viajaba con ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛋️",
+    "🐆"
+   ],
+   "rotulo": "Su compañero",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Y aún hoy, las fotos de Josephine con su guepardo son de las más famosas de París.",
+   "tipo": "emoji",
+   "emojis": [
+    "📸",
+    "🐆"
+   ],
+   "rotulo": "Icono",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
