@@ -1,0 +1,174 @@
+{
+ "id": "239-humphrey-el-gato-dado-por-muerto",
+ "titulo": "Dieron por muerto al gato del primer ministro… y apareció tres meses después 🐈📰",
+ "descripcion": "Humphrey cazaba ratones en el número 10 de Downing Street. Un día desapareció, el Gobierno anunció su muerte… y el gato tenía otros planes.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#gatos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "humphrey",
+  "downing street",
+  "gato",
+  "londres",
+  "cazador de ratones"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¡ESTABA VIVO!",
+  "emojis": [
+   "🐈",
+   "📰"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Humphrey fue el gato cazador de ratones de la Oficina del Gabinete británico entre 1989 y 1997, con un presupuesto anual de unas cien libras para su comida. En junio de 1995 desapareció, la prensa y la oficina del primer ministro lo dieron por muerto, y en septiembre apareció en el Royal Army Medical College de Millbank, donde lo habían adoptado creyendo que era un gato callejero y lo llamaban 'PC'. Volvió a Downing Street. Murió en 2006 ya jubilado.",
+ "fuentes": [
+  "BBC News (2006), 'Downing Street cat Humphrey dies'",
+  "The Independent (septiembre de 1995), sobre su reaparición",
+  "UK Cabinet Office, cartas oficiales sobre Humphrey"
+ ],
+ "claves": [
+  "Humphrey",
+  "Downing Street",
+  "ratones",
+  "muerto",
+  "vivo"
+ ],
+ "escenas": [
+  {
+   "texto": "El Gobierno británico anunció que su gato había muerto. Y tres meses después, el gato volvió.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "📰"
+   ],
+   "rotulo": "¿Muerto?",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos ochenta y nueve, un gato callejero entró en Downing Street, la casa del primer ministro.",
+   "tipo": "fecha",
+   "anio": "1989",
+   "emojis": [
+    "🐈"
+   ],
+   "rotulo": "Un gato sin hogar"
+  },
+  {
+   "texto": "Se quedó. Lo llamaron Humphrey y le dieron un trabajo oficial: cazar ratones.",
+   "tipo": "sello",
+   "emojis": [
+    "🐈",
+    "🐭"
+   ],
+   "sello": "CAZADOR OFICIAL",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Tenía hasta presupuesto propio: unas cien libras al año para comida.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "libras al año",
+   "emojis": [
+    "💷"
+   ],
+   "rotulo": "Sueldo de gato"
+  },
+  {
+   "texto": "Pero en mil novecientos noventa y cinco, Humphrey desapareció.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "❓"
+   ],
+   "rotulo": "Desaparecido",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasaron semanas. La oficina del primer ministro lo dio por muerto y los periódicos lo despidieron.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😢"
+   ],
+   "rotulo": "Adiós, Humphrey",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Entonces llegó una llamada desde un hospital militar, a pocas calles de allí.",
+   "tipo": "emoji",
+   "emojis": [
+    "☎️",
+    "🏥"
+   ],
+   "rotulo": "Una llamada",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Humphrey estaba vivo. Los médicos lo habían adoptado creyendo que era un gato sin dueño.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🩺"
+   ],
+   "rotulo": "¡Vivo!",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hasta le habían puesto otro nombre: PC.",
+   "tipo": "sello",
+   "emojis": [
+    "🐈",
+    "🏷️"
+   ],
+   "sello": "ALIAS: PC",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Volvió a Downing Street como un héroe y siguió cazando ratones dos años más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🎉"
+   ],
+   "rotulo": "Vuelta al trabajo",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

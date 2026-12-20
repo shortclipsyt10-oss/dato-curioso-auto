@@ -1,0 +1,172 @@
+{
+ "id": "238-la-perra-de-freud",
+ "titulo": "La perra de Freud decidía cuándo terminaba la terapia… y nunca fallaba 🐕🛋️",
+ "descripcion": "Sigmund Freud tenía una ayudante muy especial en su consulta de Viena: Jofi, una chow chow que sabía cuándo se acababa la hora.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "freud",
+  "jofi",
+  "chow chow",
+  "psicoanálisis",
+  "viena"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "SU PERRA DABA LA TERAPIA",
+  "emojis": [
+   "🐕",
+   "🛋️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Freud tuvo varios chow chow y Jofi estuvo con él desde finales de los años veinte hasta 1937; la perra se quedaba en la consulta durante las sesiones, según sus cartas y los recuerdos de pacientes como el psiquiatra Roy Grinker. Que Jofi se levantara justo al final de la hora y que Freud la usara para 'leer' la calma del paciente lo cuentan Grinker y el psicólogo Stanley Coren; por eso se presenta con 'según contaban' y una escena de duda. 'Nunca fallaba' es como lo contaban sus pacientes, no una medición.",
+ "fuentes": [
+  "Stanley Coren (2002), 'The Pawprints of History'",
+  "Roy R. Grinker (1940), 'Reminiscences of a personal contact with Freud', American Journal of Orthopsychiatry",
+  "Freud Museum London, 'Freud and dogs'"
+ ],
+ "claves": [
+  "Freud",
+  "Jofi",
+  "terapia",
+  "hora",
+  "diván"
+ ],
+ "escenas": [
+  {
+   "texto": "En la consulta de Sigmund Freud había una ayudante que no era una persona.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🛋️"
+   ],
+   "rotulo": "Viena",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Era Jofi, su perra chow chow.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕"
+   ],
+   "sello": "JOFI",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Freud la dejaba quedarse en todas las sesiones, tumbada junto al diván.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛋️",
+    "🐕"
+   ],
+   "rotulo": "Siempre presente",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico",
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Decía que los pacientes se relajaban con ella y hablaban más.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "💬"
+   ],
+   "rotulo": "Más tranquilos",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Si el paciente estaba tranquilo, Jofi se tumbaba cerca. Si estaba nervioso, se alejaba.",
+   "tipo": "versus",
+   "emojis": [
+    "😌",
+    "😰"
+   ],
+   "rotulos": [
+    "Cerca",
+    "Lejos"
+   ],
+   "rotulo": "El termómetro",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Pero lo mejor era otra cosa.",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐕",
+    "⏰"
+   ]
+  },
+  {
+   "texto": "Según contaban sus pacientes, cuando pasaban los cincuenta minutos, Jofi se levantaba y bostezaba.",
+   "tipo": "duda",
+   "emojis": [
+    "🥱",
+    "⏰"
+   ],
+   "sello": "¿EXACTA?",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Y Freud decía: se acabó la sesión.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "👋"
+   ],
+   "rotulo": "Hasta la próxima",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Se dice que nunca se equivocaba con la hora.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "minutos",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "Reloj de cuatro patas"
+  },
+  {
+   "texto": "Así que el padre del psicoanálisis tenía una perra terapeuta... y además, puntual.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏅"
+   ],
+   "rotulo": "La primera perra terapeuta",
+   "fondo": "ciudad",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

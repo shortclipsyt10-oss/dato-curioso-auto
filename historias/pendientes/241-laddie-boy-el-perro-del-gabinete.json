@@ -1,0 +1,175 @@
+{
+ "id": "241-laddie-boy-el-perro-del-gabinete",
+ "titulo": "El perro del presidente tenía su propia silla en las reuniones del Gobierno 🐕🪑",
+ "descripcion": "Laddie Boy, el perro de Warren Harding, asistía a reuniones, daba 'entrevistas' a la prensa y acabó convertido en estatua de monedas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#perros",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "laddie boy",
+  "warren harding",
+  "casa blanca",
+  "perro",
+  "1921"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "UNA SILLA PARA EL PERRO",
+  "emojis": [
+   "🐕",
+   "🪑"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Laddie Boy, un airedale terrier, llegó a la Casa Blanca en 1921 con el presidente Warren G. Harding. La Asociación Histórica de la Casa Blanca recoge que tenía una silla tallada para él en las reuniones del gabinete, que los periódicos publicaban 'entrevistas' inventadas con él y que celebró su cumpleaños con una tarta de galletas para perros. Tras la muerte de Harding en 1923, repartidores de periódicos donaron 19.134 centavos que se fundieron para hacer su estatua, hoy en el Smithsonian.",
+ "fuentes": [
+  "White House Historical Association, 'Laddie Boy'",
+  "Smithsonian National Museum of American History, estatua de Laddie Boy (Bashka Paeff)"
+ ],
+ "claves": [
+  "Laddie Boy",
+  "silla",
+  "Gobierno",
+  "entrevistas",
+  "monedas"
+ ],
+ "escenas": [
+  {
+   "texto": "En la Casa Blanca, uno de los miembros de las reuniones del Gobierno era un perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏛️"
+   ],
+   "rotulo": "Reunión importante",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Se llamaba Laddie Boy y llegó en mil novecientos veintiuno con el presidente Warren Harding.",
+   "tipo": "fecha",
+   "anio": "1921",
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Nuevo inquilino"
+  },
+  {
+   "texto": "Y le hicieron una silla tallada a mano, solo para él.",
+   "tipo": "sello",
+   "emojis": [
+    "🪑",
+    "🐕"
+   ],
+   "sello": "SILLA PROPIA",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ]
+  },
+  {
+   "texto": "Se sentaba en las reuniones con los ministros, muy serio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "📋"
+   ],
+   "rotulo": "Muy atento",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "oficial",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los periódicos hasta publicaban entrevistas inventadas con él.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "🎤"
+   ],
+   "rotulo": "Perro famoso",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En su cumpleaños le hicieron una tarta... de galletas para perros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "🦴"
+   ],
+   "rotulo": "¡Feliz cumpleaños!",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Cuando el presidente murió, los niños que repartían periódicos quisieron hacerle un homenaje al perro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗞️",
+    "👦"
+   ],
+   "rotulo": "Los repartidores",
+   "fondo": "ciudad",
+   "personajes": [
+    "nino",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Cada uno donó una moneda de un centavo. Juntaron diecinueve mil ciento treinta y cuatro.",
+   "tipo": "numero",
+   "valor": "19.134",
+   "unidad": "monedas",
+   "emojis": [
+    "🪙"
+   ],
+   "rotulo": "Centavo a centavo"
+  },
+  {
+   "texto": "Las fundieron y con ellas hicieron una estatua de Laddie Boy.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🗿"
+   ],
+   "rotulo": "Una estatua de monedas",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Hoy esa estatua está en un museo de Washington.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🐕"
+   ],
+   "rotulo": "En el museo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "245-la-palabra-fantasma-del-diccionario",
+ "titulo": "Una palabra que no existía pasó cinco años en el diccionario 📖👻",
+ "descripcion": "En 1934, el diccionario Webster incluyó la palabra 'dord'. El problema: nadie la había dicho jamás. Nació de una ficha mal archivada.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#palabras",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "dord",
+  "diccionario",
+  "webster",
+  "palabra fantasma",
+  "1934"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "LA PALABRA FANTASMA",
+  "emojis": [
+   "📖",
+   "👻"
+  ]
+ },
+ "nota_veracidad": "Comprobado: la segunda edición del Webster's New International Dictionary (1934) incluyó 'dord', definida como 'densidad' en física y química. Venía de una ficha que decía 'D or d' (abreviaturas de densidad) y que se archivó por error como palabra. Un editor lo descubrió el 28 de febrero de 1939 al ver que no tenía etimología; se corrigió en 1940, aunque algunas reimpresiones la mantuvieron hasta 1947. Lo explicó Philip Babcock Gove en 1954 y lo cuenta hoy Merriam-Webster.",
+ "fuentes": [
+  "Philip Babcock Gove (1954), 'The History of Dord', American Speech",
+  "Merriam-Webster, 'Ghost Words: The Story of Dord'"
+ ],
+ "claves": [
+  "dord",
+  "diccionario",
+  "ficha",
+  "fantasma",
+  "densidad"
+ ],
+ "escenas": [
+  {
+   "texto": "Durante cinco años, el diccionario más famoso de Estados Unidos tuvo una palabra que no existía.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "👻"
+   ],
+   "rotulo": "Palabra fantasma",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "La palabra era dord.",
+   "tipo": "sello",
+   "emojis": [
+    "📖"
+   ],
+   "sello": "DORD",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Según el diccionario Webster de mil novecientos treinta y cuatro, significaba densidad.",
+   "tipo": "fecha",
+   "anio": "1934",
+   "emojis": [
+    "📖"
+   ],
+   "rotulo": "Webster, 2ª edición"
+  },
+  {
+   "texto": "Pero ningún científico la había usado jamás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "🤷"
+   ],
+   "rotulo": "¿Dord?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿De dónde salió?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📖",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Los editores escribían cada palabra en una ficha. Una ficha decía: D o d, las letras que se usan para densidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗂️",
+    "✍️"
+   ],
+   "rotulo": "La ficha",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Alguien leyó D, o, r, d todo junto... y la archivó como si fuera una palabra.",
+   "tipo": "versus",
+   "emojis": [
+    "🔤",
+    "📖"
+   ],
+   "rotulos": [
+    "D or d",
+    "dord"
+   ],
+   "rotulo": "El error"
+  },
+  {
+   "texto": "Así entró en millones de diccionarios.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "📚"
+   ],
+   "rotulo": "Impresa y vendida",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En mil novecientos treinta y nueve, un editor vio algo raro: dord no tenía origen. Y tiró del hilo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "📖"
+   ],
+   "rotulo": "Descubierta",
+   "fondo": "laboratorio",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La borraron. Pero aún hoy se la recuerda como la palabra fantasma.",
+   "tipo": "emoji",
+   "emojis": [
+    "👻",
+    "✂️"
+   ],
+   "rotulo": "Borrada",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

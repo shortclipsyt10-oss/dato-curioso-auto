@@ -1,0 +1,173 @@
+{
+ "id": "244-la-apuesta-del-apolo-12",
+ "titulo": "Un astronauta apostó 500 dólares… a que diría lo que quisiera al pisar la Luna 🌙💵",
+ "descripcion": "Pete Conrad, del Apolo 12, quería demostrar que la NASA no le escribía las frases. Sus primeras palabras en la Luna fueron una broma.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#nasa",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pete conrad",
+  "apolo 12",
+  "luna",
+  "apuesta",
+  "oriana fallaci"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "APOSTÓ SUS PALABRAS",
+  "emojis": [
+   "🌙",
+   "💵"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Pete Conrad, comandante del Apolo 12 (noviembre de 1969), contó que la periodista italiana Oriana Fallaci creía que la NASA había escrito la frase de Armstrong, y que él le apostó 500 dólares a que diría lo que quisiera. Al bajar dijo: 'Whoopie! Man, that may have been a small one for Neil, but that's a long one for me', en broma por su baja estatura. Conrad afirmó que Fallaci nunca le pagó. Viene de entrevistas de Conrad recogidas por la NASA.",
+ "fuentes": [
+  "NASA, Apollo Lunar Surface Journal, Apollo 12",
+  "Andrew Chaikin (1994), 'A Man on the Moon'",
+  "NASA Johnson Space Center Oral History, Pete Conrad"
+ ],
+ "claves": [
+  "Conrad",
+  "apuesta",
+  "Luna",
+  "quinientos",
+  "bajito"
+ ],
+ "escenas": [
+  {
+   "texto": "Un astronauta se jugó quinientos dólares a sus primeras palabras en la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "💵"
+   ],
+   "rotulo": "La apuesta",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Se llamaba Pete Conrad. Iba a ser el tercer hombre en pisar la Luna, con el Apolo doce.",
+   "tipo": "fecha",
+   "anio": "1969",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Apolo 12"
+  },
+  {
+   "texto": "Una periodista italiana estaba segura de que la NASA le escribía las frases a los astronautas.",
+   "tipo": "emoji",
+   "emojis": [
+    "📝",
+    "🤨"
+   ],
+   "rotulo": "Oriana Fallaci",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Conrad le dijo: te apuesto quinientos dólares a que digo lo que yo quiera.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "dólares",
+   "emojis": [
+    "💵"
+   ],
+   "rotulo": "Trato hecho"
+  },
+  {
+   "texto": "Había un detalle: Conrad era bastante bajito.",
+   "tipo": "sello",
+   "emojis": [
+    "📏",
+    "🧑‍🚀"
+   ],
+   "sello": "BAJITO",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Armstrong había dicho: un pequeño paso para el hombre.",
+   "tipo": "emoji",
+   "emojis": [
+    "👣",
+    "🌙"
+   ],
+   "rotulo": "La frase famosa",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Conrad saltó del último escalón y gritó: ¡Yuju! Puede que fuera un paso pequeño para Neil, pero para mí ha sido uno largo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦘",
+    "😂"
+   ],
+   "rotulo": "¡Yuju!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Millones de personas lo escucharon en directo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "🌍"
+   ],
+   "rotulo": "En directo",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Había ganado la apuesta. Pero, según contó él mismo, la periodista nunca le pagó.",
+   "tipo": "emoji",
+   "emojis": [
+    "💵",
+    "🙅"
+   ],
+   "rotulo": "Deuda pendiente",
+   "fondo": "ciudad",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Aun así, se llevó la frase más divertida de la historia del espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🏆"
+   ],
+   "rotulo": "Ganador moral",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

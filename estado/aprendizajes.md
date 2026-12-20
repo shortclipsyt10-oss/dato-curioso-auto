@@ -1,31 +1,32 @@
-# Aprendizajes (actualizado 2026-12-19)
+# Aprendizajes (actualizado 2026-12-20)
 
 ## Datos disponibles
-- Medición del 19/12 13:18 UTC. 051 (sándwich espacial) lleva 19 h: cuenta como arranque.
-- 052 (hipo de 68 años) aún no es público (sale hoy a las 19:00 de Madrid): se ignora.
-- 045 (título-pregunta) sigue en 0 tras 163 h. Ya no quedan títulos-pregunta en la cola.
-- Cola: unas 185 historias sin publicar a 1 al día. Nada de temas de temporada.
+- Medición del 20/12 10:07 UTC. 052 (hipo de 68 años) lleva 16 h: cuenta como arranque.
+- 053 (Pringles) lleva 15 h y sigue en 0: es normal que tarde en repartirse; se mira mañana.
+- 045 (título-pregunta) sigue en 0 tras 184 h. No quedan títulos-pregunta en la cola.
+- Cola: unas 190 historias sin publicar a 1 al día. Nada de temas de temporada.
 
 ## Ranking reciente
 | Video | Horas | Visitas | Likes % |
 |---|---|---|---|
-| 051 Sándwich espacial ("…y acabó en el Congreso") | 19 | 908 | 1,8 |
-| 050 Violet Jessop ("…y a sus dos barcos gemelos") | 43 | 898 | 0,7 |
-| 049 Cerdos de Tamworth | 67 | 1.001 | 1,4 |
-| 048 Simón, el gato | 91 | 1.125 | 1,5 |
-| 046 Pickles | 139 | 1.295 | 1,4 |
-| 043 Sobres del Apolo 11 (espacio sin humor) | 211 | 158 | 1,9 |
+| 052 Hipo de 68 años (cuerpo, sufrimiento) | 16 | 854 | 0,5 |
+| 051 Sándwich espacial | 40 | 920 | 1,7 |
+| 050 Violet Jessop | 64 | 928 | 0,6 |
+| 049 Cerdos de Tamworth | 88 | 1.004 | 1,4 |
+| 048 Simón, el gato | 112 | 1.125 | 1,5 |
+| 046 Pickles | 160 | 1.295 | 1,4 |
 
 ## Qué funciona
-- El sándwich espacial arrancó a 47 visitas/h con 1,8 % de likes. Comparado con el Apolo 11 (158 visitas en 9 días), el espacio funciona cuando hay un protagonista, humor y una institución que reacciona.
-- Tamworth pasó la barrera de 1.000 al tercer día: los animales con final feliz siguen creciendo despacio.
-- El giro concreto tras "…" sigue decidiendo la velocidad de arranque.
+- El arranque sigue dependiendo de un título con una cifra y un giro concreto: el hipo arrancó a 53 visitas/h.
+- Los likes los siguen ganando los animales con final feliz y los famosos con humor (Simón, Tamworth, sándwich: 1,4-1,7 %).
+- Los animales con final feliz siguen creciendo despacio después del día 2 (Tamworth > 1.000).
 
 ## Qué no
-- Violet Jessop se frenó el día 2 (852 → 898) y solo tiene 0,7 % de likes: una tragedia de fondo trae clics y no likes. Se confirma.
-- Títulos-pregunta (045: cero visitas), giros vagos, guerras absurdas sin animal.
+- El sándwich espacial se frenó el día 2 (908 → 920): el techo de ~1.000-1.300 se mantiene.
+- El hipo (alguien que sufre durante años, sin final feliz) trae clics pero solo 0,5 % de likes, como Violet Jessop y la epidemia de risa. Rareza con sufrimiento = clics sin likes.
+- Títulos-pregunta, giros vagos, guerras absurdas sin animal.
 
-## Qué hago distinto hoy (230-237)
-- 5 en la línea ganadora, todas con final feliz o gracioso: **Brunel se tragó una moneda y la sacó cabeza abajo** (cuerpo + final feliz, como Gage), **la niña enviada por correo con sellos en el abrigo** (institución que reacciona), **el gato Jock de Churchill** (famoso + animal), **el guepardo de Josephine Baker** (famoso + animal), **Alan Shepard se hizo pis en el traje** (espacio con protagonista y humor, como el sándwich).
-- 3 pruebas: **Reuters empezó con 45 palomas** (empresa + animal, título de cifra sin "…"), **Gef, la mangosta que hablaba** (misterio/leyenda con escena de duda), **la salsa Worcestershire olvidada en el sótano** (comida, leyenda de marca).
-- Próxima vez: ver si el sándwich sigue creciendo el día 2 y cómo arranca 052 (hipo).
+## Qué hago distinto hoy (238-245)
+- 5 en la línea ganadora, todas con final feliz o gracioso: **la perra de Freud que marcaba el fin de la terapia** (animal con trabajo humano + famoso), **Humphrey, el gato del primer ministro dado por muerto que reapareció** (institución que reacciona + giro), **Yvonne, la vaca fugitiva tres meses** (como Tamworth, con cifra), **Laddie Boy, perro con silla en el Gobierno y estatua de 19.134 monedas**, **la profesora de 63 años que bajó el Niágara en un barril** (hazaña imposible + cifra, final gracioso).
+- 3 pruebas: **el perro salchicha de Picasso** (arte + animal, sin institución), **la apuesta de Pete Conrad en el Apolo 12** (espacio con protagonista y humor, para confirmar el sándwich), **dord, la palabra fantasma del diccionario** (sin animal ni persona famosa: error de una institución).
+- Próxima vez: ver si el hipo mantiene velocidad pese a los pocos likes y cómo arranca 053 (Pringles).

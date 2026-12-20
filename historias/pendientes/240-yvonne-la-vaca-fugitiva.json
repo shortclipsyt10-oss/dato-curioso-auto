@@ -1,0 +1,173 @@
+{
+ "id": "240-yvonne-la-vaca-fugitiva",
+ "titulo": "Una vaca se escapó de su granja… y burló a la policía alemana durante tres meses 🐄🌲",
+ "descripcion": "En 2011, Yvonne saltó una valla en Baviera y se escondió en el bosque. Policías, cazadores y hasta un toro de cebo intentaron atraparla.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#alemania",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "yvonne",
+  "vaca",
+  "baviera",
+  "fugitiva",
+  "2011"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "LA VACA FUGITIVA",
+  "emojis": [
+   "🐄",
+   "🌲"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en mayo de 2011 la vaca Yvonne escapó de una granja de Zangberg (Baviera), donde iba a ser vendida para carne, y vivió unos tres meses en el bosque. Las autoridades llegaron a autorizar que la abatieran por peligro para el tráfico tras cruzarse con un coche policial; el santuario Gut Aiderbichl la compró y usó como cebo a su hermana y a su ternero sin éxito. Fue capturada a principios de septiembre de 2011 con un dardo tranquilizante y vivió en el santuario hasta 2019.",
+ "fuentes": [
+  "BBC News (2011), 'Fugitive cow Yvonne captured in Bavaria'",
+  "Der Spiegel (2011), sobre la vaca Yvonne",
+  "Gut Aiderbichl, historia de Yvonne"
+ ],
+ "claves": [
+  "Yvonne",
+  "bosque",
+  "policía",
+  "tres meses",
+  "santuario"
+ ],
+ "escenas": [
+  {
+   "texto": "En Alemania, una vaca se convirtió en la fugitiva más buscada del verano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🚨"
+   ],
+   "rotulo": "Se busca",
+   "fondo": "campo",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llamaba Yvonne. En mayo de dos mil once iban a venderla para carne.",
+   "tipo": "fecha",
+   "anio": "2011",
+   "emojis": [
+    "🐄"
+   ],
+   "rotulo": "Baviera"
+  },
+  {
+   "texto": "Pero Yvonne saltó la valla y desapareció en el bosque.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🌲"
+   ],
+   "rotulo": "¡Huida!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La buscaron policías, cazadores y helicópteros. Nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚁",
+    "🔍"
+   ],
+   "rotulo": "Ni rastro",
+   "fondo": "campo",
+   "personajes": [
+    "oficial",
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Un santuario de animales la compró para salvarla y probó un truco: soltar a su hermana y a su hijo como cebo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🐮"
+   ],
+   "rotulo": "El cebo",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Yvonne ni se acercó.",
+   "tipo": "sello",
+   "emojis": [
+    "🐄",
+    "🙅"
+   ],
+   "sello": "FALLIDO",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Los periódicos ofrecieron recompensas y todo el país seguía la historia.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "💶"
+   ],
+   "rotulo": "Toda Alemania",
+   "fondo": "pueblo",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Aguantó escondida unos tres meses.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "meses",
+   "emojis": [
+    "🌲"
+   ],
+   "rotulo": "En el bosque"
+  },
+  {
+   "texto": "Al final se acercó a unas vacas de una granja. Allí la durmieron con un dardo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😴",
+    "🐄"
+   ],
+   "rotulo": "Atrapada",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero no volvió al matadero: vivió feliz en el santuario ocho años más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "❤️"
+   ],
+   "rotulo": "Final feliz",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
