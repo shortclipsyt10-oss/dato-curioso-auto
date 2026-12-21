@@ -1,0 +1,168 @@
+{
+ "id": "253-la-primera-pizza-a-domicilio-en-el-espacio",
+ "titulo": "Una pizzería hizo el primer reparto a domicilio… a la Estación Espacial 🍕🚀",
+ "descripcion": "En 2001, una cadena de pizzas mandó una pizza en un cohete ruso. El cosmonauta que la recibió la calentó y la grabó para un anuncio.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#espacio",
+  "#pizza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "pizza",
+  "Estación Espacial Internacional",
+  "Pizza Hut",
+  "cosmonauta",
+  "2001"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "PIZZA AL ESPACIO",
+  "emojis": [
+   "🍕",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en mayo de 2001, Pizza Hut envió a la Estación Espacial Internacional una pizza de seis pulgadas en una nave rusa de carga Progress, preparada con científicos rusos: el pepperoni se cambió por salami porque duraba menos, y llevaba más sal y especias. El cosmonauta Yuri Usachov la calentó en el horno de la estación y la comió ante la cámara para un anuncio (ABC News, Spaceflight Now, Mental Floss). El coste se publicó como cercano al millón de dólares, sin confirmación oficial; no se menciona en la narración.",
+ "fuentes": [
+  "ABC News (2001), 'Cosmonauts Eat Pizza'",
+  "Spaceflight Now (2001), 'Pizza delivery to the space station'",
+  "Mental Floss, 'A Brief History of Pizza in Space'"
+ ],
+ "claves": [
+  "pizza",
+  "espacio",
+  "cosmonauta",
+  "salami",
+  "reparto"
+ ],
+ "escenas": [
+  {
+   "texto": "En dos mil uno, una cadena de pizzas hizo el reparto a domicilio más lejano de la historia.",
+   "tipo": "fecha",
+   "anio": "2001",
+   "emojis": [
+    "🍕"
+   ],
+   "rotulo": "Reparto récord"
+  },
+  {
+   "texto": "El cliente vivía a unos cuatrocientos kilómetros… hacia arriba.",
+   "tipo": "numero",
+   "valor": "400",
+   "unidad": "km",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "Dirección: el espacio"
+  },
+  {
+   "texto": "Era un cosmonauta ruso de la Estación Espacial Internacional.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "🛰️"
+   ],
+   "rotulo": "El cliente",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Pero una pizza normal no aguanta el viaje. Hubo que rediseñarla con científicos rusos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍕",
+    "🧪"
+   ],
+   "rotulo": "Pizza espacial",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El pepperoni se estropeaba demasiado rápido, así que lo cambiaron por salami.",
+   "tipo": "versus",
+   "emojis": [
+    "🍕",
+    "🥓"
+   ],
+   "rotulos": [
+    "Pepperoni",
+    "Salami"
+   ],
+   "rotulo": "Cambio de ingrediente"
+  },
+  {
+   "texto": "Y le pusieron más sal y especias, porque en el espacio la comida sabe más sosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧂",
+    "🌶️"
+   ],
+   "rotulo": "Más sabor",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "La pizza despegó dentro de un cohete de carga, como cualquier otro paquete.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "📦"
+   ],
+   "rotulo": "Envío urgente",
+   "fondo": "desierto",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Arriba, el cosmonauta la calentó en el horno de la estación.",
+   "tipo": "emoji",
+   "emojis": [
+    "♨️",
+    "🍕"
+   ],
+   "rotulo": "Al horno",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Y se la comió delante de una cámara, porque era para un anuncio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎥",
+    "😋"
+   ],
+   "rotulo": "¡Rica!",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así, la pizza se convirtió en la primera comida a domicilio fuera de la Tierra.",
+   "tipo": "sello",
+   "emojis": [
+    "🍕",
+    "🌍"
+   ],
+   "sello": "ENTREGADA"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

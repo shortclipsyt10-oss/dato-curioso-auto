@@ -1,0 +1,166 @@
+{
+ "id": "247-inky-el-pulpo-que-se-escapo-al-mar",
+ "titulo": "Un pulpo se escapó del acuario de noche… por una tubería hasta el mar 🐙🌊",
+ "descripcion": "Una mañana de 2016, el tanque de Inky estaba vacío. Solo quedaba un rastro húmedo por el suelo… que llevaba a un desagüe.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#pulpo",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Inky",
+  "pulpo",
+  "acuario",
+  "Nueva Zelanda",
+  "fuga"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "LA GRAN FUGA",
+  "emojis": [
+   "🐙",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 2016 el Acuario Nacional de Nueva Zelanda, en Napier, anunció que Inky, un pulpo común rescatado por un pescador en 2014, había escapado de noche. La tapa del tanque quedó entreabierta tras unas obras; los cuidadores dedujeron por el rastro húmedo que cruzó el suelo y se metió en un desagüe de unos 50 metros que desemboca en la bahía de Hawke. Lo contó el director Rob Yarrall (NPR, National Geographic, NZ Herald, abril de 2016). No hubo cámaras: la ruta es una deducción de los cuidadores.",
+ "fuentes": [
+  "NPR (2016), 'Inky The Octopus's Great Escape'",
+  "National Geographic (2016), 'Inky's Daring Escape Shows How Smart Octopuses Are'",
+  "NZ Herald / Hawke's Bay Today (2016)"
+ ],
+ "claves": [
+  "Inky",
+  "pulpo",
+  "tubería",
+  "mar",
+  "rastro"
+ ],
+ "escenas": [
+  {
+   "texto": "Una mañana, los cuidadores de un acuario encontraron el tanque del pulpo vacío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙",
+    "❓"
+   ],
+   "rotulo": "¿Dónde está?",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El pulpo se llamaba Inky y vivía en Nueva Zelanda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙"
+   ],
+   "rotulo": "Inky",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Un pescador lo había rescatado herido dos años antes.",
+   "tipo": "fecha",
+   "anio": "2014",
+   "emojis": [
+    "🎣"
+   ],
+   "rotulo": "Rescatado"
+  },
+  {
+   "texto": "Una noche, alguien dejó la tapa de su tanque un poquito abierta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🫙"
+   ],
+   "rotulo": "Un descuido",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Inky se coló por la rendija y bajó al suelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙",
+    "👀"
+   ],
+   "rotulo": "Fuera del agua",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Cruzó la sala a oscuras, dejando un rastro húmedo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "💧",
+    "💧"
+   ],
+   "rotulo": "El rastro",
+   "fondo": "noche",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y se metió por un desagüe de unos cincuenta metros… que daba directo al mar.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "metros",
+   "emojis": [
+    "🕳️"
+   ],
+   "rotulo": "La tubería"
+  },
+  {
+   "texto": "Por la mañana solo quedaban las huellas mojadas.",
+   "tipo": "sello",
+   "emojis": [
+    "🐙",
+    "🫙"
+   ],
+   "sello": "FUGADO"
+  },
+  {
+   "texto": "El director del acuario no se enfadó: dijo que Inky era muy curioso y siempre estaba explorando.",
+   "tipo": "emoji",
+   "emojis": [
+    "😅",
+    "🐙"
+   ],
+   "rotulo": "Ni rastro",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Nunca lo encontraron. Inky volvió a casa… por su cuenta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙",
+    "🌊"
+   ],
+   "rotulo": "Libre",
+   "fondo": "mar",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "248-nipper-el-perro-del-gramofono",
+ "titulo": "Rechazaron el cuadro de su perro… y acabó siendo uno de los logos más famosos 🐕📻",
+ "descripcion": "Nipper miraba fijamente un fonógrafo. Su retrato fue rechazado, retocado… y acabó en millones de discos de todo el mundo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#perros",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Nipper",
+  "His Master's Voice",
+  "gramófono",
+  "logo",
+  "Barraud"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "EL PERRO DEL LOGO",
+  "emojis": [
+   "🐕",
+   "📻"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Nipper (1884-1895) fue un perro de Bristol. Tras morir su dueño, Mark Barraud, lo cuidó su hermano, el pintor Francis Barraud, que en 1898 pintó al perro mirando un fonógrafo. La compañía de fonógrafos Edison-Bell no lo quiso; en 1899 la Gramophone Company lo compró pidiendo que cambiara el fonógrafo por uno de sus gramófonos. El cuadro, 'His Master's Voice' (La voz de su amo), fue el logo de HMV, Victor/RCA y JVC. Que el perro mirara el aparato es lo que contó el pintor; el resto está documentado.",
+ "fuentes": [
+  "EMI Archive Trust, 'The Story of Nipper and His Master's Voice'",
+  "Wikipedia, 'Nipper'",
+  "Bristol Museums"
+ ],
+ "claves": [
+  "Nipper",
+  "fonógrafo",
+  "gramófono",
+  "logo",
+  "perro"
+ ],
+ "escenas": [
+  {
+   "texto": "Uno de los logos más famosos de la música es un perro real que se llamaba Nipper.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🎵"
+   ],
+   "rotulo": "Nipper",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Vivió en Inglaterra a finales del siglo diecinueve.",
+   "tipo": "fecha",
+   "anio": "1884",
+   "emojis": [
+    "🐕"
+   ],
+   "rotulo": "Bristol"
+  },
+  {
+   "texto": "Su dueño murió, y el perro se fue a vivir con el hermano, que era pintor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🎨"
+   ],
+   "rotulo": "Nueva casa",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El pintor recordaba algo gracioso: Nipper se quedaba mirando el fonógrafo, como intentando ver quién hablaba dentro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🔊"
+   ],
+   "rotulo": "¿Quién habla?",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Años después, lo pintó así. Y fue a vender el cuadro a la empresa del fonógrafo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "🐕"
+   ],
+   "rotulo": "El cuadro",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le dijeron que no.",
+   "tipo": "sello",
+   "emojis": [
+    "🖼️"
+   ],
+   "sello": "RECHAZADO"
+  },
+  {
+   "texto": "Entonces probó con la competencia, una empresa de gramófonos.",
+   "tipo": "versus",
+   "emojis": [
+    "📯",
+    "🎶"
+   ],
+   "rotulos": [
+    "Fonógrafo",
+    "Gramófono"
+   ],
+   "rotulo": "La competencia"
+  },
+  {
+   "texto": "Les encantó, con una condición: pintar su gramófono encima del otro aparato.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖌️",
+    "🎶"
+   ],
+   "rotulo": "Retocado",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El cuadro se llamó La voz de su amo, y se convirtió en su marca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🏷️"
+   ],
+   "rotulo": "La voz de su amo",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Nipper acabó en tiendas, discos y aparatos de medio mundo durante más de cien años.",
+   "tipo": "emoji",
+   "emojis": [
+    "💿",
+    "🌍"
+   ],
+   "rotulo": "Por todo el mundo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

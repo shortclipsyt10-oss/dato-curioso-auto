@@ -1,0 +1,176 @@
+{
+ "id": "250-los-osos-de-jefferson",
+ "titulo": "Un presidente recibió dos cachorros de oso grizzly… y los tuvo en la Casa Blanca 🐻🏛️",
+ "descripcion": "En 1807, un explorador le mandó a Thomas Jefferson dos oseznos del Oeste. El presidente no sabía muy bien qué hacer con ellos.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Thomas Jefferson",
+  "osos grizzly",
+  "Casa Blanca",
+  "Zebulon Pike",
+  "1807"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "OSOS EN LA CASA BLANCA",
+  "emojis": [
+   "🐻",
+   "🏛️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en 1807 el explorador Zebulon Pike envió a Thomas Jefferson dos cachorros de oso grizzly capturados en su expedición al suroeste. Jefferson los tuvo durante un tiempo en una jaula en los terrenos de la Casa Blanca y luego los envió al museo de Charles Willson Peale en Filadelfia (White House Historical Association; carta de Jefferson a Peale, 1807). Los osos crecieron y se volvieron peligrosos en el museo; la historia posterior no se cuenta en el video.",
+ "fuentes": [
+  "White House Historical Association, 'Thomas Jefferson's Grizzly Bears'",
+  "Thomas Jefferson a Charles Willson Peale, 6 de noviembre de 1807 (Founders Online)",
+  "Monticello, 'Grizzly Bears'"
+ ],
+ "claves": [
+  "Jefferson",
+  "grizzly",
+  "cachorros",
+  "Casa Blanca",
+  "museo"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil ochocientos siete, la Casa Blanca tuvo dos inquilinos muy peludos.",
+   "tipo": "fecha",
+   "anio": "1807",
+   "emojis": [
+    "🐻"
+   ],
+   "rotulo": "Washington"
+  },
+  {
+   "texto": "Eran dos cachorros de oso grizzly.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🐻"
+   ],
+   "rotulo": "Oseznos",
+   "fondo": "palacio",
+   "personajes": [
+    "oso"
+   ]
+  },
+  {
+   "texto": "Se los mandó al presidente Thomas Jefferson un explorador que volvía del Oeste.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "📦"
+   ],
+   "rotulo": "Un regalo",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Jefferson adoraba la naturaleza y aceptó el regalo encantado.",
+   "tipo": "emoji",
+   "emojis": [
+    "😊",
+    "🐻"
+   ],
+   "rotulo": "Thomas Jefferson",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Les pusieron una jaula en el jardín de la residencia presidencial.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🐻"
+   ],
+   "rotulo": "En el jardín",
+   "fondo": "palacio",
+   "personajes": [
+    "oso",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Los visitantes se acercaban a ver a los osos del presidente.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "🐻"
+   ],
+   "rotulo": "La atracción",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero los cachorros crecían. Y un grizzly adulto puede pesar más de trescientos kilos.",
+   "tipo": "numero",
+   "valor": "300",
+   "unidad": "kilos",
+   "emojis": [
+    "🐻"
+   ],
+   "rotulo": "Creciendo"
+  },
+  {
+   "texto": "Jefferson tuvo que buscarles otro hogar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "🏠"
+   ],
+   "rotulo": "Problema",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Se los envió a un amigo pintor que tenía un museo de historia natural en Filadelfia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🖼️"
+   ],
+   "rotulo": "Al museo",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano",
+    "oso"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Así terminó la aventura de los osos del presidente.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻",
+    "🎩"
+   ],
+   "rotulo": "Fin de la visita",
+   "fondo": "campo",
+   "personajes": [
+    "oso"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

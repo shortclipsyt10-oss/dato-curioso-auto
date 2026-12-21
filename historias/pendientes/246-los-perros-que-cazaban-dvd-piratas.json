@@ -1,0 +1,172 @@
+{
+ "id": "246-los-perros-que-cazaban-dvd-piratas",
+ "titulo": "Dos perros encontraron miles de DVD piratas… y los piratas pusieron precio a su cabeza 🐕💿",
+ "descripcion": "Lucky y Flo eran dos labradoras entrenadas para oler discos. En Malasia dieron tantos golpes a los piratas que, según la prensa, ofrecieron una recompensa por ellas.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#perros",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Lucky y Flo",
+  "perros",
+  "piratería",
+  "Malasia",
+  "DVD"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "PERROS ANTIPIRATAS",
+  "emojis": [
+   "🐕",
+   "💿"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Lucky y Flo, labradoras negras entrenadas por Neil Powell y patrocinadas por la MPAA y la FACT, fueron las primeras perras entrenadas para oler discos ópticos. En marzo de 2007 actuaron en Malasia; en la redada de Johor Bahru del 20 de marzo se incautaron decenas de miles de discos. La recompensa de los piratas la publicó la prensa (ABC, CBS, Malaysiakini) citando a las autoridades malasias, sin confirmación independiente: por eso se dice 'según la prensa'. En agosto de 2007 Malasia las condecoró. Olían el policarbonato de cualquier disco, no solo los piratas.",
+ "fuentes": [
+  "Wikipedia, 'Lucky and Flo'",
+  "ABC News (2007), 'Dogs Bust Illegal DVD Ring'",
+  "CBS News (2007), 'DVD Dogs Moved To Safe House'",
+  "NBC News (2007), 'Malaysia honors DVD-sniffing dogs'"
+ ],
+ "claves": [
+  "Lucky",
+  "Flo",
+  "piratas",
+  "recompensa",
+  "medalla"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos perras eran tan buenas en su trabajo que, según la prensa, unos piratas pusieron precio a su cabeza.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕",
+    "💰"
+   ],
+   "sello": "SE BUSCA",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Se llamaban Lucky y Flo, dos labradoras negras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐕"
+   ],
+   "rotulo": "Lucky y Flo",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "No buscaban droga ni explosivos. Buscaban discos.",
+   "tipo": "emoji",
+   "emojis": [
+    "💿",
+    "👃"
+   ],
+   "rotulo": "Olfato de DVD",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Un entrenador inglés les enseñó a oler el plástico de los DVD, algo que ningún perro había hecho antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "💿",
+    "🦴"
+   ],
+   "rotulo": "Las primeras",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En dos mil siete las mandaron a Malasia, uno de los grandes centros de películas piratas.",
+   "tipo": "fecha",
+   "anio": "2007",
+   "emojis": [
+    "✈️"
+   ],
+   "rotulo": "Rumbo a Malasia"
+  },
+  {
+   "texto": "En una sola redada olieron un almacén lleno de discos falsos.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "💿"
+   ],
+   "rotulo": "Redada",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Decenas de miles de películas piratas, descubiertas por dos narices.",
+   "tipo": "numero",
+   "valor": "50.000",
+   "unidad": "discos",
+   "emojis": [
+    "💿"
+   ],
+   "rotulo": "En un solo golpe"
+  },
+  {
+   "texto": "Los piratas estaban furiosos. La prensa contó que ofrecían una recompensa por ellas.",
+   "tipo": "duda",
+   "emojis": [
+    "🏴‍☠️",
+    "💰"
+   ],
+   "sello": "SEGÚN LA PRENSA"
+  },
+  {
+   "texto": "Así que las trasladaron a una casa secreta, con escolta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🕶️"
+   ],
+   "rotulo": "Casa segura",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "oficial"
+   ]
+  },
+  {
+   "texto": "Y al final de la misión, Malasia les dio una medalla al mérito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "🐕"
+   ],
+   "rotulo": "Condecoradas",
+   "fondo": "palacio",
+   "personajes": [
+    "general",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

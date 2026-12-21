@@ -1,0 +1,167 @@
+{
+ "id": "251-el-pueblo-inventado-que-se-hizo-real",
+ "titulo": "Inventaron un pueblo para pillar a los copiones… y acabó existiendo de verdad 🗺️🏪",
+ "descripcion": "Unos cartógrafos pusieron en su mapa un pueblo falso como trampa. Años después, alguien abrió una tienda justo allí… y le puso ese nombre.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#mapas",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Agloe",
+  "pueblo de papel",
+  "mapas",
+  "Nueva York",
+  "trampa"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "EL PUEBLO FALSO",
+  "emojis": [
+   "🗺️",
+   "🏪"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en los años 30, Otto G. Lindberg y Ernest Alpers, de la General Drafting Company, pusieron 'Agloe' (anagrama de sus iniciales) en un cruce de caminos del estado de Nueva York como 'pueblo de papel' para detectar copias. Más tarde se abrió allí la Agloe General Store, que tomó el nombre de los mapas; cuando Agloe apareció en un mapa de Rand McNally, General Drafting sospechó plagio, pero Rand McNally alegó que el lugar ya existía porque así lo registraba el condado. Lo cuenta la Biblioteca del Congreso de EE. UU. Las fechas exactas del pleito y de la tienda varían según las fuentes.",
+ "fuentes": [
+  "Library of Congress, Worlds Revealed blog (2014), 'Agloe, New York'",
+  "NPR (2014), 'An Imaginary Town Becomes Real, Then Not'"
+ ],
+ "claves": [
+  "Agloe",
+  "mapa",
+  "trampa",
+  "tienda",
+  "copiones"
+ ],
+ "escenas": [
+  {
+   "texto": "Un pueblo que alguien se inventó para un mapa… acabó apareciendo de verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🏪"
+   ],
+   "rotulo": "El pueblo fantasma",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pasó en Estados Unidos en los años treinta.",
+   "tipo": "fecha",
+   "anio": "1930",
+   "emojis": [
+    "🗺️"
+   ],
+   "rotulo": "Nueva York"
+  },
+  {
+   "texto": "Dos cartógrafos sospechaban que otras empresas copiaban sus mapas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🕵️"
+   ],
+   "rotulo": "Los copiones",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que pusieron una trampa: un pueblo falso en un cruce de caminos vacío.",
+   "tipo": "emoji",
+   "emojis": [
+    "📍",
+    "🌾"
+   ],
+   "rotulo": "La trampa",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Lo llamaron Agloe, mezclando las letras de sus nombres.",
+   "tipo": "sello",
+   "emojis": [
+    "🗺️"
+   ],
+   "sello": "AGLOE"
+  },
+  {
+   "texto": "Si Agloe salía en otro mapa, sabrían quién les copiaba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🗺️"
+   ],
+   "rotulo": "El plan",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Años después, alguien abrió una tienda justo en ese cruce. Y como el mapa decía Agloe… la llamó tienda de Agloe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏪",
+    "📍"
+   ],
+   "rotulo": "Tienda de Agloe",
+   "fondo": "pueblo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Entonces Agloe apareció en el mapa de la competencia. ¡Los habían pillado!",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "😠"
+   ],
+   "rotulo": "¡Copiado!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero la competencia se defendió: Agloe existía, ahí estaba la tienda.",
+   "tipo": "versus",
+   "emojis": [
+    "🗺️",
+    "🏪"
+   ],
+   "rotulos": [
+    "Inventado",
+    "Real"
+   ],
+   "rotulo": "El giro"
+  },
+  {
+   "texto": "La trampa había creado su propio pueblo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤯",
+    "📍"
+   ],
+   "rotulo": "Real por error",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
