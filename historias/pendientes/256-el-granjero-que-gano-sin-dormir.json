@@ -1,0 +1,178 @@
+{
+ "id": "256-el-granjero-que-gano-sin-dormir",
+ "titulo": "Un granjero de 61 años corrió 875 km… y ganó porque no paró a dormir 🥔🏃",
+ "descripcion": "Australia, 1983. Llegó con mono y botas de trabajo a una carrera de atletas de élite. Nadie apostaba por él.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#deporte",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Cliff Young",
+  "ultramaratón",
+  "Australia",
+  "Sídney",
+  "Melbourne"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "NO PARÓ A DORMIR",
+  "emojis": [
+   "🥔",
+   "🏃"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Cliff Young ganó en 1983 la ultramaratón Westfield de Sídney a Melbourne (875 km) en 5 días, 15 horas y 4 minutos, unas 10 horas por delante del segundo. Llegó con mono y botas de trabajo, pero corrió con zapatillas: la versión de que corrió en botas de goma es un adorno. Se despertó hacia las 2 de la madrugada por error y siguió; a menudo se dice que no durmió nada, aunque lo prudente es decir que apenas descansó. Repartió la mayor parte de los 10.000 dólares del premio (las cuentas exactas varían).",
+ "fuentes": [
+  "Wikipedia, 'Cliff Young (athlete)'",
+  "Mental Floss, 'The Secret That Helped an Untrained Runner Win an Ultramarathon'",
+  "Adventure Journal (2021), 'The 61-Year-Old Shepherd Who Shuffled His Way to an Unlikely Ultra Win'"
+ ],
+ "claves": [
+  "granjero",
+  "Cliff",
+  "dormir",
+  "premio",
+  "ganó"
+ ],
+ "escenas": [
+  {
+   "texto": "Un granjero de sesenta y un años ganó a atletas de élite… porque se despertó por error y ya no paró.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "🏆"
+   ],
+   "rotulo": "Cliff Young",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La carrera iba de Sídney a Melbourne: ochocientos setenta y cinco kilómetros.",
+   "tipo": "numero",
+   "valor": "875",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🛣️"
+   ],
+   "rotulo": "Australia, 1983"
+  },
+  {
+   "texto": "Cliff se presentó con mono y botas de trabajo. Cultivaba patatas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥾",
+    "🥔"
+   ],
+   "rotulo": "¿Y este señor?",
+   "fondo": "ciudad",
+   "personajes": [
+    "granjero",
+    "atleta",
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "De niño perseguía ovejas a pie por la granja, porque no había dinero para caballos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "🐑"
+   ],
+   "rotulo": "Su entrenamiento",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Al salir, los demás lo dejaron atrás. Él corría arrastrando los pies.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "💨"
+   ],
+   "rotulo": "El último",
+   "fondo": "campo",
+   "personajes": [
+    "atleta",
+    "atleta",
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La primera noche, todos pararon a dormir seis horas.",
+   "tipo": "emoji",
+   "emojis": [
+    "😴",
+    "⛺"
+   ],
+   "rotulo": "A descansar",
+   "fondo": "noche",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero Cliff abrió los ojos por error a las dos de la madrugada… y echó a correr.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "😅"
+   ],
+   "rotulo": "Las 2:00",
+   "fondo": "noche",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Cuando los demás despertaron, iban por detrás.",
+   "tipo": "sello",
+   "emojis": [
+    "😴",
+    "😱"
+   ],
+   "sello": "ADELANTADOS"
+  },
+  {
+   "texto": "Apenas descansó en cinco días y llegó diez horas antes que el segundo.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "horas de ventaja",
+   "emojis": [
+    "🏁"
+   ],
+   "rotulo": "Ganador"
+  },
+  {
+   "texto": "Le dieron diez mil dólares. No sabía que había premio, y repartió la mayor parte entre sus rivales.",
+   "tipo": "emoji",
+   "emojis": [
+    "💵",
+    "🤝"
+   ],
+   "rotulo": "Para todos",
+   "fondo": "ciudad",
+   "personajes": [
+    "granjero",
+    "atleta",
+    "atleta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

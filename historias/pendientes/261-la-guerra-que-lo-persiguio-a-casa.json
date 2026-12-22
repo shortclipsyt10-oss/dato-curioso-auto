@@ -1,0 +1,172 @@
+{
+ "id": "261-la-guerra-que-lo-persiguio-a-casa",
+ "titulo": "Huyó de la guerra a 190 km… y la guerra terminó en su salón 🏠🕊️",
+ "descripcion": "A Wilmer McLean le cayó una bomba en la cocina al empezar la guerra civil. Se mudó. Y cuatro años después llamaron a su puerta.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#estadosunidos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Wilmer McLean",
+  "guerra civil",
+  "Appomattox",
+  "Lee",
+  "Grant"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "ACABÓ EN SU SALÓN",
+  "emojis": [
+   "🏠",
+   "🕊️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en julio de 1861, durante los combates de Bull Run, un proyectil cayó por la chimenea de la cocina de la finca de Wilmer McLean, usada como cuartel por el general Beauregard. En 1863 se mudó unas 120 millas (190 km) al sur, por seguridad y también por sus negocios de azúcar. El 9 de abril de 1865 el general Lee se rindió ante Grant en el salón de su nueva casa, y los oficiales se llevaron muebles de recuerdo, algunos pagados. La rendición de Lee no fue la última del conflicto, pero se considera su final práctico, y así se dice en la narración. La frase sobre su patio y su salón se le atribuye sin prueba firme: se marca como duda.",
+ "fuentes": [
+  "Wikipedia, 'Wilmer McLean'",
+  "National Archives, Prologue (2010), 'The peculiar story of Wilmer McLean'",
+  "National Park Service, Appomattox Court House, 'Surrender Souvenirs'",
+  "Library of Congress (2015), 'A Tale of Two Houses and the U.S. Civil War'"
+ ],
+ "claves": [
+  "Wilmer",
+  "guerra",
+  "cocina",
+  "salón",
+  "muebles"
+ ],
+ "escenas": [
+  {
+   "texto": "Este hombre se mudó para huir de la guerra… y la guerra terminó en su salón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "😳"
+   ],
+   "rotulo": "Wilmer McLean",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Estados Unidos, mil ochocientos sesenta y uno. Empieza la guerra civil.",
+   "tipo": "fecha",
+   "anio": "1861",
+   "emojis": [
+    "⚔️"
+   ],
+   "rotulo": "Primer año"
+  },
+  {
+   "texto": "Una de las primeras batallas estalló en la finca de Wilmer.",
+   "tipo": "emoji",
+   "emojis": [
+    "💥",
+    "🏡"
+   ],
+   "rotulo": "En su jardín",
+   "fondo": "campo",
+   "personajes": [
+    "soldado",
+    "soldado"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Un proyectil cayó por la chimenea de su cocina y destrozó la cena de un general.",
+   "tipo": "emoji",
+   "emojis": [
+    "💣",
+    "🍲"
+   ],
+   "rotulo": "Adiós, cena",
+   "fondo": "pueblo",
+   "personajes": [
+    "general"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Wilmer hizo las maletas y se fue a ciento noventa kilómetros, a un pueblo tranquilo.",
+   "tipo": "numero",
+   "valor": "190",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🧳"
+   ],
+   "rotulo": "Lejos de todo"
+  },
+  {
+   "texto": "Allí vivió en paz un par de años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "😌"
+   ],
+   "rotulo": "Por fin, calma",
+   "fondo": "campo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Hasta que un mensajero le preguntó si conocía un sitio para una reunión.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🚪"
+   ],
+   "rotulo": "Toc, toc",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En su salón, el general Lee se rindió ante el general Grant. Era, en la práctica, el final de la guerra.",
+   "tipo": "fecha",
+   "anio": "1865",
+   "emojis": [
+    "🕊️"
+   ],
+   "rotulo": "La rendición"
+  },
+  {
+   "texto": "Luego los oficiales se llevaron sus muebles de recuerdo. Algunos, al menos, pagaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "💵"
+   ],
+   "rotulo": "Sin muebles",
+   "fondo": "palacio",
+   "personajes": [
+    "oficial",
+    "soldado",
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Dicen que Wilmer bromeaba: la guerra empezó en mi patio y acabó en mi salón.",
+   "tipo": "duda",
+   "emojis": [
+    "🏡",
+    "🛋️"
+   ],
+   "sello": "¿LO DIJO?"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

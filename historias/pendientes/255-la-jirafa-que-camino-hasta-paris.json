@@ -1,0 +1,192 @@
+{
+ "id": "255-la-jirafa-que-camino-hasta-paris",
+ "titulo": "Una jirafa cruzó Francia a pie con abrigo… y cambió los peinados de París 🦒🗼",
+ "descripcion": "En 1827, el rey de Francia recibió un regalo de cuatro metros. Solo había un problema: llevarlo hasta París.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Zarafa",
+  "jirafa",
+  "París",
+  "Carlos X",
+  "historia"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "A PIE HASTA PARÍS",
+  "emojis": [
+   "🦒",
+   "🗼"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Mehmet Alí de Egipto regaló una jirafa a Carlos X. Viajó en barco con un agujero en la cubierta para el cuello, llegó a Marsella en octubre de 1826 y salió a pie el 20 de mayo de 1827 con el naturalista Étienne Geoffroy Saint-Hilaire; tardó 41 días en recorrer unos 900 km, con un abrigo hecho a medida y vacas que le daban leche. Más de 100.000 personas la visitaron y hubo moda 'a la jirafa', con peinados altos. Vivió unos 18 años en París y hoy está disecada en el museo de La Rochelle. El nombre Zarafa es moderno; la narración no lo presenta como su nombre de época.",
+ "fuentes": [
+  "Wikipedia, 'Zarafa (giraffe)'",
+  "Michael Allin (1998), 'Zarafa: A Giraffe's True Story'",
+  "The Paris Review (2016), 'Beautiful Animal of the King'",
+  "Hyperallergic, 'How Zarafa, France's First Giraffe, Became a Cultural Sensation'"
+ ],
+ "claves": [
+  "jirafa",
+  "París",
+  "rey",
+  "leche",
+  "peinados"
+ ],
+ "escenas": [
+  {
+   "texto": "Una jirafa cruzó Francia caminando, con un abrigo hecho a medida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦒",
+    "🧥"
+   ],
+   "rotulo": "Rumbo a París",
+   "fondo": "campo",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Era un regalo del gobernante de Egipto para el rey de Francia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎁",
+    "🦒"
+   ],
+   "rotulo": "Un regalo enorme",
+   "fondo": "egipto",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cruzó el mar en un barco con un agujero en la cubierta para sacar el cuello.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦒",
+    "🚢"
+   ],
+   "rotulo": "Con vistas al mar",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Desembarcó en Marsella, pero el rey estaba en París. Así que, en mil ochocientos veintisiete, fue andando.",
+   "tipo": "fecha",
+   "anio": "1827",
+   "emojis": [
+    "🦒"
+   ],
+   "rotulo": "A pie"
+  },
+  {
+   "texto": "La acompañaba un famoso naturalista de cincuenta y cinco años… y unas vacas que le daban leche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🥛",
+    "🦒"
+   ],
+   "rotulo": "El equipo",
+   "fondo": "campo",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Caminaron casi novecientos kilómetros en cuarenta y un días.",
+   "tipo": "numero",
+   "valor": "900",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🦒"
+   ],
+   "rotulo": "En 41 días"
+  },
+  {
+   "texto": "En Lyon salieron a verla treinta mil personas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦒",
+    "👀"
+   ],
+   "rotulo": "Lyon",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Al llegar, conoció al rey.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "🦒"
+   ],
+   "rotulo": "Entregada",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "reina"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Más de cien mil personas fueron a visitarla en París.",
+   "tipo": "numero",
+   "valor": "100.000",
+   "unidad": "visitantes",
+   "emojis": [
+    "🎟️"
+   ],
+   "rotulo": "Una estrella"
+  },
+  {
+   "texto": "Las mujeres se hicieron peinados altísimos, a la jirafa. Hubo telas, platos y hasta un color con su nombre.",
+   "tipo": "emoji",
+   "emojis": [
+    "💇‍♀️",
+    "🍽️",
+    "🦒"
+   ],
+   "rotulo": "Moda jirafa",
+   "fondo": "palacio",
+   "personajes": [
+    "reina",
+    "mujer"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Vivió en París casi dieciocho años, siempre con el cuidador que vino con ella desde Egipto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦒",
+    "❤️"
+   ],
+   "rotulo": "Juntos",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

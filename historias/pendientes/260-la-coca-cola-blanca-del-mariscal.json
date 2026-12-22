@@ -1,0 +1,189 @@
+{
+ "id": "260-la-coca-cola-blanca-del-mariscal",
+ "titulo": "Un mariscal soviético adoraba la Coca-Cola… y se la hicieron transparente 🥤🚩",
+ "descripcion": "Zhúkov no podía dejarse ver con el refresco más americano del mundo. La solución llegó con una estrella roja en el tapón.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#comida",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Coca-Cola",
+  "Zhúkov",
+  "White Coke",
+  "Guerra Fría",
+  "historia"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "COCA-COLA SECRETA",
+  "emojis": [
+   "🥤",
+   "⭐"
+  ]
+ },
+ "nota_veracidad": "Bien documentado en libros de historia de Coca-Cola: tras la Segunda Guerra Mundial, el mariscal Gueorgui Zhúkov pidió, a través del general Mark W. Clark, una Coca-Cola sin color. La petición llegó al presidente Truman y a James Farley, de la exportadora de Coca-Cola, y la preparó Mladin Zarubica en Austria: botella recta transparente, tapón blanco con estrella roja y un primer envío de 50 cajas. Que quisiera hacerla pasar por vodka es una explicación repetida (Tom Standage) sin otra fuente que la confirme, y se marca como duda.",
+ "fuentes": [
+  "Wikipedia, 'White Coke'",
+  "Mark Pendergrast, 'For God, Country and Coca-Cola'",
+  "Tom Standage, 'A History of the World in 6 Glasses'",
+  "Atlas Obscura, 'How a Red Army General Inspired White Coca-Cola'"
+ ],
+ "claves": [
+  "Coca-Cola",
+  "mariscal",
+  "Zhúkov",
+  "transparente",
+  "estrella roja"
+ ],
+ "escenas": [
+  {
+   "texto": "Coca-Cola fabricó una bebida secreta para un solo hombre: un mariscal soviético.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥤",
+    "🤫"
+   ],
+   "rotulo": "Pedido secreto",
+   "fondo": "palacio",
+   "personajes": [
+    "general"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Era Gueorgui Zhúkov, el héroe que había derrotado a los nazis en Berlín.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎖️",
+    "⭐"
+   ],
+   "rotulo": "Zhúkov",
+   "fondo": "ciudad",
+   "personajes": [
+    "general",
+    "soldado"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Al acabar la guerra probó la Coca-Cola. Y le encantó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥤",
+    "😍"
+   ],
+   "rotulo": "Amor a primer sorbo",
+   "fondo": "palacio",
+   "personajes": [
+    "general",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero era el símbolo de Estados Unidos. No podían verlo con una en la mano.",
+   "tipo": "sello",
+   "emojis": [
+    "🥤",
+    "🇺🇸"
+   ],
+   "sello": "PROHIBIDO"
+  },
+  {
+   "texto": "Así que pidió un favor a un general americano: ¿podían hacerla sin color?",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🥤"
+   ],
+   "rotulo": "El favor",
+   "fondo": "palacio",
+   "personajes": [
+    "general",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La petición llegó hasta el presidente Truman, y de ahí a la empresa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "📞"
+   ],
+   "rotulo": "De jefe en jefe",
+   "fondo": "palacio",
+   "personajes": [
+    "noble",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Un técnico le quitó el colorante. Quedó transparente como el agua.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "💧"
+   ],
+   "rotulo": "Sin color",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cambiaron la botella por una recta, con tapón blanco y una estrella roja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍾",
+    "⭐"
+   ],
+   "rotulo": "El disfraz",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "El primer envío fue de cincuenta cajas.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "cajas",
+   "emojis": [
+    "📦"
+   ],
+   "rotulo": "Para el mariscal"
+  },
+  {
+   "texto": "Dicen que así parecía vodka, aunque eso no está confirmado.",
+   "tipo": "duda",
+   "emojis": [
+    "🍸",
+    "🥤"
+   ],
+   "sello": "¿VODKA?"
+  },
+  {
+   "texto": "Y mientras otras mercancías esperaban semanas en los controles soviéticos, los envíos de Coca-Cola pasaban sin parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚚",
+    "💨"
+   ],
+   "rotulo": "Vía libre",
+   "fondo": "nieve",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

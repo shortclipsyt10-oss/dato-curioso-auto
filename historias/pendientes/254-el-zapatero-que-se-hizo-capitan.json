@@ -1,0 +1,190 @@
+{
+ "id": "254-el-zapatero-que-se-hizo-capitan",
+ "titulo": "Un zapatero se disfrazó de capitán… y arrestó al alcalde 👞🎖️",
+ "descripcion": "Berlín, 1906. Con un uniforme de segunda mano, Wilhelm Voigt tomó un ayuntamiento entero y se llevó la caja.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#berlin",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Capitán de Köpenick",
+  "Wilhelm Voigt",
+  "Berlín",
+  "impostor",
+  "historia"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "ARRESTÓ AL ALCALDE",
+  "emojis": [
+   "👞",
+   "🎖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 16 de octubre de 1906 Wilhelm Voigt, zapatero y expresidiario, tomó el ayuntamiento de Köpenick con unos diez soldados, detuvo al alcalde Georg Langerhans y al tesorero y se llevó unos 4.000 marcos (4.002 con 37 céntimos según el recuento habitual). Fue detenido diez días después, condenado a cuatro años e indultado por el káiser Guillermo II el 16 de agosto de 1908. Que el káiser se riera del caso es un relato repetido, no documentado con certeza, y por eso se cuenta con 'dicen'. Köpenick era entonces una ciudad independiente junto a Berlín.",
+ "fuentes": [
+  "Wikipedia, 'Wilhelm Voigt'",
+  "Distrito Treptow-Köpenick de Berlín (berlin.de), 'Hauptmanngeschichte'",
+  "History.com, 'A shoemaker leads German soldiers in a robbery'",
+  "The Irish Times, 'From cobbler to celebrity by donning a captain's uniform'"
+ ],
+ "claves": [
+  "zapatero",
+  "capitán",
+  "uniforme",
+  "alcalde",
+  "káiser",
+  "estatua"
+ ],
+ "escenas": [
+  {
+   "texto": "Un zapatero se compró un uniforme usado… y con él arrestó a un alcalde.",
+   "tipo": "emoji",
+   "emojis": [
+    "👞",
+    "🎖️"
+   ],
+   "rotulo": "El falso capitán",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Ocurrió junto a Berlín, en mil novecientos seis.",
+   "tipo": "fecha",
+   "anio": "1906",
+   "emojis": [
+    "🏛️"
+   ],
+   "rotulo": "Köpenick"
+  },
+  {
+   "texto": "Wilhelm Voigt había salido de la cárcel ese año, y la policía lo había expulsado de Berlín.",
+   "tipo": "emoji",
+   "emojis": [
+    "👞",
+    "🚪"
+   ],
+   "rotulo": "Wilhelm Voigt",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que se vistió de capitán, paró a unos soldados por la calle y les ordenó seguirle.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫡"
+   ],
+   "rotulo": "¡Síganme!",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "soldado",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Obedecieron sin dudar: les bastó con ver el uniforme.",
+   "tipo": "sello",
+   "emojis": [
+    "🫡",
+    "🎖️"
+   ],
+   "sello": "¡A LA ORDEN!"
+  },
+  {
+   "texto": "Tomaron el tren, ocuparon el ayuntamiento y detuvieron al alcalde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "🏛️"
+   ],
+   "rotulo": "Alcalde detenido",
+   "fondo": "pueblo",
+   "personajes": [
+    "oficial",
+    "noble",
+    "soldado"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Voigt se llevó la caja: unos cuatro mil marcos. Y hasta firmó un recibo.",
+   "tipo": "numero",
+   "valor": "4.000",
+   "unidad": "marcos",
+   "emojis": [
+    "💰"
+   ],
+   "rotulo": "Con recibo"
+  },
+  {
+   "texto": "Luego se cambió de ropa en la estación y desapareció.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚉",
+    "🧳"
+   ],
+   "rotulo": "Se esfumó",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Lo atraparon diez días después, pero media Europa ya se reía con la historia.",
+   "tipo": "emoji",
+   "emojis": [
+    "📰",
+    "😂"
+   ],
+   "rotulo": "Famoso",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dicen que hasta el káiser se rio. Lo seguro es que lo indultó.",
+   "tipo": "duda",
+   "emojis": [
+    "👑",
+    "😄"
+   ],
+   "sello": "¿SE RIO?",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Hoy, en la puerta de ese ayuntamiento, hay una estatua. No es del alcalde: es del zapatero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "👞"
+   ],
+   "rotulo": "Su estatua",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
