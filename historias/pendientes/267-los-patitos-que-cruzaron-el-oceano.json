@@ -1,0 +1,189 @@
+{
+ "id": "267-los-patitos-que-cruzaron-el-oceano",
+ "titulo": "Un barco perdió 28.800 juguetes de baño… y los patitos ayudaron a la ciencia 🦆🌊",
+ "descripcion": "Una tormenta tiró al mar un contenedor de patitos, ranas, tortugas y castores. Dos científicos decidieron seguirles la pista.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "patitos de goma",
+  "Friendly Floatees",
+  "Ebbesmeyer",
+  "corrientes marinas",
+  "océano"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "28.800 PATITOS PERDIDOS",
+  "emojis": [
+   "🦆",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 10 de enero de 1992 el carguero Ever Laurel perdió doce contenedores en el Pacífico Norte; uno llevaba 28.800 juguetes de baño (patos, castores, tortugas y ranas), de plástico, no de goma. Diez aparecieron cerca de Sitka (Alaska) el 16 de noviembre, a unos 3.200 km. Los oceanógrafos Curtis Ebbesmeyer y James Ingraham los usaron para afinar su modelo de corrientes y acertaron llegadas al estado de Washington en 1996. Discutido: que llegaran a Reino Unido en 2007; el pato de Devon resultó no ser uno de ellos. Se explica en la escena 'duda'.",
+ "fuentes": [
+  "Wikipedia, 'Friendly Floatees spill'",
+  "Science Museum Group, 'Friendly Floatee plastic duck'",
+  "Christian Science Monitor (2003), 'Drifting rubber duckies chart oceans of plastic'",
+  "Guinness World Records, 'Most bath toys lost at sea'"
+ ],
+ "claves": [
+  "patitos",
+  "océano",
+  "corrientes",
+  "Alaska",
+  "hielo",
+  "tormenta"
+ ],
+ "escenas": [
+  {
+   "texto": "Una tormenta tiró al océano veintiocho mil ochocientos juguetes de baño.",
+   "tipo": "numero",
+   "valor": "28.800",
+   "unidad": "juguetes",
+   "emojis": [
+    "🦆"
+   ],
+   "rotulo": "¡Al agua!"
+  },
+  {
+   "texto": "El barco iba de Hong Kong a Estados Unidos, cuando las olas arrancaron doce contenedores.",
+   "tipo": "fecha",
+   "anio": "1992",
+   "emojis": [
+    "🚢"
+   ],
+   "rotulo": "Pacífico Norte"
+  },
+  {
+   "texto": "Uno se abrió. Y salieron flotando patos amarillos, tortugas azules, ranas verdes y castores rojos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🐢",
+    "🐸"
+   ],
+   "rotulo": "La fuga",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Diez meses después, en una playa de Alaska, aparecieron los primeros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🏖️"
+   ],
+   "rotulo": "¿Patitos?",
+   "fondo": "nieve",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Habían viajado unos tres mil doscientos kilómetros.",
+   "tipo": "numero",
+   "valor": "3.200",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🦆"
+   ],
+   "rotulo": "Sin remos"
+  },
+  {
+   "texto": "Dos oceanógrafos se emocionaron. Para estudiar corrientes, solían soltar botellas, y recuperaban poquísimas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍾",
+    "🌊"
+   ],
+   "rotulo": "El método de siempre",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y ahora tenían miles de patitos viajando gratis.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🗺️"
+   ],
+   "rotulo": "Ejército de patitos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pidieron a la gente que buscara en las playas, y metieron los datos en su ordenador.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "🔍"
+   ],
+   "rotulo": "A buscar",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Predijeron cuándo llegarían a otra costa, cuatro años después. Y acertaron.",
+   "tipo": "sello",
+   "emojis": [
+    "🎯",
+    "🦆"
+   ],
+   "sello": "¡ACERTARON!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se dijo que uno llegó a Inglaterra en dos mil siete. Pero un experto lo revisó: era otro pato.",
+   "tipo": "duda",
+   "emojis": [
+    "🦆",
+    "🇬🇧"
+   ],
+   "sello": "¿ERA ÉL?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Hoy, los auténticos son piezas de colección. Y se pagan a cientos de libras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "💷"
+   ],
+   "rotulo": "Patitos de lujo",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "268-los-deberes-imposibles",
+ "titulo": "Llegó tarde a clase y copió los deberes… eran dos problemas sin resolver 📝🤯",
+ "descripcion": "George Dantzig pensó que aquellos deberes eran un poco más difíciles de lo normal. Nadie le había avisado de lo que eran.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#ciencia",
+  "#matematicas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "George Dantzig",
+  "matemáticas",
+  "Berkeley",
+  "deberes",
+  "estadística"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "DEBERES IMPOSIBLES",
+  "emojis": [
+   "📝",
+   "🤯"
+  ]
+ },
+ "nota_veracidad": "Comprobado: George Dantzig contó él mismo la historia en una entrevista de 1986. Hacia 1939, en Berkeley, llegó tarde a una clase de Jerzy Neyman y copió dos problemas de la pizarra creyendo que eran deberes; eran dos problemas abiertos de estadística. Unas seis semanas después Neyman fue a su casa un domingo hacia las ocho. Las soluciones le sirvieron como tesis (doctorado en 1946). En 1947 creó el método símplex. La escena inicial de 'El indomable Will Hunting' (1997) recuerda a su caso; se narra con 'dicen que' porque la conexión procede de fuentes secundarias. Existen versiones exageradas que hablan de un examen o de problemas 'imposibles'.",
+ "fuentes": [
+  "MacTutor (Universidad de St Andrews), 'George Bernard Dantzig'",
+  "Wikipedia, 'George Dantzig'",
+  "National Academy of Engineering, 'Memorial Tributes', vol. 12 (2008)"
+ ],
+ "claves": [
+  "deberes",
+  "problemas",
+  "tarde",
+  "pizarra",
+  "tesis",
+  "nadie"
+ ],
+ "escenas": [
+  {
+   "texto": "Un estudiante resolvió dos problemas que nadie había resuelto. Porque creía que eran los deberes.",
+   "tipo": "emoji",
+   "emojis": [
+    "📝",
+    "🤯"
+   ],
+   "rotulo": "Vaya deberes",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "George Dantzig estudiaba en la Universidad de Berkeley, en California.",
+   "tipo": "fecha",
+   "anio": "1939",
+   "emojis": [
+    "🎓"
+   ],
+   "rotulo": "Berkeley"
+  },
+  {
+   "texto": "Un día llegó tarde a clase de estadística. En la pizarra había dos problemas.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🏃"
+   ],
+   "rotulo": "¡Llega tarde!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Pensó que eran los deberes, y los copió.",
+   "tipo": "emoji",
+   "emojis": [
+    "✏️",
+    "📓"
+   ],
+   "rotulo": "Copiado",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Le parecieron un poco más difíciles de lo normal. Tardó unos días.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "📚"
+   ],
+   "rotulo": "Qué raros…",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los entregó pidiendo perdón por el retraso. El profesor le dijo que los dejara en la mesa.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "🙏"
+   ],
+   "rotulo": "Perdón, profesor",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pasaron seis semanas sin noticias.",
+   "tipo": "numero",
+   "valor": "6",
+   "unidad": "semanas",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Silencio"
+  },
+  {
+   "texto": "Hasta que un domingo, a las ocho de la mañana, alguien llamó a su puerta. Era el profesor, entusiasmado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "✊"
+   ],
+   "rotulo": "¡Toc, toc!",
+   "fondo": "pueblo",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "No eran deberes. Eran dos famosos problemas sin resolver.",
+   "tipo": "sello",
+   "emojis": [
+    "📝"
+   ],
+   "sello": "¡SIN RESOLVER!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cuando buscó tema para su tesis, el profesor le dijo: mete los dos en una carpeta, y ya la tienes.",
+   "tipo": "emoji",
+   "emojis": [
+    "📁",
+    "🎓"
+   ],
+   "rotulo": "Tesis lista",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dantzig acabó siendo uno de los grandes matemáticos del siglo. Y dicen que inspiró una escena de El indomable Will Hunting.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "🎬"
+   ],
+   "rotulo": "De cine",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "265-larry-y-la-silla-voladora",
+ "titulo": "Ató 42 globos a una silla de jardín… y lo vieron pasar dos aviones 🎈🪑",
+ "descripcion": "Larry quería flotar un poco sobre su barrio. Subió a casi 5.000 metros con unos bocadillos y una pistola de balines.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#increible",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Larry Walters",
+  "globos",
+  "silla voladora",
+  "1982",
+  "California"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "EN SILLA POR EL CIELO",
+  "emojis": [
+   "🪑",
+   "🎈"
+  ]
+ },
+ "nota_veracidad": "Comprobado: en julio de 1982 (el día 2, según la mayoría de fuentes) Larry Walters despegó de San Pedro (California) en una silla de jardín con 42 globos meteorológicos (él decía a veces 43). Subió a unos 16.000 pies (4.900 m), lo avistaron dos aviones comerciales, reventó globos con una pistola de balines que luego se le cayó, y aterrizó enredado en un cable eléctrico en Long Beach, causando un apagón de unos 20 minutos. El vuelo duró unos 45 minutos (no 14 horas, como dice alguna leyenda). La multa de 4.000 dólares quedó en 1.500. Las 'casi cinco mil' metros son 4.900. La silla está en el Smithsonian. La narración avisa de que fue muy peligroso.",
+ "fuentes": [
+  "Wikipedia, 'Lawnchair Larry flight'",
+  "Guinness World Records (2025), 'Lawnchair Larry'",
+  "HistoryNet, 'Larry Walters: Lawnchair Larry'",
+  "Snopes, 'Lawn Chair Balloon'"
+ ],
+ "claves": [
+  "globos",
+  "silla",
+  "aviones",
+  "multa",
+  "cable",
+  "museo"
+ ],
+ "escenas": [
+  {
+   "texto": "Dos aviones comerciales avisaron de algo rarísimo: un hombre volando en una silla de jardín.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🪑",
+    "🎈"
+   ],
+   "rotulo": "¿Qué es eso?"
+  },
+  {
+   "texto": "Era Larry Walters, un camionero que soñaba con volar. Por su mala vista, no pudo ser piloto.",
+   "tipo": "emoji",
+   "emojis": [
+    "👓",
+    "✈️"
+   ],
+   "rotulo": "Su sueño",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Un día de julio, en California, ató globos meteorológicos a su silla.",
+   "tipo": "fecha",
+   "anio": "1982",
+   "emojis": [
+    "🎈"
+   ],
+   "rotulo": "California"
+  },
+  {
+   "texto": "Cuarenta y dos globos enormes, llenos de helio.",
+   "tipo": "numero",
+   "valor": "42",
+   "unidad": "globos",
+   "emojis": [
+    "🎈"
+   ],
+   "rotulo": "El plan"
+  },
+  {
+   "texto": "Se llevó bocadillos, refrescos, una radio, y una pistola de balines para reventar globos y bajar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥪",
+    "🥤",
+    "📻"
+   ],
+   "rotulo": "El equipaje",
+   "fondo": "campo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Quería subir poco a poco. Pero la cuerda se rompió antes de tiempo, y salió disparado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🎈",
+    "⬆️"
+   ],
+   "rotulo": "¡Demasiado rápido!",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Llegó a casi cinco mil metros, helado y con poco oxígeno.",
+   "tipo": "numero",
+   "valor": "4.900",
+   "unidad": "metros",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "Altísimo"
+  },
+  {
+   "texto": "Reventó varios globos… y entonces se le cayó la pistola.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "💥",
+    "😱"
+   ],
+   "rotulo": "¡Ups!"
+  },
+  {
+   "texto": "Bajó despacio, hasta enredarse en un cable eléctrico. Dejó al barrio sin luz veinte minutos, y salió ileso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔌",
+    "🪑",
+    "🌃"
+   ],
+   "rotulo": "Apagón",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La policía lo esperaba abajo. Le multaron con mil quinientos dólares.",
+   "tipo": "emoji",
+   "emojis": [
+    "👮",
+    "💵"
+   ],
+   "rotulo": "Multa",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Fue peligrosísimo, y nadie debería repetirlo. Pero su silla acabó en el museo nacional del aire y del espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🏛️"
+   ],
+   "rotulo": "Silla de museo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

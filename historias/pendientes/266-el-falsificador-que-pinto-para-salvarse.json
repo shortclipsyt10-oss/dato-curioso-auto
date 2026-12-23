@@ -1,0 +1,194 @@
+{
+ "id": "266-el-falsificador-que-pinto-para-salvarse",
+ "titulo": "Le acusaron de vender un Vermeer a los nazis… y pintó otro para salvarse 🎨⚖️",
+ "descripcion": "Para librarse de una acusación de traición, un pintor tuvo que demostrar algo increíble: que era un falsificador.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#arte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Han van Meegeren",
+  "Vermeer",
+  "falsificador",
+  "arte",
+  "Göring"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "SALVADO POR SER FALSO",
+  "emojis": [
+   "🎨",
+   "⚖️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Han van Meegeren fue detenido el 29 de mayo de 1945 por un supuesto Vermeer hallado en la colección de Hermann Göring, que lo había cambiado por 137 cuadros. Confesó que era falso y, entre julio y diciembre de 1945, pintó 'Jesús entre los doctores' ante testigos. El 12 de noviembre de 1947 fue condenado a un año por falsificación; murió el 30 de diciembre, sin cumplirlo. El experto Abraham Bredius había elogiado en 1937 otra de sus falsificaciones. Mezclaba pigmentos con baquelita y horneaba los lienzos. Matiz: en 1947 se le veía como un héroe, pero investigaciones posteriores señalan sus simpatías fascistas y su negocio con el régimen; se dice en la narración.",
+ "fuentes": [
+  "Wikipedia, 'Han van Meegeren'",
+  "Essential Vermeer, 'Han van Meegeren's Fake Vermeers'",
+  "History Hit, 'Nazi Sympathiser or National Hero? The Strange Story of Han van Meegeren'"
+ ],
+ "claves": [
+  "falso",
+  "Vermeer",
+  "traición",
+  "horno",
+  "pintar",
+  "cuadros"
+ ],
+ "escenas": [
+  {
+   "texto": "Este pintor se salvó de una acusación de traición demostrando que era un estafador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "⚖️"
+   ],
+   "rotulo": "Culpable… de otra cosa",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Al acabar la guerra, encontraron un cuadro de Vermeer en la colección del jerarca nazi Göring.",
+   "tipo": "fecha",
+   "anio": "1945",
+   "emojis": [
+    "🖼️"
+   ],
+   "rotulo": "Países Bajos"
+  },
+  {
+   "texto": "La pista llevó hasta Han van Meegeren. Vender un tesoro nacional al enemigo era traición.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🚨"
+   ],
+   "rotulo": "Detenido",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Podía costarle la vida. Entonces confesó: ese Vermeer es falso. Lo pinté yo.",
+   "tipo": "sello",
+   "emojis": [
+    "🖼️"
+   ],
+   "sello": "¡ES FALSO!",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Costaba creerle. Un gran experto había llamado obra maestra a otro de sus cuadros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧐",
+    "🖼️"
+   ],
+   "rotulo": "El experto",
+   "fondo": "palacio",
+   "personajes": [
+    "noble"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Su truco: mezclaba la pintura con una resina, y horneaba el lienzo para que pareciera antiguo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "🔥"
+   ],
+   "rotulo": "Cuadros al horno",
+   "fondo": "laboratorio",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que le pidieron la prueba definitiva: pintar otro, vigilado y delante de testigos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "🖌️"
+   ],
+   "rotulo": "Demuéstralo",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y lo hizo. La acusación pasó de traición a falsificación.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "✅"
+   ],
+   "rotulo": "¡Otro Vermeer!",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Göring había entregado por aquel cuadro falso ciento treinta y siete cuadros.",
+   "tipo": "numero",
+   "valor": "137",
+   "unidad": "cuadros",
+   "emojis": [
+    "🖼️"
+   ],
+   "rotulo": "A cambio de uno falso"
+  },
+  {
+   "texto": "Muchos holandeses lo vieron como un héroe. Pero hoy se sabe que tenía simpatías fascistas.",
+   "tipo": "duda",
+   "emojis": [
+    "🏅",
+    "🤔"
+   ],
+   "sello": "¿HÉROE?",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le cayó un año de cárcel. Y hoy, sus falsificaciones se exponen como obras propias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "🏛️"
+   ],
+   "rotulo": "Falsos famosos",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

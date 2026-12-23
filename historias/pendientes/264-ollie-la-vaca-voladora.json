@@ -1,0 +1,183 @@
+{
+ "id": "264-ollie-la-vaca-voladora",
+ "titulo": "Subieron una vaca a un avión, la ordeñaron… y lanzaron la leche en paracaídas 🐄✈️",
+ "descripcion": "En 1930, una vaca de Misuri se convirtió en la primera en volar en avión. Y trabajó durante todo el vuelo.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#animales",
+  "#historia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Elm Farm Ollie",
+  "vaca",
+  "aviación",
+  "San Luis",
+  "1930"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "LA VACA VOLADORA",
+  "emojis": [
+   "🐄",
+   "✈️"
+  ]
+ },
+ "nota_veracidad": "Comprobado: el 18 de febrero de 1930, la vaca Elm Farm Ollie (apodada Nellie Jay) voló en un Ford Trimotor de Bismarck (Misuri) a San Luis, unas 72 millas (116 km), con motivo de una exposición de aviación. Elsworth Bunce la ordeñó en vuelo y la leche (24 cuartos, unos 23 litros) se lanzó en envases con paracaídas. Discutido: algunas crónicas sitúan el ordeño en un segundo vuelo sobre San Luis. Que Charles Lindbergh bebiera un vaso es un rumor; otras fuentes dicen que ni siquiera acudió.",
+ "fuentes": [
+  "Wikipedia, 'Elm Farm Ollie'",
+  "San Diego Air & Space Museum, 'Elm Farm Ollie: The Story of the First Cow to Take Flight'",
+  "Evening Post (Nueva Zelanda, 9/8/1930), 'Milking in the Clouds'"
+ ],
+ "claves": [
+  "vaca",
+  "avión",
+  "leche",
+  "paracaídas",
+  "ordeñó"
+ ],
+ "escenas": [
+  {
+   "texto": "Un día de mil novecientos treinta, sobre San Luis llovió leche. En paracaídas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "🪂"
+   ],
+   "rotulo": "Lluvia de leche",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Había una gran feria de aviones, y querían demostrar que volar era seguro para todos.",
+   "tipo": "fecha",
+   "anio": "1930",
+   "emojis": [
+    "✈️"
+   ],
+   "rotulo": "Estados Unidos"
+  },
+  {
+   "texto": "Así que buscaron a una pasajera muy especial: Ollie, una vaca de más de cuatrocientos cincuenta kilos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🎫"
+   ],
+   "rotulo": "La pasajera",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La eligieron porque daba muchísima leche. Dicen que había que ordeñarla tres veces al día.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🥛"
+   ],
+   "rotulo": "Máquina de leche",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La subieron a un avión de tres motores, y despegó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🛫"
+   ],
+   "rotulo": "¡A volar!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "oficial"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Voló más de cien kilómetros, tan tranquila.",
+   "tipo": "numero",
+   "valor": "116",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🐄"
+   ],
+   "rotulo": "Primera vaca en volar"
+  },
+  {
+   "texto": "A bordo iba un hombre con un cubo. Y la ordeñó en pleno vuelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🪣"
+   ],
+   "rotulo": "Ordeño en el aire"
+  },
+  {
+   "texto": "Salieron unos veintitrés litros de leche.",
+   "tipo": "numero",
+   "valor": "23",
+   "unidad": "litros",
+   "emojis": [
+    "🥛"
+   ],
+   "rotulo": "Récord en las nubes"
+  },
+  {
+   "texto": "La metieron en envases de cartón, y los lanzaron con pequeños paracaídas sobre el público.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "🪂",
+    "🎉"
+   ],
+   "rotulo": "¡Cuidado abajo!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Se dice que el famoso piloto Charles Lindbergh se bebió un vaso, pero otras fuentes cuentan que ni siquiera fue.",
+   "tipo": "duda",
+   "emojis": [
+    "🥛",
+    "👨‍✈️"
+   ],
+   "sello": "¿RUMOR?",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Hoy, cada dieciocho de febrero, en Wisconsin todavía hay quien celebra su día.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🎂"
+   ],
+   "rotulo": "Feliz día, Ollie",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}

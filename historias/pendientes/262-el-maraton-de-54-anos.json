@@ -1,0 +1,190 @@
+{
+ "id": "262-el-maraton-de-54-anos",
+ "titulo": "Empezó un maratón en 1912… y cruzó la meta en 1967 🏃🧃",
+ "descripcion": "Un corredor japonés desapareció en plena carrera olímpica. Medio siglo después, Suecia le invitó a terminarla.",
+ "hashtags": [
+  "#datoscuriosos",
+  "#historia",
+  "#deporte",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "Shizo Kanakuri",
+  "maratón",
+  "Juegos Olímpicos",
+  "Estocolmo 1912",
+  "Japón"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "54 AÑOS PARA LLEGAR",
+  "emojis": [
+   "🏃",
+   "🏁"
+  ]
+ },
+ "nota_veracidad": "Comprobado: Shizo Kanakuri abandonó el maratón de Estocolmo del 14 de julio de 1912 por el calor, paró en casa de una familia que celebraba una fiesta y se marchó sin avisar a los organizadores. El 20 de marzo de 1967 completó la carrera invitado por la televisión sueca; tiempo: 54 años, 8 meses, 6 días, 5 horas, 32 minutos y 20,3 segundos (Guinness). Matiz: se repite que en Suecia constó como desaparecido durante décadas, aunque compitió en los Juegos de 1920 y 1924, así que se narra con 'dicen que'. En aquella carrera murió el portugués Francisco Lázaro; la narración solo menciona que el calor fue peligroso.",
+ "fuentes": [
+  "Guinness World Records (2019), 'Longest marathon in history'",
+  "World Athletics, 'Land of the rising run: Japan's father of the marathon'",
+  "Wikipedia, 'Shizo Kanakuri'",
+  "Tokyo Weekender, 'Shizo Kanakuri's 54-Year Marathon'"
+ ],
+ "claves": [
+  "maratón",
+  "meta",
+  "calor",
+  "zumo",
+  "desaparecido",
+  "nietos"
+ ],
+ "escenas": [
+  {
+   "texto": "Este hombre tardó más de cincuenta y cuatro años en terminar un maratón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏁"
+   ],
+   "rotulo": "El más lento",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Se llamaba Shizo Kanakuri y corría por Japón en los Juegos Olímpicos de Estocolmo.",
+   "tipo": "fecha",
+   "anio": "1912",
+   "emojis": [
+    "🏃"
+   ],
+   "rotulo": "Estocolmo"
+  },
+  {
+   "texto": "Para llegar había viajado dieciocho días, en barco y en tren.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "🚂"
+   ],
+   "rotulo": "18 días de viaje",
+   "fondo": "mar",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "El día de la carrera hacía un calor peligroso, y la mitad de los corredores no terminó.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🥵"
+   ],
+   "rotulo": "Calor extremo",
+   "fondo": "campo",
+   "personajes": [
+    "atleta",
+    "atleta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasado el kilómetro veinticinco, agotado, vio una fiesta en un jardín y entró.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏡",
+    "🎉"
+   ],
+   "rotulo": "¿Una fiesta?",
+   "fondo": "pueblo",
+   "personajes": [
+    "atleta",
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "La familia le dio zumo de naranja. Se quedó una hora, y volvió a Japón sin avisar a nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧃",
+    "🍊"
+   ],
+   "rotulo": "Una hora de zumo",
+   "fondo": "campo",
+   "personajes": [
+    "atleta",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dicen que en Suecia lo dieron por desaparecido durante décadas.",
+   "tipo": "duda",
+   "emojis": [
+    "🔍",
+    "🏃"
+   ],
+   "sello": "¿DESAPARECIDO?",
+   "fondo": "ciudad",
+   "personajes": [
+    "oficial"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Hasta que la televisión sueca lo encontró: era un profesor de geografía jubilado.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "🌍"
+   ],
+   "rotulo": "¡Encontrado!",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Le invitaron a terminar. Y con setenta y cinco años, cruzó la meta.",
+   "tipo": "fecha",
+   "anio": "1967",
+   "emojis": [
+    "🏁"
+   ],
+   "rotulo": "Por fin, la meta"
+  },
+  {
+   "texto": "Tiempo oficial: cincuenta y cuatro años, ocho meses y seis días.",
+   "tipo": "numero",
+   "valor": "54",
+   "unidad": "años",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Récord Guinness"
+  },
+  {
+   "texto": "Él bromeó: ha sido un viaje largo. Por el camino me casé, tuve seis hijos y diez nietos.",
+   "tipo": "emoji",
+   "emojis": [
+    "💍",
+    "👶"
+   ],
+   "rotulo": "Un viaje largo",
+   "fondo": "ciudad",
+   "personajes": [
+    "anciano",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más curiosidades.",
+   "tipo": "final"
+  }
+ ]
+}
